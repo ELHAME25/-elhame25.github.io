@@ -1,0 +1,58 @@
+name: Restore opportunities guide
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: restore-opportunities-guide
+  cancel-in-progress: false
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Verify and restore saved guide files
+        shell: python
+        run: |
+          from pathlib import Path
+          import hashlib
+          import io
+          import zipfile
+
+          names = [
+              'guide-source-20261208.zip.part00',
+              'guide-source-20261208.zip.part01',
+              'guide-source-20261208.zip.part02',
+              'guide-source-20261208.zip.part03',
+              'guide-source-20261208.zip.part04',
+          ]
+          archive_bytes = b''.join(Path(name).read_bytes() for name in names)
+          expected = 'f777e5eae148568fa008eaf18aa5cc5df7f5566bb7a98206dcb005a93a53fdd8'
+          if hashlib.sha256(archive_bytes).hexdigest() != expected:
+              raise ValueError('The saved guide archive failed verification.')
+
+          with zipfile.ZipFile(io.BytesIO(archive_bytes)) as archive:
+              for member in archive.infolist():
+                  path = Path(member.filename)
+                  if path.is_absolute() or '..' in path.parts or path.parts[0] != 'riyad-opportunities':
+                      raise ValueError('Unexpected archive path.')
+              if archive.testzip() is not None:
+                  raise ValueError('The saved guide archive is damaged.')
+              archive.extractall('.')
+
+      - name: Commit restored guide
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- riyad-opportunities
+          git rm -- guide-source-20261208.zip.part00 guide-source-20261208.zip.part01 guide-source-20261208.zip.part02 guide-source-20261208.zip.part03 guide-source-20261208.zip.part04
+          git commit -m "Restore saved opportunities guide and assets"
+          git push origin HEAD:main
