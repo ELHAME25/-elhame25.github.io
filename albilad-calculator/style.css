@@ -23,7 +23,7 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 .topbar{height:78px;background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);position:relative;z-index:5}
 .topbar-inner{height:100%;display:flex;align-items:center;gap:20px}
 .bank-logo{width:148px;height:auto;display:block}
-.tool-title{border-right:1px solid var(--line);padding-right:20px;font-weight:700;font-size:14px}
+.tool-title{border-right:0;padding-right:0;font-weight:700;font-size:14px}
 .internal-label{margin-right:auto;background:#f5e8eb;color:var(--red-dark);border-radius:99px;padding:7px 12px;font-size:11px;font-weight:700}
 
 .hero{min-height:370px;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:52px;padding-block:38px;position:relative}
