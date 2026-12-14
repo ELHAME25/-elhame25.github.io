@@ -1,0 +1,310 @@
+@font-face{font-family:Arabic;src:url('./fonts/NotoSansArabic-Regular.ttf');font-weight:400;font-display:swap}@font-face{font-family:Arabic;src:url('./fonts/NotoSansArabic-Bold.ttf');font-weight:700;font-display:swap}
+:root{font-family:Arabic,Tahoma,sans-serif;font-size:14px;line-height:1.6;color:#251950;background:#f0f2f5;--purple:#230871;--teal:#008d8c;--line:#dedfe8;--muted:#7b788e}*{box-sizing:border-box}body{margin:0}[hidden]{display:none!important}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #00af9a;outline-offset:2px}h1,h2,h3,h4,p,dl,dd{margin:0}h1,h2{font-size:1rem}h3{font-size:.95rem}button{border:0}input,select,textarea{width:100%;min-width:0;border:1px solid #cfd1df;background:white;border-radius:6px;min-height:43px;padding:7px 10px;color:#24154c;font-size:16px;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--teal);box-shadow:0 0 0 2px #008d8c15}input[type=number],input[data-number],input[data-percentage]{direction:ltr;text-align:right;font-variant-numeric:tabular-nums}input::-webkit-inner-spin-button{appearance:none}input:disabled,input:read-only{background:#eff4f6;-webkit-text-fill-color:#33235c;opacity:1}label{display:flex;flex-direction:column;gap:6px;font-size:.82rem;font-weight:700;color:#58546e;min-width:0}output{display:flex;align-items:center;min-height:43px;padding:7px 10px;background:#eff4f6;border:1px solid #d8e3e7;border-radius:6px;font-size:16px;font-weight:700}textarea{resize:vertical}.full{grid-column:1/-1}.checkbox{flex-direction:row;align-items:center}.checkbox input,input[type=checkbox]{width:18px;min-height:18px;accent-color:var(--purple)}
+.topbar{background:var(--purple);color:white;border-bottom:4px solid #00af9a}.topbar-inner{max-width:1280px;margin:auto;text-align:center;padding:17px}.wordmark{font-size:1.4rem;font-weight:700;color:white;text-decoration:none}.owner,.brand-line{display:none}.app-shell{max-width:1280px;margin:24px auto;padding:0 24px}.panel{background:white;border:1px solid var(--line);border-radius:9px;padding:20px;margin-bottom:16px}.identity-panel{background:#fafcfd;border-top:3px solid var(--teal)}.identity-grid{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:18px}.product-nav{display:flex;gap:5px;margin:20px 0;background:#e5e7ed;padding:5px;border-radius:8px}.product-nav button{flex:1;border-radius:5px;background:none;padding:12px 6px;font-weight:700;color:#77738b}.product-nav button[aria-pressed=true]{color:white;background:var(--purple);box-shadow:0 2px 5px #23087120}.calculator-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.entry-column{display:contents}.client-panel{grid-column:1/-1}.client-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.panel-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.panel-heading h1,.panel-heading h2,.config-title{color:var(--purple);font-weight:700}.config-title{margin-bottom:12px}.text-button{background:none;color:var(--teal);font-weight:700;font-size:.82rem;padding:5px}.commitments-panel{align-self:start;grid-column:2;grid-row:2/5}.mortgage-config{grid-column:1;grid-row:2}.adjust-panel{grid-column:1}.property-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-bottom:17px}.property-tabs button{padding:9px 3px;border:1px solid var(--line);border-radius:5px;background:#fff;color:#6e6880;font-size:.78rem}.property-tabs button[aria-pressed=true]{color:var(--teal);border-color:var(--teal);background:#edf7f7;font-weight:700}.config-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.duration-controls,.retirement-fields,.subfields{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}.duration-grid{margin-top:14px}.duration-grid>label:last-child{grid-column:1/-1}.segmented{display:flex;background:#f0f1f5;padding:4px;border-radius:6px}.segmented button{flex:1;background:none;color:#7e788d;border-radius:4px;padding:7px 3px;font-weight:700;font-size:.8rem}.segmented button[aria-pressed=true]{background:#fff;color:var(--purple);box-shadow:0 1px 5px #25195012}.toggle-line{flex-direction:row;justify-content:space-between;align-items:center;padding:10px 0;margin-bottom:10px;color:var(--purple)}.toggle-line input[role=switch]{appearance:none;width:42px;height:24px;min-height:24px;position:relative;border:0;border-radius:16px;padding:0;background:#c9cbd6;cursor:pointer}.toggle-line input:after{content:'';position:absolute;width:18px;height:18px;top:3px;right:3px;border-radius:50%;background:white;transition:transform .15s}.toggle-line input:checked{background:var(--teal)}.toggle-line input:checked:after{transform:translateX(-18px)}.personal-commitment{background:#f2eefb;padding:11px;border-radius:6px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.8rem;margin-bottom:15px}.personal-commitment div{display:flex;flex-direction:column}.switch-label{flex-direction:row;align-items:center}.debt-row{display:grid;grid-template-columns:1fr 1fr 24px;gap:10px;align-items:end;padding:14px 0;border-bottom:1px solid var(--line)}.remove-button{height:24px;width:24px;padding:0;border-radius:50%;background:#f0eff4;color:#8c859c;font-size:18px;margin-bottom:10px}.credit-field{margin-top:16px}.credit-field output{background:none;border:0;font-size:.78rem;min-height:20px;color:var(--muted);padding:5px 0}.second-adjust{display:flex;align-items:end;gap:14px}.second-adjust>div{flex:1}.notes-panel textarea{min-height:90px}.validation{padding:12px 16px;background:#fff5e8;color:#825c26;border:1px solid #edddc8;border-radius:6px;margin-bottom:16px;font-size:.85rem}.manual-panel{grid-column:1/-1}.manual-row{padding:15px 0;border-bottom:1px solid var(--line)}.manual-row-head{display:flex;justify-content:space-between;font-weight:700}.manual-row .config-grid{grid-template-columns:repeat(4,1fr)}
+.result-panel{padding:26px;border-top:4px solid var(--purple)}.reportHead{text-align:center;padding-bottom:18px;border-bottom:1px solid var(--line)}.reportHead h2{font-size:1.25rem;color:var(--teal);font-weight:700}.product-title{display:block;font-size:.76rem;color:var(--muted);margin-top:5px}.reportColumns{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:20px;align-items:start}.resultMetrics{border:1px solid var(--line)}.resultMetrics>div{display:grid;grid-template-columns:1.4fr 1fr;border-bottom:1px solid var(--line);min-height:37px}.resultMetrics>div:last-child{border:0}.resultMetrics dt{padding:7px 10px;font-size:.75rem;color:#6b657e;border-inline-end:1px solid var(--line)}.resultMetrics dd{font-size:.85rem;padding:7px 10px;text-align:center;font-weight:700}.resultMetrics>div:first-child{background:#eaf6f6}.amount{white-space:nowrap;direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}.currency{font-size:.68em;font-weight:400;color:#8a829b;margin-inline-start:4px}.report-section-title{margin:14px 0 12px;color:var(--purple)}.periods-block>.report-section-title{margin-top:0}.schedule{width:100%;border-collapse:collapse}.schedule th,.schedule td{border:1px solid var(--line);padding:9px 7px;font-size:.72rem;text-align:right;vertical-align:middle}.schedule th{background:#f0f4f8;font-weight:700;color:#6a647b}.schedule td{font-variant-numeric:tabular-nums}.schedule .payment-cell{font-weight:700;color:var(--purple);white-space:nowrap}.period-name{font-weight:700}.period-months{display:block;color:#938ba2;font-size:.64rem;direction:ltr;text-align:right}.reportIdentity{display:flex;justify-content:center;text-align:center;gap:30px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}.reportIdentity dt{font-size:.74rem;color:var(--muted)}.reportIdentity dd{font-weight:700;font-size:.94rem}.reportNotes{background:#f0f7f8;border:1px solid #d9e9ea;border-radius:6px;padding:18px;margin-top:20px}.reportNotes h3{margin-bottom:7px}.reportNotes p{white-space:pre-wrap;font-size:1rem;overflow-wrap:anywhere}.result-actions{display:flex;gap:12px;justify-content:center;align-items:center;border-top:1px solid var(--line);padding-top:18px;margin-top:20px}.primary-button,.secondary-button,.result-actions a{padding:10px 20px;border-radius:6px;font-weight:700;font-size:.85rem;text-decoration:none}.primary-button{background:var(--purple);color:white;display:flex;gap:10px;align-items:center}.secondary-button,.result-actions a{background:#eef6f6;color:var(--teal)}.primary-button svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6}.phase-cards,.construction-cards{display:none}.constructionTable{margin-top:10px}.table-scroll{overflow-x:auto}.site-footer{text-align:center;font-size:.75rem;color:#9b94aa;padding:20px}.headline{font-size:1.7rem}.manual-table{width:100%;border-collapse:collapse}
+@media(max-width:950px){.reportColumns{grid-template-columns:1fr}.schedule th,.schedule td{font-size:.8rem}.client-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.app-shell{padding:0 12px;margin-top:14px}.panel{padding:16px;border-radius:8px}.identity-grid{grid-template-columns:1fr 1fr;gap:13px}.identity-grid>label:last-child{grid-column:1/-1}.product-nav{position:relative;gap:2px;margin:14px 0}.product-nav button{font-size:.74rem;padding:10px 2px}.calculator-grid{display:flex;flex-direction:column;gap:0}.client-grid{gap:13px}.mortgage-config{order:1}.client-panel{order:0}.commitments-panel{order:2}.adjust-panel{order:3}.manual-panel{order:1}.property-tabs{gap:4px}.property-tabs button{font-size:.7rem}.reportColumns{gap:18px}.resultMetrics dt{font-size:.77rem}.resultMetrics dd{font-size:.88rem}.reportHead h2{font-size:1.1rem}.desktop-schedule{display:none}.phase-cards{display:grid;gap:8px}.phase-card,.construction-card{border:1px solid var(--line);border-radius:6px;padding:13px}.phase-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.phase-card-top h4{font-size:.84rem}.phase-card-top small{display:block;font-weight:400;color:var(--muted);font-size:.7rem}.phase-card-top strong{font-size:1.05rem;white-space:nowrap}.phase-details{display:flex;gap:10px;flex-wrap:wrap;font-size:.75rem;color:#80788e;border-top:1px solid #eeecf3;padding-top:9px;margin-top:9px}.construction-cards{display:grid;gap:9px}.draw-payments{display:grid;gap:7px;margin-top:10px}.draw-payments>div{display:flex;justify-content:space-between;font-size:.76rem}.construction-card details{font-size:.74rem;color:var(--muted);margin-top:12px}.construction-card summary{cursor:pointer}.construction-card p{margin-top:6px}.construction-cards+.table-scroll{display:none}.result-panel{padding:18px 14px}.result-actions{flex-wrap:wrap;gap:8px}.primary-button{justify-content:center;width:100%}.result-actions a,.secondary-button{flex:1;text-align:center;white-space:nowrap;font-size:.78rem;padding:9px}.reportIdentity{gap:20px}.reportNotes{padding:13px}.manual-row .config-grid{grid-template-columns:1fr 1fr}.manual-table{min-width:500px}}
+
+#report .reportNotes{display:none}dialog{border:1px solid var(--line);border-radius:12px;padding:24px;width:min(550px,calc(100% - 28px));color:var(--purple);font:inherit}dialog::backdrop{background:#160e3b77}dialog .result-actions{flex-wrap:wrap}
+
+.field-error{color:#a13c38;font-size:.79rem;font-weight:400}input[aria-invalid=true]{border-color:#b65048;background:#fff9f8}
+.topbar-inner{position:relative}.new-client{position:absolute;left:24px;top:14px;background:#ffffff16;border:1px solid #ffffff36;border-radius:7px;color:white;padding:6px 11px;font-size:.8rem}.new-client span{margin-inline-start:8px}.app-shell{padding-bottom:90px}.product-nav{position:sticky;top:8px;z-index:4;box-shadow:0 5px 16px #21134d0a}.panel{box-shadow:0 4px 14px #24164a04;border-radius:12px}.identity-panel{padding:16px 20px}.panel-heading h1,.panel-heading h2,.config-title{font-size:.95rem}.duration-controls>summary,.second-adjust>summary{cursor:pointer;font-size:.82rem;color:var(--teal);font-weight:700;list-style-position:inside}.duration-controls[open]>summary,.second-adjust[open]>summary{margin-bottom:14px}.duration-controls{padding-top:13px;margin-top:14px}.second-adjust{display:block}.second-adjust[open]>div{margin-top:10px}.second-adjust .text-button{display:block;margin:8px auto 0}.credit-field{border-top:1px solid var(--line);margin-top:13px;padding-top:3px}.quick-result{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:8;display:flex;align-items:center;gap:28px;min-width:480px;background:#fff;border:1px solid #d6d7e1;border-top:3px solid var(--teal);border-radius:12px;padding:12px 17px;box-shadow:0 8px 40px #1f164a25}.quick-result>div{display:flex;flex-direction:column;white-space:nowrap}.quick-result>div>span{font-size:.68rem;color:var(--muted)}.quick-result strong{font-size:1.15rem;font-variant-numeric:tabular-nums}.quick-result button{background:var(--purple);color:white;border-radius:7px;padding:10px 16px;font-size:.85rem;font-weight:700;margin-inline-start:auto;white-space:nowrap}.quick-result button span{margin-inline-start:12px}.result-panel{scroll-margin-top:85px}.debt-row label{font-size:.77rem}
+@media(max-width:700px){.new-client{left:12px;top:15px;font-size:.7rem;padding:5px 8px}.new-client span{display:none}.topbar .wordmark{font-size:1.15rem}.product-nav{top:5px}.quick-result{bottom:8px;width:calc(100% - 20px);min-width:0;gap:15px;padding:10px 12px;border-radius:10px}.quick-result strong{font-size:1rem}.quick-result button{font-size:.75rem;padding:10px}.quick-result button span{display:none}.quick-result>div:nth-child(2){border-inline-start:1px solid var(--line);padding-inline-start:12px}.identity-panel{padding:14px}.reportIdentity{padding-bottom:15px}}
+
+.personal-payment{font-size:1.8rem;color:var(--purple);font-weight:700;padding:18px;background:#edf6f6;border-radius:10px}.new-client{position:static;background:white;color:var(--purple);border:0;box-shadow:0 3px 12px #140a3c18;padding:9px 16px}.topbar-inner{display:flex;align-items:center;justify-content:space-between}.second-adjust output{font-size:.78rem;line-height:1.9;background:#edf6f6;margin-bottom:12px;min-height:0}
+
+.client-toolbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.client-toolbar h1{font-size:.88rem;color:var(--muted)}.client-toolbar .new-client{background:#eaf6f4;color:#087c74;border:1px solid #c4e7e0;box-shadow:none;border-radius:8px;font-size:.85rem;padding:8px 14px}.client-toolbar .new-client span{display:inline;margin:0 0 0 6px}.topbar-inner{justify-content:center}.draw-modes{margin:18px 0}.manual-client-name{max-width:440px}.approval-draws{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.approval-draws article{border:1px solid var(--line);border-radius:10px;padding:16px}.approval-draws header{display:flex;align-items:center;justify-content:space-between;gap:12px}.approval-draws small{font-size:.75rem;color:var(--teal);margin-inline-start:7px}.approval-draws strong{font-size:1.1rem}.approval-draws p{font-size:.82rem;margin-top:12px;color:#6b617b}.approval-draws article>div{font-size:.78rem;margin-top:10px;border-top:1px solid var(--line);padding-top:10px;color:var(--teal)}.approval-draws+.constructionRules{display:none}@media(max-width:700px){.approval-draws{grid-template-columns:1fr}.client-toolbar .new-client{font-size:.8rem}.product-nav{position:relative;top:auto}}
+
+.manual-share-actions{margin-top:20px;display:flex;justify-content:flex-end}.manual-share-actions button:disabled{opacity:.45;cursor:default}.report-top-actions{margin:0 0 18px}.draw-report-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:18px}.draw-report-columns section{min-width:0}.draw-report-columns .resultMetrics{margin-bottom:18px}.bank-draw-policy .schedule td{white-space:normal;font-size:.76rem;line-height:1.8;vertical-align:top}.bank-draw-policy .schedule th{font-size:.75rem}.bank-draw-policy .schedule th:nth-child(1),.bank-draw-policy .schedule th:nth-child(2){width:12%}.bank-draw-policy .schedule th:nth-child(3){width:48%}.bank-draw-policy .schedule th:nth-child(4){width:28%}@media(max-width:950px){.draw-report-columns{grid-template-columns:1fr}.manual-share-actions button{width:100%}}
+
+.rate-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.rate-mode{display:flex;align-items:center;gap:5px;font-size:.72rem;font-weight:400;color:var(--muted)}.rate-mode input{width:15px;min-height:15px;margin:0}.personal-products{margin-bottom:14px}.personal-products button{flex:1;min-width:0;padding:10px 8px;font-size:.85rem}@media(max-width:700px){.personal-product-panel{order:1}.personal-products button{font-size:.76rem;padding:10px 3px}.rate-heading{min-height:27px}}
+
+.report-toolbar{display:flex;justify-content:flex-end;align-items:center;margin-bottom:18px;padding:0;border:0}.report-share-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--purple);color:white;border:1px solid var(--purple);border-radius:8px;padding:9px 14px;font-size:.82rem;font-weight:700;white-space:nowrap}.report-share-button svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7}.personal-products{margin:0 0 18px}#rateProduct{display:block;font-size:.7rem;font-weight:400;color:var(--teal);line-height:1.4}@media(max-width:700px){.report-toolbar{margin-bottom:16px}.report-share-button{font-size:.76rem;padding:9px 12px;width:auto;flex:0 0 auto}}
+
+.personal-products button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}.product-rate{direction:ltr;font-size:.82rem;line-height:1.4;font-weight:700;font-variant-numeric:tabular-nums}.rate-mode{font-size:.77rem}#rateField:has(#rateTitle[hidden]) .rate-heading{min-height:43px;align-items:center}#rateField:has(#rateTitle[hidden]) .rate-mode{color:var(--purple);font-weight:700}
+
+.report-toolbar{justify-content:center;margin:22px 0 0;padding-top:18px;border-top:1px solid var(--line)}.report-share-button{min-width:220px}.personal-payment{text-align:center}.periods-block:has(.personal-payment)>.report-section-title{text-align:center}@media(max-width:700px){.client-grid:has(#rateField[hidden])>label:has(#sector),.client-grid:has(#rate[hidden])>label:has(#sector){grid-column:1/-1;width:min(100%,300px);justify-self:center;text-align:center}.client-grid:has(#rate[hidden])>#rateField{grid-column:1/-1;justify-self:center;width:auto}.client-grid:has(#rate[hidden]) #rateField .rate-heading{min-height:24px}.client-grid #sector{text-align:center;text-align-last:center}.report-toolbar{margin-top:20px;margin-bottom:0}.report-share-button{width:100%;max-width:360px}.periods-block:has(.personal-payment){text-align:center}}
+
+.settlement-hint{margin:18px 0 0;padding:12px 15px;border:1px solid #d9e6ea;border-radius:8px;color:#58546e;background:#f6f9fa;font-size:.85rem;line-height:1.9;text-align:center}
+
+.duration-years{margin-top:16px}.keyboard-bar{position:fixed;right:12px;z-index:50;background:white;border:1px solid var(--line);box-shadow:0 3px 16px #24164a25;border-radius:8px}.keyboard-bar button{background:var(--purple);color:white;border-radius:7px;padding:9px 24px;font:inherit;font-weight:700}
+
+.quick-result{display:none!important}.app-shell{padding-bottom:24px}dialog .keyboard-bar{position:fixed;z-index:100}
+
+.client-grid{align-items:end}.client-grid>label>input,.client-grid>label>select{height:48px;min-height:48px}.client-grid #rateProduct:empty{display:none}.report-controls{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:16px}.report-controls .second-adjust{margin:0}.report-controls input{height:48px}.phase-rates{display:none}.retirement-fields>label:has(#pension){grid-column:1/-1;text-align:center;align-items:center}.retirement-fields #pension{width:100%;justify-content:center;text-align:center}@media(max-width:700px){.client-grid:has(#rateField[hidden])>label:has(#sector),.client-grid:has(#rate[hidden])>label:has(#sector){width:calc((100% - 13px)/2)}.report-controls{gap:14px}}
+
+.report-controls output{display:block;background:#edf6f6;border-radius:7px;padding:12px;font-weight:700;font-size:.9rem;min-height:0}.report-controls output[hidden]{display:none}.report-controls h3{margin:0}.report-controls details{margin-top:10px}.report-controls summary{padding-block:8px}
+
+/* Compact duration and stable method entry, including narrow touch screens. */
+#methodPanel{grid-column:1}.duration-inputs,.property-value{margin-top:16px}.duration-breakdown{font-size:.78rem;color:var(--muted);margin-top:8px}.property-value{gap:6px}#constructionFields{margin-top:10px}
+@media(max-width:950px){.calculator-grid{grid-template-columns:minmax(0,1fr)}.calculator-grid>.entry-column>.panel{grid-column:1/-1;grid-row:auto;min-width:0}.client-panel{order:0}.mortgage-config{order:1}.commitments-panel{order:2}#methodPanel{order:3}#adjustPanel{order:4}.manual-panel{order:5}}
+
+/* Align every card and field at narrow widths; keep native iOS inputs at 16px. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.start-calculation{margin:22px auto 0;justify-content:center;min-width:200px}
+.calculation-toolbar{display:flex;justify-content:flex-start;margin:0 0 8px}
+.identity-panel{max-width:900px;margin-inline:auto}
+.config-grid{align-items:end}
+.duration-years{margin-top:0}
+.duration-inputs select{font-size:16px}
+label{line-height:1.6}
+select{font-weight:400;overflow:hidden;text-overflow:ellipsis;padding-inline:10px 28px}
+.client-grid>label>input,.client-grid>label>select,input,select{height:46px;min-height:46px}
+@media(max-width:950px){
+ .calculator-grid{display:flex;flex-direction:column;gap:0}
+ .entry-column{display:contents}
+ .calculator-grid .panel{width:100%;min-width:0;align-self:stretch}
+}
+@media(max-width:700px){
+ :root{font-size:14px}
+ .app-shell{padding-inline:12px}
+ .panel{padding:15px;margin-bottom:12px}
+ .identity-grid{grid-template-columns:1fr}
+ .identity-grid>label:last-child{grid-column:auto}
+ .config-grid,.client-grid{gap:12px;align-items:end}
+ .config-grid>label,.client-grid>label{font-size:12px}
+ .config-grid:has(#support){grid-template-columns:1fr}
+ .duration-inputs{grid-template-columns:1fr 1fr}
+ .property-tabs{grid-template-columns:1fr 1fr;gap:7px}
+ .property-tabs button{font-size:12px;min-height:40px}
+ .toggle-line{font-size:12px;gap:12px}
+ .toggle-line span{flex:1}
+ .toggle-line input{flex-shrink:0}
+ .product-nav button{font-size:11px}
+ .phase-card-top strong{font-size:15px}
+ .resultMetrics dt{font-size:11px}
+ .resultMetrics dd{font-size:12px}
+}
+
+.extra-down-payment{margin-top:12px}label small{font-size:10px;font-weight:400;display:inline;color:var(--muted)}
+.property-hint{font-size:11px;color:var(--teal);margin-top:9px}
+.phase-card h4{font-size:12px}.phase-card h4 small{display:block;color:var(--muted);font-size:10px;font-weight:400}
+.payment-lines{margin-top:10px}.payment-lines>div{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 0;font-size:12px}.payment-lines strong{font-size:15px}.payment-lines .actual-payment{border-top:1px solid var(--line);color:var(--teal)}
+
+/* Put the installment schedule directly below the compact quote details. */
+.reportColumns{grid-template-columns:minmax(0,1fr);gap:16px}
+.resultMetrics>div{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.periods-output>.report-section-title{margin-top:0}
+
+/* One consistent label/value table for installments on every screen. */
+.installment-export{display:none!important}
+.installment-tables{display:grid;gap:10px}
+.installment-metrics{border:1px solid var(--line);margin:0}
+.installment-metrics>div{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);border-bottom:1px solid var(--line);min-height:37px}
+.installment-metrics>div:last-child{border-bottom:0}
+.installment-metrics dt{padding:9px 10px;font-size:.82rem;color:#6b657e;border-inline-end:1px solid var(--line)}
+.installment-metrics dd{padding:9px 10px;font-size:.9rem;text-align:center;font-weight:700;align-self:center}
+.installment-metrics small{display:block;font-size:10px;font-weight:400;color:var(--muted);margin-top:3px}
+.installment-metrics>div:first-child{background:#f5f8fa}
+.report-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px;padding-top:16px}
+.report-controls h3{grid-column:1/-1;font-size:12px}
+.report-controls label{font-size:11px;gap:8px}
+.deduction-input{position:relative;display:block}
+.deduction-input input{padding-inline:12px 32px;height:44px!important;min-height:44px;text-align:center}
+.deduction-input b{position:absolute;right:12px;top:10px;color:var(--teal);font-size:14px}
+#resetSecond{grid-column:1/-1;justify-self:end;padding:3px 0;font-size:11px}
+@media(max-width:700px){.installment-metrics dt{font-size:11px}.installment-metrics dd{font-size:12px}.report-controls{grid-template-columns:1fr}}
+
+/* Keep the reset action immediately below its percentage fields. */
+#resetSecond{justify-self:stretch;text-align:center;border:1px solid #cde4e2;background:#edf7f6;border-radius:6px;padding:10px 14px;font-size:12px;margin-top:0}
+.down-payment-breakdown{margin-top:14px;align-items:end}
+.down-payment-breakdown output{font-size:16px;justify-content:center;text-align:center}
+.installment-metrics>div:not(:first-child) dd{font-weight:700}
+.reportIdentity{margin-top:14px;padding-top:12px;gap:24px}
+
+/* Approved compact repayment schedule: one row per real period. */
+.mortgage-rate-field{grid-column:1/-1}.rate-heading{align-items:center}.rate-heading #rateTitle{font-size:12px}
+#supportStatusField{align-self:end}.repayment-table{display:table!important;table-layout:fixed;margin-top:0}
+.repayment-table th,.repayment-table td{font-size:12px;padding:9px 8px;text-align:center;line-height:1.6;vertical-align:middle}
+.repayment-table th:first-child,.repayment-table td:first-child{text-align:right;width:31%}
+.repayment-table td .currency{display:none}.actual-part{display:block;white-space:nowrap}.actual-part small{display:block;font-weight:400;color:var(--muted);font-size:10px}
+.repayment-summary{border:1px solid var(--line);margin-top:9px}.repayment-summary>div{display:grid;grid-template-columns:1.2fr 1fr;border-bottom:1px solid var(--line)}
+.repayment-summary>div:last-child{border-bottom:0}.repayment-summary dt,.repayment-summary dd{padding:7px 10px;font-size:12px}.repayment-summary dd{font-weight:700;text-align:center;border-inline-start:1px solid var(--line)}
+.report-toolbar{gap:10px}.report-toolbar .new-client{font-size:12px;min-height:42px;box-shadow:none;border:1px solid var(--line)}
+@media(max-width:700px){.repayment-table th,.repayment-table td{font-size:10px;padding:8px 4px}.repayment-table .payment-cell{font-size:11px}.repayment-summary dt,.repayment-summary dd{font-size:11px}.repayment-table th:first-child,.repayment-table td:first-child{width:30%}.report-toolbar{flex-wrap:wrap}.report-toolbar .new-client{width:100%;max-width:360px}}
+
+#mortgageConfig>.config-grid:has(>#supportKindField[hidden]){grid-template-columns:1fr}
+
+/* One compact repayment list: label, payment, duration; support is the final row. */
+.repayment-list th,.repayment-list td{font-size:12px;padding:10px 8px}
+.repayment-list td:first-child{width:52%;font-weight:400}
+.repayment-list td:nth-child(2){width:30%;white-space:nowrap}
+.repayment-list td:last-child{width:18%;white-space:nowrap;text-align:center;color:var(--muted)}
+@media(max-width:600px){.repayment-list td{font-size:11px;padding:9px 5px}.repayment-list .amount{font-size:12px}.repayment-list .currency{font-size:9px;margin-inline-start:3px}.repayment-list td:last-child{font-size:10px}}
+
+/* Quote and payment columns share the same amount/duration boundaries. */
+.product-title{display:none}
+.resultMetrics>div{grid-template-columns:52% 48%}
+.repayment-list td:first-child{width:52%}.repayment-list td:nth-child(2){width:30%;white-space:normal}.repayment-list td:last-child{width:18%}
+.repayment-list .period-total{background:#f0f6f7}.repayment-list .period-total td{font-weight:700}
+.ratio-chip{display:inline-block;font-size:10px;color:#008d8c;margin-inline-start:5px;direction:ltr;unicode-bidi:isolate}
+.resultMetrics dt,.resultMetrics dd,.repayment-list td{font-size:12px;line-height:1.5}
+.report-controls{grid-template-columns:repeat(2,minmax(0,240px));gap:10px;justify-content:start;align-items:end}
+.report-controls h3{font-size:12px}.report-controls label{font-size:11px}.report-controls input{height:38px!important;min-height:38px!important}
+#resetSecond{grid-column:auto;width:100%;max-width:240px;min-height:38px;padding:8px;font-size:11px}
+.rate-error{grid-column:1/-1;margin:0;padding:8px;font-size:11px}
+.lien-rule{font-size:12px;color:var(--teal);padding:8px 0}
+@media(max-width:600px){.report-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.repayment-list td,.resultMetrics dt{font-size:10px}.repayment-list .amount,.resultMetrics dd{font-size:11px}.ratio-chip{font-size:9px}.repayment-list td:last-child{font-size:9px}}
+
+#secondAdjust{grid-column:1;grid-row:2}#afterAdjust{grid-column:1;grid-row:3}
+#resetSecond{grid-column:2;grid-row:2}
+.report-controls .rate-error{grid-column:2;grid-row:2;align-self:center;max-width:240px}
+.report-controls .rate-error[data-field="afterRate"]{grid-row:3}
+.report-controls:has(.rate-error:not([hidden])) #resetSecond{grid-row:4;grid-column:1}
+
+/* The personal installment is the final, taller row of the quote table. */
+.personal-installment-row{min-height:54px!important;background:#f0f6f7}
+.resultMetrics .personal-installment-row dt{font-size:14px;font-weight:700;display:flex;align-items:center;padding:12px 10px}
+.resultMetrics .personal-installment-row dd{font-size:16px;padding:12px 10px;align-content:center}
+.reportDisclaimer{display:none}
+.reportColumns:has(.personal-installment-row) .periods-block{margin:0;padding:0}
+@media(max-width:600px){.resultMetrics .personal-installment-row dt{font-size:12px}.resultMetrics .personal-installment-row dd{font-size:14px}}
+
+/* Keep employer and support aligned while the dependent rate is still empty. */
+@media(max-width:700px){.client-grid:has(#supportStatusField:not([hidden]))>label:has(#sector){grid-column:auto!important;width:100%!important;justify-self:stretch;text-align:right}.client-grid:has(#supportStatusField:not([hidden]))>#supportStatusField{grid-column:auto;width:100%;justify-self:stretch}.client-grid:has(#supportStatusField:not([hidden])) #sector{text-align:right;text-align-last:right}}
+.funding-explanation{display:grid;gap:4px;background:#f6f9fa;border-inline-start:3px solid #9ac8c5;padding:9px 10px;margin:10px 0;font-size:11px;line-height:1.7;color:#696578}
+.funding-explanation b{font-weight:600;color:#302153}.period-total .ratio-chip{white-space:nowrap}
+#rate::placeholder{font-size:11px;font-weight:400}
+
+/* Compact aligned inputs for personal and mortgage products. */
+.client-grid>#personalTermField,.client-grid>#rateField,.client-grid>#rateField.mortgage-rate-field{grid-column:auto;width:100%;justify-self:stretch}
+.client-grid>#rateField{max-width:300px}
+.client-grid>label:has(#sector){width:100%!important;grid-column:auto!important;justify-self:stretch;text-align:right}
+.client-grid #sector{text-align:right;text-align-last:right}
+:is(#birth,#hire)::placeholder{font-size:13px;font-weight:400;color:#aaa6b5}
+#birth{text-align:left}
+.site-footer{padding-top:8px;padding-bottom:20px;margin-top:-8px}
+.rate-heading{align-items:start;min-height:42px}
+@media(max-width:700px){.client-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.client-grid>#rateField{max-width:none}.rate-heading{min-height:48px}}
+
+/* Annual rate and its optional manual toggle share one compact line. */
+.rate-field{display:flex;flex-direction:column;gap:6px;min-width:0;font-size:12px;font-weight:700;color:#58546e}
+.rate-entry{display:flex;align-items:center;gap:9px;direction:rtl}
+.rate-entry>.input-control,.rate-entry>input{flex:1;min-width:0}
+.rate-entry input:not([type=checkbox]){text-align:center}
+.rate-entry>.rate-mode{display:flex;flex-direction:row;align-items:center;gap:5px;font-size:10px;font-weight:400;line-height:1.6;color:#7b788e;max-width:100px;flex:0 0 88px}
+.rate-entry .rate-mode input{width:14px;min-height:14px;flex:0 0 14px;padding:0}
+.client-grid:has(#supportStatusField:not([hidden])){grid-template-columns:repeat(6,minmax(0,1fr))}
+.client-grid:has(#supportStatusField:not([hidden]))>label{grid-column:span 2!important}
+.client-grid:has(#supportStatusField:not([hidden]))>#rateField{grid-column:span 4;width:100%;max-width:360px}
+#rateTitle{font-size:12px;min-height:19px;text-align:right}
+.input-control{position:relative;display:block;min-width:0;width:100%}
+.input-control>input{padding-left:29px}
+.input-control:has(>input[hidden]){display:none!important}
+.clear-field{position:absolute;left:3px;top:50%;transform:translateY(-50%);width:25px;height:30px;min-height:30px;display:grid;place-items:center;padding:0;background:transparent;color:#9b95a8;font-size:18px;line-height:1;border-radius:4px;font-weight:400}
+.clear-field:hover,.clear-field:focus-visible{color:#008d8c;background:#eef6f6}
+.input-control:has(>.hijri-input)>input{padding-left:10px;padding-right:29px}
+.input-control:has(>.hijri-input)>.clear-field{left:auto;right:3px}
+.calculation-actions{display:flex;justify-content:flex-start;margin:0 0 8px}
+.calculation-actions .new-client{position:static;background:#eef7f6;border:1px solid #c9e4e0;color:#087f78;box-shadow:none;border-radius:6px;min-height:35px;font-size:12px;padding:6px 13px}
+.calculation-actions .new-client span{display:inline;margin-inline-end:4px}
+.calculation-actions+.product-nav{margin-top:8px}
+.site-footer{font-size:12px;color:#746c84;font-weight:500}
+@media(max-width:700px){
+ .client-grid:has(#supportStatusField:not([hidden]))>label:has(#salary),.client-grid:has(#supportStatusField:not([hidden]))>label:has(#birth){grid-column:span 3!important}
+ .client-grid:has(#supportStatusField:not([hidden]))>label:has(#sector){grid-column:1/-1!important}
+ .client-grid:has(#supportStatusField:not([hidden]))>#rateField{max-width:none}
+ .rate-entry{gap:5px}.rate-entry>.rate-mode{flex-basis:82px;font-size:9px}
+ .site-footer{font-size:11px}
+}
+
+.client-grid:has(#supportStatusField:not([hidden]))>#rankField,.client-grid:has(#supportStatusField:not([hidden]))>#pilotField{grid-column:1/-1!important}
+.input-control>textarea{padding-left:29px}
+
+.request-reset{background:#edf7f6;color:#008d8c;border:1px solid #cde4e2;border-radius:6px;font-size:11px;min-height:36px;padding:7px 12px;margin-top:10px}
+@media(max-width:700px){
+ .client-grid:has(#supportStatusField:not([hidden])){grid-template-columns:repeat(8,minmax(0,1fr));column-gap:8px}
+ .client-grid:has(#supportStatusField:not([hidden]))>label:has(#salary),.client-grid:has(#supportStatusField:not([hidden]))>label:has(#birth){grid-column:span 4!important}
+ .client-grid:has(#supportStatusField:not([hidden]))>#supportStatusField{grid-column:span 3!important}
+ .client-grid:has(#supportStatusField:not([hidden]))>#rateField{grid-column:span 5}
+ #supportStatus{padding-inline:6px 20px}
+}
+
+/* All monetary outputs share a centered visual axis. */
+.resultMetrics dd{display:flex;align-items:center;justify-content:center;gap:4px;text-align:center}
+.schedule td.payment-cell,.schedule td.duration-cell,.schedule td:has(>.amount){text-align:center}
+.mortgage-config output{justify-content:center;text-align:center}
+.down-payment-breakdown>label{text-align:center}
+.down-payment-breakdown:has(>#packageBreakdownField[hidden]){grid-template-columns:minmax(0,1fr);justify-items:center}
+.down-payment-breakdown:has(>#packageBreakdownField[hidden])>label:not([hidden]){width:calc((100% - 14px)/2);max-width:320px;min-width:140px;justify-self:center}
+.report-controls:has(#secondAdjust[hidden]) #afterAdjust{grid-column:1;grid-row:2}
+.report-controls:has(#secondAdjust:not([hidden])):has(#afterAdjust:not([hidden])){grid-template-columns:repeat(2,minmax(0,240px));justify-content:center;gap:10px}
+.report-controls:has(#secondAdjust:not([hidden])):has(#afterAdjust:not([hidden])) #secondAdjust{grid-column:1;grid-row:2}
+.report-controls:has(#secondAdjust:not([hidden])):has(#afterAdjust:not([hidden])) #afterAdjust{grid-column:2;grid-row:2}
+.report-controls:has(#secondAdjust:not([hidden])):has(#afterAdjust:not([hidden])) #resetSecond{grid-column:1/-1;grid-row:3;justify-self:center;min-height:38px;height:38px;font-size:11px;line-height:1.4;padding:4px 8px}
+.report-controls:has(#secondAdjust:not([hidden])):has(#afterAdjust:not([hidden])) .rate-error{grid-column:1/-1;grid-row:4;max-width:none}
+.site-footer{font-size:14px;font-weight:600;color:#61566f;margin-top:-12px;padding-top:4px}
+@media(max-width:600px){.report-controls:has(#secondAdjust:not([hidden])):has(#afterAdjust:not([hidden])){grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.site-footer{font-size:13px}}
+
+/* Direct, compact support and retirement choices. */
+.choice-field{display:flex;flex-direction:column;gap:7px;min-width:0;font-size:12px;font-weight:700;color:#58546e}
+.choice-buttons{display:flex;gap:5px;min-height:40px}
+.choice-buttons button{flex:1;min-width:0;min-height:40px;padding:7px 8px;background:#fff;color:#777187;border:1px solid #d8d6e2;border-radius:7px;font-size:11px;line-height:1.5}
+.choice-buttons button[aria-pressed=true]{background:#edf7f6;color:#008d8c;border-color:#008d8c;font-weight:700}
+.choice-buttons button:focus-visible,.support-switch:focus-visible{outline:2px solid #008d8c;outline-offset:3px}
+.support-switch{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px;padding:7px 10px;background:#fff;color:#777187;border:1px solid #d8d6e2;border-radius:7px;font-size:12px;font-weight:700}
+.switch-track{display:block;position:relative;width:34px;height:20px;flex:0 0 34px;background:#cac7d3;border-radius:20px}
+.switch-track:after{content:"";position:absolute;top:3px;right:3px;width:14px;height:14px;background:white;border-radius:50%;transition:transform .15s}
+.support-switch[aria-checked=true]{background:#edf7f6;color:#008d8c;border-color:#008d8c}
+.support-switch[aria-checked=true] .switch-track{background:#008d8c}
+.support-switch[aria-checked=true] .switch-track:after{transform:translateX(-14px)}
+.client-grid:has(#supportStatusField:not([hidden]))>#supportStatusField{grid-column:span 2}
+@media(max-width:700px){.client-grid:has(#supportStatusField:not([hidden]))>#supportStatusField{grid-column:span 3}.choice-buttons button{font-size:10px;padding-inline:5px}}
+
+@media(max-width:700px){.support-switch{font-size:10px;gap:5px;padding-inline:6px;white-space:nowrap}.switch-track{width:30px;flex-basis:30px}.support-switch[aria-checked=true] .switch-track:after{transform:translateX(-10px)}}
+
+
+.funding-explanation>div,.first-down-payment-total{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.funding-explanation dd,.first-down-payment-total dd{direction:ltr;unicode-bidi:isolate;text-align:left;white-space:nowrap;font-weight:700;color:var(--purple)}
+.first-down-payment-total{margin-top:12px;padding:9px 10px;border-top:1px solid var(--line);font-weight:700;font-size:.83rem}
+.sharing-notes{padding:0;border:0;min-width:0;margin:0}
+.sharing-notes legend{margin-bottom:6px;font-size:.82rem;font-weight:700;color:#58546e}
+#noteRows{display:grid;gap:7px}
+.sharing-notes .text-button{margin-top:5px}
+
+:is(#birth,#hire)::placeholder{direction:rtl;text-align:right;color:#aaa6b3;font-size:14px;font-weight:400}
+label .birth-hint{display:block;font-size:10px;line-height:1.5;font-weight:400;color:#71918f;margin-top:-1px}
+
+
+.client-grid{column-gap:18px;row-gap:32px;padding-bottom:20px}
+:is(.client-grid,.retirement-fields)>label:has(.hijri-input){position:relative}
+:is(.client-grid,.retirement-fields)>label>.birth-hint{position:absolute;top:100%;inset-inline:0;margin-top:4px;line-height:16px}
+@media(max-width:700px){.client-grid{column-gap:12px;row-gap:32px}}
+
+.site-footer .update-app{display:block;margin:8px auto 0;font-size:11px;font-weight:400;padding:4px 8px}
+
+.retirement-fields{row-gap:32px}
+
+.purchase-options{margin-top:16px;gap:12px}.purchase-options .support-switch{width:100%}
+
+/* Property choices keep equal widths and balanced rows. */
+.property-tabs{display:flex;flex-wrap:wrap;gap:7px}
+.property-tabs button{flex:1 1 calc(33.333% - 7px);min-height:40px}
+@media(max-width:700px){.property-tabs button{flex-basis:calc(50% - 7px)}}
+
+/* Compact, mutually exclusive mortgage choices. */
+.client-grid:has(#supportStatusField:not([hidden]))>#supportStatusField{grid-column:span 3!important;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:580px;width:100%;align-items:end}
+ .client-grid:has(#supportStatusField:not([hidden]))>#rateField{grid-column:span 3;max-width:none;align-self:end}
+#supportStatusField>span{grid-column:1/-1}
+#supportStatusField .purchase-options{display:contents;margin:0}
+#supportStatusField .purchase-options[hidden]{display:none}
+#supportStatusField .support-switch{width:100%;min-height:38px}
+.extra-down-payment{font-size:12px;color:var(--teal)}
+.extra-down-payment summary{cursor:pointer;padding:8px 0;font-weight:700;width:fit-content}
+.extra-down-payment label{max-width:320px;margin-top:4px}
+@media(max-width:700px){.client-grid:has(#supportStatusField:not([hidden]))>#supportStatusField{grid-column:1/-1!important;gap:6px;max-width:none}.client-grid:has(#supportStatusField:not([hidden]))>#rateField{grid-column:1/-1}#supportStatusField .support-switch{font-size:11px;padding-inline:7px}.extra-down-payment{font-size:11px}}
+
+.sharing-language{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;margin-bottom:12px;border-bottom:1px solid var(--line);font-size:.82rem;font-weight:700}.sharing-language .support-switch{width:auto;min-width:110px;direction:ltr;justify-content:space-between}.sharing-language .switch-track{direction:rtl}#sharingDialog{max-height:calc(100dvh - 28px);overflow-y:auto}
+
+/* Shared type scale across financing reports and the sharing form. */
+#report :is(.resultMetrics dt,.schedule th,.schedule td,.phase-details,.draw-payments){font-size:.8125rem;line-height:1.5}
+#report :is(.resultMetrics dd,.schedule .payment-cell,.schedule td>.amount,.phase-card-top strong){font-size:.9375rem;font-weight:700;line-height:1.5}
+#report .schedule td .amount{display:inline-block;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#report .ratio-chip{font-size:.75rem}
+.sharing-notes legend{font-size:.875rem}
+.sharing-notes .note-row input{font-size:1rem}
+@media(max-width:600px){
+ #report :is(.resultMetrics dt,.schedule th,.schedule td){font-size:.75rem}
+ #report :is(.resultMetrics dd,.schedule .payment-cell,.schedule td>.amount){font-size:.875rem}
+ #report .schedule .payment-cell{white-space:normal;overflow-wrap:anywhere}
+}
