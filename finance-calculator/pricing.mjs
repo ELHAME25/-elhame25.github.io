@@ -8,7 +8,7 @@ export const pricingReference={
   civil:[[3000,5.59,5.99,4.99],[5000,4.69,5.09,4.59],[8000,4.69,5.09,4.25],[10000,3.52,3.92,3.49],[20000,3.09,3.49,2.99],[25000,2.99,3.39,2.44],[40000,2.65,3.05,2.19],[70000,2.59,2.99,2.09]],
   military:[[3000,5.85,6.25,5.25],[5000,5.26,5.66,5.16],[8000,5.05,5.45,4.61],[10000,3.67,4.07,3.64],[20000,3.26,3.66,2.24],[25000,3.06,3.46,2.51],[40000,2.65,3.05,2.19],[70000,2.59,2.99,2.09]],
   corporation:[[3000,6.12,6.52,5.52],[5000,5.54,5.94,5.44],[8000,5.00,5.40,4.56],[10000,3.70,4.10,3.67],[20000,3.16,3.56,3.06],[25000,3.06,3.46,2.51],[40000,2.79,3.19,2.33],[70000,2.73,3.13,2.23]],
-  retired:[[3000,5.59,5.99,4.99],[5000,4.69,5.09,4.59],[8000,4.69,5.09,4.25],[10000,3.52,3.92,3.49],[20000,3.09,3.49,2.99],[25000,2.99,3.39,2.44],[40000,2.65,3.05,2.19],[70000,2.59,2.99,2.09]],
+  retired:[[2000,5.59,5.99,4.99],[5000,4.69,5.09,4.59],[8000,4.69,5.09,4.25],[10000,3.52,3.92,3.49],[20000,3.09,3.49,2.99],[25000,2.99,3.39,2.44],[40000,2.65,3.05,2.19],[70000,2.59,2.99,2.09]],
   trainee:[[2000,7.99,null,null],[5000,7.99,null,null],[20000,7.99,null,null]],
   unapproved:[[15000,6.35,6.75,6.30],[20000,6.21,6.61,6.16],[25000,6.15,6.55,6.10],[40000,6.10,6.50,6.05],[70000,6.00,6.40,5.95]],
   nonSaudi:[[5000,6.40,6.80,5.81],[8000,5.15,5.55,4.55],[10000,5.00,5.40,3.80],[20000,4.50,4.90,3.25],[25000,4.40,4.80,4.19],[40000,4.30,4.70,4.10],[70000,4.05,4.45,4.00]],
@@ -18,7 +18,12 @@ export const pricingReference={
  mortgage:{months:[60,120,180,240,300,360],supported:[4.05,4.25,4.57,4.90,5.25,5.56],unsupported:[5.30,5.40,5.50,5.80,6.20,6.60],lienUnsupported:[5.90,6.15,6.40,6.65,7.15,7.40]}
 };
 export const personalClasses={privateA:{minimum:5000,months:60},privateB:{minimum:8000,months:48},privateC:{minimum:10000,months:36},unapproved:{minimum:15000,months:12}};
-export function validatePersonalClass(sector,income){const rule=personalClasses[sector];if(rule&&income<rule.minimum)throw Error(sector==='unapproved'?'الحد الأدنى للراتب لجهة غير معتمدة هو 15,000 ريال.':'الحد الأدنى للراتب لفئة '+sector.slice(-1)+' هو '+rule.minimum.toLocaleString('en-US')+' ريال.');}
+export function validatePersonalClass(sector,income){
+ if(sector==='bank')throw Error('التمويل الشخصي لموظف البنك موقوف حاليًا.');
+ if(sector==='retired'&&income<2000)throw Error('الحد الأدنى للراتب التقاعدي للتمويل الشخصي هو 2,000 ريال.');
+ const rule=personalClasses[sector];
+ if(rule&&income<rule.minimum)throw Error(sector==='unapproved'?'الحد الأدنى للراتب لجهة غير معتمدة هو 15,000 ريال.':'الحد الأدنى للراتب لفئة '+sector.slice(-1)+' هو '+rule.minimum.toLocaleString('en-US')+' ريال.');
+}
 export function personalRate(sector,income,product='new'){
  validatePersonalClass(sector,income);
  const col={new:1,refinance:2,buyout:3}[product];
@@ -34,8 +39,10 @@ const decemberFixedMortgageRates={
  supported:[4.10,4.12,4.17,4.20,4.25,4.30,4.34,4.40,4.45,4.50,4.60,4.65,4.70,4.80,4.85,4.90,5.00,5.10,5.15,5.20,5.30,5.35,5.40,5.45,5.50,5.55],
  unsupported:[4.05,4.49,4.80,5.20,5.49,6.00]
 };
+export const residentMortgageProperties=['ready','offplan'];
 export function mortgageRate(months,support,property='ready',resident=false,product){
- if(resident&&['ready','offplan'].includes(property)){
+ if(resident){
+  if(!residentMortgageProperties.includes(property))throw Error('تمويل المقيم متاح للشراء الجاهز والبيع على الخارطة.');
   const minimum=property==='ready'?24:1;
   if(!Number.isInteger(months)||months<minimum||months>240)throw Error('مدة تمويل المقيم '+(property==='ready'?'للشراء الجاهز من 24':'للبيع على الخارطة من 1')+' إلى 240 شهرًا، مع مراعاة الحد الأعلى للعمر.');
   return residentMortgageRates[property][residentMortgageRates.months.findIndex(max=>months<=max)];

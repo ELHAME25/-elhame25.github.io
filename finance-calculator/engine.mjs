@@ -1,4 +1,4 @@
-import {personalClasses,validatePersonalClass,financingDeductions} from './pricing.mjs?v=55beafea17d198d4';
+import {personalClasses,validatePersonalClass,financingDeductions,residentMortgageProperties} from './pricing.mjs?v=e3ea02a7f3a4c07b';
 export const ranks = {
  'جندي / جندي أول':[44,44], 'عريف':[46,46], 'وكيل رقيب':[48,48], 'رقيب / رقيب أول':[50,50], 'رئيس رقباء':[52,52],
  'ملازم / ملازم أول':[44,42], 'نقيب':[48,46], 'رائد':[50,48], 'مقدم':[52,50], 'عقيد':[54,52], 'عميد':[56,54], 'لواء':[58,56]
@@ -48,16 +48,23 @@ export function hijriDate(value,years=0) {
  const leap=year=>(11*year+14)%30<11;
  const last=year=>m===12?(leap(year)?30:29):m%2?30:29;
  if(y>=1700)throw Error('التاريخ الميلادي غير مقبول، أدخل التاريخ الهجري.');
- if(m<1||m>12||d<1||d>last(y)||y<1250||y>1600)throw Error('أدخل تاريخًا هجريًا صالحًا.');
+ if(m<1||m>12||d<1||d>30||y<1250||y>1600)throw Error('أدخل تاريخًا هجريًا صالحًا.');
  const year=y+years;
  // التحويل الحسابي من ورقة Operation، مساري AT32 وAN32.
- const julian=Math.floor((11*year+3)/30)+354*year+30*m-Math.floor((m-1)/2)+Math.min(d,last(year))+1948440-385;
+ const julian=Math.floor((11*year+3)/30)+354*year+30*m-Math.floor((m-1)/2)+(years?Math.min(d,last(year)):d)+1948440-385;
  const j=julian+68569, century=Math.floor(4*j/146097);
  const rem=Math.floor(j-(146097*century+3)/4), yearPart=Math.floor(4000*(rem+1)/1461001);
  const elapsed=rem-Math.floor(1461*yearPart/4)+31, monthPart=Math.floor(80*elapsed/2447);
  const day=elapsed-Math.floor(2447*monthPart/80), shift=Math.floor(monthPart/11);
  const month=monthPart+2-12*shift, gregorianYear=100*(century-49)+yearPart+shift;
- return new Date(Date.UTC(gregorianYear,month-1,day)).toISOString().slice(0,10);
+ const date=new Date(Date.UTC(gregorianYear,month-1,day)).toISOString().slice(0,10);
+ // تقويم أم القرى قد يثبت اليوم 30 في شهر ينتهي حسابيًا عند 29.
+ if(d>last(y)){
+  const enteredDate=years?hijriDate(value):date;
+  const official=ummAlQuraAnniversary([d,m,y],enteredDate,0);
+  if(ummAlQuraParts(Date.parse(official)).join('-')!==[y,m,d].join('-'))throw Error('أدخل تاريخًا هجريًا صالحًا.');
+ }
+ return date;
 }
 const ummAlQura=new Intl.DateTimeFormat('en-US',{
  calendar:'islamic-umalqura',numberingSystem:'latn',timeZone:'UTC',
@@ -80,11 +87,10 @@ export function gregorianToHijri(value){
  const hijri=[hDay,hMonth,hYear].map(part=>String(part).padStart(2,'0')).join('-');
  return {gregorian,hijri};
 }
-function convertedBirthAnniversary(x,years){
- const [day,month,year]=x.birthHijri.split('-').map(Number);
+function ummAlQuraAnniversary([day,month,year],birth,years){
  const target=(year+years)*10000+month*100+day;
- const birthDay=Date.parse(x.birth)/dayMs;
- let earliest=birthDay+354*years-2,latest=birthDay+355*years+2;
+ const birthDay=Date.parse(birth)/dayMs;
+ let earliest=birthDay+354*years-7,latest=birthDay+355*years+7;
  // Select the last available day when the anniversary month is shorter.
  while(latest-earliest>1){
   const middle=Math.floor((earliest+latest)/2);
@@ -108,14 +114,17 @@ function ageYears(start,end){
  return (Date.parse(end)-Date.parse(start))/86400000/average;
 }
 function ageDates(x,years){
- if(x.birthConverted)return convertedBirthAnniversary(x,years);
  return x.birthHijri?hijriDate(x.birthHijri,years):addMonths(x.birth,years*12);
+}
+function residentAgeDate(x,years){
+ return x.birthHijri?ummAlQuraAnniversary(x.birthHijri.split('-').map(Number),x.birth,years):ageDates(x,years);
 }
 const personalTermBySector=Object.fromEntries(Object.entries(personalClasses).map(([key,value])=>[key,value.months]));
 function personalMonthsAvailable(x,retirementAge){
  // حاسبة الرياض، Operation!Q42:Q46 وR46.
  const age=ageYears(x.birth,x.today);
- const ceiling=retirementAge??70;
+ if(retirementAge===null)return Math.max(0,Math.min(60,monthsBetween(x.today,ageDates(x,75))));
+ const ceiling=retirementAge;
  const months=x.birthHijri?Math.floor((ceiling-age-Math.round(age*11/355*100)/100)*12+1e-9):monthsBetween(x.today,ageDates(x,ceiling));
  return Math.max(0,Math.min(personalTermBySector[x.sector]??60,months-2));
 }
@@ -296,17 +305,22 @@ function flexibleRequest(result,x){
  const total=lockedTotal+variableTotal*scale;
  return finalizeFlexible(result,x,rows,x.flexMethod==='amount'?request:total/factor);
 }
+export function validateMortgageIncome({income,sector,resident}){
+ if(!(income>0&&income<15000))return;
+ if(resident)throw Error('الحد الأدنى للراتب للتمويل العقاري للمقيم هو 15,000 ريال.');
+ if(sector==='unapproved')throw Error('الحد الأدنى للراتب للتمويل العقاري لجهة غير معتمدة هو 15,000 ريال.');
+}
 export function mortgageWindow(x){
- if(x.sector==='unapproved'&&x.income>0&&x.income<15000)throw Error('الحد الأدنى للراتب للتمويل العقاري لجهة غير معتمدة هو 15,000 ريال.');
+ validateMortgageIncome(x);
  validateBirth(x);
- if(x.resident&&ageDates(x,28)>x.today)throw Error('الحد الأدنى لعمر المقيم عند التقديم هو 28 سنة.');
+ if(x.resident&&residentAgeDate(x,28)>x.today)throw Error('الحد الأدنى لعمر المقيم عند التقديم هو 28 سنة.');
  const retirementAge=retirementAgeFor(x);
  const alreadyRetired=retirementAge===null;
  const retireDate=alreadyRetired?null:ageDates(x,retirementAge);
  const age=ageYears(x.birth,x.today);
  const adjustedAge=x.birthHijri?age+Math.round(age*11/355*100)/100:age;
  const workLeft=alreadyRetired?0:Math.max(0,x.birthHijri?Math.floor((retirementAge-adjustedAge)*12+1e-9)-2:monthsBetween(x.today,retireDate));
- const toMaximumAge=x.resident?monthsBetween(x.today,ageDates(x,55)):x.birthHijri?Math.floor((75-adjustedAge)/365.2425*354.367*12):monthsBetween(x.today,ageDates(x,75));
+ const toMaximumAge=x.resident?monthsBetween(x.today,residentAgeDate(x,55)):x.birthHijri?Math.floor((75-adjustedAge)/365.2425*354.367*12):monthsBetween(x.today,ageDates(x,75));
  if(x.resident&&toMaximumAge<1)throw Error('يجب ألا يتجاوز عمر المقيم 55 سنة عند سداد آخر قسط؛ لا توجد مدة تمويل متاحة.');
  const maxMonths=Math.min(x.resident?240:360,Math.max(0,toMaximumAge),(alreadyRetired||x.after)?360:workLeft);
  return {retirementAge,alreadyRetired,retireDate,workLeft,maxMonths};
@@ -317,6 +331,7 @@ function validateMortgageMinimum(result){
  return result;
 }
 export function calculate(x) {
+ if(x.resident&&!residentMortgageProperties.includes(x.type))throw Error('تمويل المقيم متاح للشراء الجاهز والبيع على الخارطة.');
  if(x.type==='land')x={...x,support:'none'};
  const fixed=x.repayment==='fixed';
  if(!fixed&&(Number(x.personalMonths>0)+x.debts.filter(d=>d.amount>0&&d.months>0).length)>1)throw Error('التمويل العقاري المرن يسمح بالتزام واحد فقط.');
