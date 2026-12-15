@@ -1,7 +1,7 @@
 import {installUpdates} from './updates.mjs?v=50e6fde898dca20e';
 import {personalRate,mortgageRate,financingDeductions,personalClasses} from './pricing.mjs?v=c762c1aec6418e65b';
 import {stages,approvalDraws} from './draws.mjs?v=d697f464270110f1';
-import {ranks,validateBirth,hijriDate,gregorianToHijri,calculatePersonal,calculate,mortgageWindow,estimatePension,propertyFunding} from './engine.mjs?v=0b0ed707bc493807';
+import {ranks,validateBirth,hijriDate,gregorianToHijri,calculatePersonal,calculate,mortgageWindow,estimatePension,propertyFunding} from './engine.mjs?v=1103a7ad6992cfc8';
 import {prepareReport,downloadReport,shareReport,invalidateReport} from './pdf.mjs?v=2010e1a013c6bf5e';
 const $=id=>document.getElementById(id), num=id=>readAmount($(id).value);
 const companyMode=new URLSearchParams(window.location.search).get('company')==='1';
@@ -62,7 +62,7 @@ function durationYears(months){const years=Math.floor(months/12),rest=months%12;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const supportChoice=()=>state.property==='land'||$('supportStatus').value==='none'?'none':state.property==='self'?'monthly':$('support').value;
 const fundingAmount=n=>Number(n).toLocaleString('en-US',{maximumFractionDigits:2})+' ريال';
-const money=n=>`<span class="amount" dir="ltr">${fmt(n)}</span> <span class="currency">ريال</span>`;
+const money=(n,showHalalas=false)=>`<span class="amount" dir="ltr">${showHalalas?Number(n).toLocaleString('en-US',{maximumFractionDigits:2}):fmt(n)}</span> <span class="currency">ريال</span>`;
 const state={supportKind:'monthly',product:'personal',property:'ready',secondProperty:false,resident:false,rates:{personal:'',mortgage:''},methods:{personal:'max',fixed:'max',flex:'max'},requests:{personal:'',fixed:'',flex:''},afterDeduction:null,second:null,fixedBefore:null,fixedAfter:null,term:null,afterMonths:null,durationMode:'maximum',quote:null,manualMode:'approval',personalTerm:60,personalKind:null,rateModes:{personal:'auto',mortgage:'auto'},manualRates:{personal:'',mortgage:''},settlements:{buyout:'',refinance:''}};
 $('rank').innerHTML=Object.keys(ranks).map(r=>`<option>${r}</option>`).join('');
 $('termYears').innerHTML='<option value="">المدة القصوى</option><option value="custom" disabled>مدة بالأشهر</option>'+[5,10,15,20,25,30].map(year=>`<option value="${year*12}">${durationYears(year*12)}</option>`).join('');

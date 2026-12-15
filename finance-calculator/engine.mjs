@@ -27,11 +27,18 @@ export function monthsBetween(start,end) {
  const span=(b[0]-a[0])*12+b[1]-a[1];
  return span-(addMonths(start,span)>end?1:0);
 }
-// جدول المستخدم: التقريب إلى شريحة الألف التالية مؤقتًا، و10,000 فأعلى = 416.
+// نقاط المطابقة مع ورقة «مصفوفة الدعم 5» في إكسل بنك الرياض.
+const monthlySupportByIncomeBand = [1350, 1206, 1073, 955, 850, 757, 673, 599];
+
 export function monthlySupport(income) {
- if(income>=10000)return 416;
- const band=Math.max(3000,Math.ceil(income/1000)*1000);
- return {3000:1350,4000:1206,5000:1073,6000:955,7000:850,8000:757,9000:673,10000:416}[band];
+ if(income>10000)return 416;
+ const eligibleIncome=Math.max(3000,income);
+ const bandIndex=Math.floor((eligibleIncome-3000)/1000);
+ const bandStart=3000+bandIndex*1000;
+ const bandSupport=monthlySupportByIncomeBand[bandIndex];
+ if(eligibleIncome===bandStart)return bandSupport;
+ const nextBandSupport=monthlySupportByIncomeBand[bandIndex+1];
+ return Math.round((bandSupport+(nextBandSupport-bandSupport)*(eligibleIncome-bandStart)/1000)*1000)/1000;
 }
 const arabicDigits='٠١٢٣٤٥٦٧٨٩';
 export function hijriDate(value,years=0) {
