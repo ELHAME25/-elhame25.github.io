@@ -1,0 +1,13 @@
+{
+  "siteName": "دليل فرص المملكة",
+  "tagline": [
+    "التنفيذ",
+    "النتائج",
+    "الأثر"
+  ],
+  "dataBase": "data/",
+  "enableVcard": true,
+  "pageSize": 24,
+  "updatedLabel": "آخر تحديث للبيانات",
+  "officeLimit": 12
+}
