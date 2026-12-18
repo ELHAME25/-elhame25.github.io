@@ -1,0 +1,4540 @@
+[
+  {
+    "c": "161",
+    "n": "المنسك",
+    "city": "أبها",
+    "cityRaw": "أبها",
+    "sec": "",
+    "lat": 18.2235625,
+    "lon": 42.5614375,
+    "nb": "المنسك",
+    "candidateCoordinates": {
+      "lat": 18.223562,
+      "lon": 42.561437,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "المنسك",
+          "city": "ابها",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع المنسك (2)",
+          "sourceStreet": "أبو هريرة",
+          "sourceRowID": "5095"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "161"
+    }
+  },
+  {
+    "c": "500",
+    "n": "فرع أبها الرئيسي",
+    "city": "أبها",
+    "cityRaw": "أبها",
+    "sec": "",
+    "lat": 18.212646,
+    "lon": 42.49931,
+    "nb": "العزيزي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "520",
+    "n": "فرع أبوعريش",
+    "city": "أبو عريش",
+    "cityRaw": "أبو عريش",
+    "sec": "",
+    "lat": 16.975386,
+    "lon": 42.828153,
+    "nb": "الربيع",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "501",
+    "n": "فرع أحد المسارحة",
+    "city": "أحد المسارحة",
+    "cityRaw": "أحد المسارحة",
+    "sec": "",
+    "lat": 16.71116,
+    "lon": 42.948797,
+    "nb": "العز",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "304",
+    "n": "فرع الهفوف الرئيسي",
+    "city": "الأحساء",
+    "cityRaw": "الأحساء",
+    "sec": "",
+    "lat": 25.381358,
+    "lon": 49.590013,
+    "nb": "الفاضلية",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_district_column_composite_branch_identity_street_and_exact_locator_pin",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "304",
+      "previousNeighborhood": "التعاون",
+      "reviewReason": "Only table row3768 matches Hofuf branch name and Ali Ibn Abi Talib street. Conflicting row3026 names Dhahran Street; fresh locator identifies that different branch as code340/id1670, so reject row3026 for304.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "sourceRowID": "3768",
+          "sourceName": "فرع الهفوف",
+          "sourceCity": "الهفوف",
+          "sourceStreet": "علي أبي طالب",
+          "nb": "الفاضلية"
+        },
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "id": "1638",
+          "codeTitle": "304. Al Hofuf",
+          "name": "فرع الهفوف الرئيسي",
+          "city": "الاحساء",
+          "address": "شارع علي بن أبي طالب , الاحساء , الاحساء",
+          "addressEN": "Ali Ibn Abi Talib St. , AL-AHSSA , AL-AHSSA",
+          "lat": 25.381358,
+          "lon": 49.590013,
+          "phone": "013-586-1960"
+        }
+      ]
+    }
+  },
+  {
+    "c": "305",
+    "n": "فرع المبرز",
+    "city": "الأحساء",
+    "cityRaw": "الأحساء",
+    "sec": "",
+    "lat": 25.402853,
+    "lon": 49.581683,
+    "nb": "الحزم",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الحزم",
+          "city": "المبرز",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع المبرز",
+          "sourceStreet": "الملك عبدالعزيز",
+          "sourceRowID": "3160"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "305"
+    }
+  },
+  {
+    "c": "317",
+    "n": "فرع الجفر",
+    "city": "الأحساء",
+    "cityRaw": "الأحساء",
+    "sec": "",
+    "lat": 25.37428,
+    "lon": 49.72018,
+    "nb": "",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "318",
+    "n": "فرع جامعة الملك فيصل",
+    "city": "الأحساء",
+    "cityRaw": "الأحساء",
+    "sec": "",
+    "lat": 25.3514722,
+    "lon": 49.5919722,
+    "nb": "العويمري",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "324",
+    "n": "فرع العيون",
+    "city": "الأحساء",
+    "cityRaw": "الأحساء",
+    "sec": "",
+    "lat": 25.5991087,
+    "lon": 49.5615138,
+    "nb": "ضاحي الامير سلطان الجنوبي",
+    "candidateCoordinates": {
+      "lat": 25.599109,
+      "lon": 49.561514,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "329",
+    "n": "فرع المدينة الصناعية",
+    "city": "الأحساء",
+    "cityRaw": "الأحساء",
+    "sec": "",
+    "lat": 25.40652,
+    "lon": 49.4656,
+    "nb": "الصناعي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "333",
+    "n": "فرع الشهابية",
+    "city": "الأحساء",
+    "cityRaw": "الأحساء",
+    "sec": "",
+    "lat": 25.352047,
+    "lon": 49.610818,
+    "nb": "الروضه",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "339",
+    "n": "مركز مبيعات الاحساء",
+    "city": "الأحساء",
+    "cityRaw": "الأحساء",
+    "sec": "",
+    "lat": 25.342373,
+    "lon": 49.559166,
+    "nb": "العزيزي الثاني",
+    "officialMapStatus": "reviewed",
+    "branchType": "sales-center"
+  },
+  {
+    "c": "352",
+    "n": "فرع المنيزلة",
+    "city": "الأحساء",
+    "cityRaw": "الأحساء",
+    "sec": "",
+    "lat": 25.384029,
+    "lon": 49.667556,
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "609",
+    "n": "فرع الارطاوية",
+    "city": "الارطاوية",
+    "cityRaw": "الارطاوية",
+    "sec": "",
+    "lat": 26.51135,
+    "lon": 45.34919,
+    "nb": "الخليج",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "215",
+    "n": "فرع الأفلاج",
+    "city": "ليلى",
+    "cityRaw": "ليلى",
+    "sec": "",
+    "lat": 22.30155809,
+    "lon": 46.73116343,
+    "nb": "العزيزية",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_district_column_composite_branch_identity_street_and_exact_locator_pin",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "215",
+      "previousNeighborhood": "العزيزي",
+      "reviewReason": "Table explicit district plus exact branch identity, street and locator pin; source city الافلاج is parent label, physical city ليلى is preserved.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "sourceRowID": "2114",
+          "sourceName": "فرع الافلاج",
+          "sourceCity": "الافلاج",
+          "sourceStreet": "الملك عبد العزيز",
+          "nb": "العزيزية"
+        },
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "id": "1589",
+          "codeTitle": "215. Al-Aflaj",
+          "name": "فرع الأفلاج",
+          "city": "الأفلاج",
+          "address": "طريق الملك عبد العزيز , الأفلاج , الأفلاج",
+          "addressEN": "King Abdulaziz Rd , AL-AFLAJ , AL-AFLAJ",
+          "lat": 22.30155809,
+          "lon": 46.73116343,
+          "phone": "011-682-1800"
+        }
+      ]
+    }
+  },
+  {
+    "c": "514",
+    "n": "فرع الباحة",
+    "city": "الباحة",
+    "cityRaw": "الباحة",
+    "sec": "",
+    "lat": 20.0134375,
+    "lon": 41.4671875,
+    "nb": "الحاوية",
+    "candidateCoordinates": {
+      "lat": 20.013437,
+      "lon": 41.467188,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الحاوية",
+          "city": "الباحة",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع الباحة 3 فئات صغيرة",
+          "sourceStreet": "الملك فهد",
+          "sourceRowID": "5534"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "514"
+    }
+  },
+  {
+    "c": "620",
+    "n": "فرع البكيرية",
+    "city": "البكيرية",
+    "cityRaw": "البكيرية",
+    "sec": "",
+    "lat": 26.1527625,
+    "lon": 43.653005,
+    "nb": "الملك عبدالله",
+    "candidateCoordinates": {
+      "lat": 26.152763,
+      "lon": 43.653005,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "coordinateVerification": "google_pin_corroborated_address_conflict"
+  },
+  {
+    "c": "311",
+    "n": "فرع الثقبة",
+    "city": "الثقبة",
+    "cityRaw": "الثقبة",
+    "sec": "",
+    "lat": 26.269221,
+    "lon": 50.196491,
+    "nb": "الثقبه",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "308",
+    "n": "فرع الجبيل",
+    "city": "الجبيل",
+    "cityRaw": "الجبيل",
+    "sec": "",
+    "lat": 26.99063,
+    "lon": 49.64489,
+    "nb": "التعاون",
+    "candidateCoordinates": {
+      "lat": 26.99063,
+      "lon": 49.64489,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "320",
+    "n": "فرع قاعدة الملك عبد العزيز البحرية",
+    "city": "الجبيل",
+    "cityRaw": "الجبيل",
+    "sec": "",
+    "lat": 26.96782,
+    "lon": 49.6743,
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "323",
+    "n": "فرع الجبيل الصناعية",
+    "city": "الجبيل",
+    "cityRaw": "الجبيل",
+    "sec": "",
+    "lat": 27.067676,
+    "lon": 49.537495,
+    "nb": "المنطقه الصناعي الثاني",
+    "officialMapStatus": "reviewed",
+    "candidateCoordinates": {
+      "lat": 26.99063,
+      "lon": 49.64489,
+      "status": "rejected_alternate",
+      "reason": "مرشح سابق لا يُستخدم؛ يخص نقطة الفرع 308، وأُثبتت نقطة 323 مستقلاً ببيانات الرقم والعنوان."
+    },
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "354",
+    "n": "فرع الفناتير",
+    "city": "الجبيل",
+    "cityRaw": "الجبيل",
+    "sec": "",
+    "lat": 27.146821,
+    "lon": 49.567073,
+    "nb": "الفناتير",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_exact_name_city_and_physical_pin",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "354",
+      "previousNeighborhood": "سدير",
+      "reviewReason": "Official English address explicitly says Al Fanateer District; live-expanded Arabic address and exact local pin match.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "id": "8813",
+          "codeTitle": "354. Al Fanateer",
+          "name": "فرع الفناتير",
+          "city": "الجبيل",
+          "address": "شارع الظهران - الفناتير , الجبيل , الجبيل",
+          "addressEN": "Dharan Rd - Al Fanateer District , AL-JUBAIL , AL-JUBAIL",
+          "lat": 27.146821,
+          "lon": 49.567073,
+          "phone": "013-363-0989"
+        }
+      ]
+    }
+  },
+  {
+    "c": "301",
+    "n": "فرع الخبر الرئيسي",
+    "city": "الخبر",
+    "cityRaw": "الخبر",
+    "sec": "",
+    "lat": 26.281134,
+    "lon": 50.211735,
+    "nb": "الخبر الشمالي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "312",
+    "n": "فرع جامعة الملك فهد",
+    "city": "الخبر",
+    "cityRaw": "الخبر",
+    "sec": "",
+    "lat": 26.307673,
+    "lon": 50.1549618,
+    "candidateCoordinates": {
+      "lat": 26.307673,
+      "lon": 50.154962,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "316",
+    "n": "الخبر - سيدات",
+    "city": "الخبر",
+    "cityRaw": "الخبر",
+    "sec": "",
+    "lat": 26.2999476,
+    "lon": 50.2216654,
+    "nb": "الخبر الشمالي",
+    "candidateCoordinates": {
+      "lat": 26.299948,
+      "lon": 50.221665,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "321",
+    "n": "فرع الملك عبد العزيز",
+    "city": "الخبر",
+    "cityRaw": "الخبر",
+    "sec": "",
+    "lat": 26.296928,
+    "lon": 50.2083,
+    "nb": "مدينه العمال",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "332",
+    "n": "حي البحر",
+    "city": "الخبر",
+    "cityRaw": "الخبر",
+    "sec": "",
+    "lat": 26.3500625,
+    "lon": 50.2284375,
+    "nb": "البحر",
+    "candidateCoordinates": {
+      "lat": 26.350062,
+      "lon": 50.228437,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_in_address_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "البحر",
+          "city": "الخبر",
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "basis": "official_locator_explicit_district_in_address_exact_branch_code",
+          "sourceName": "حي البحر",
+          "sourceAddress": "الخبر حي البحر طريق الكورنيش , الخبر",
+          "sourceLocationID": "1665"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "332"
+    }
+  },
+  {
+    "c": "335",
+    "n": "فرع الربوة",
+    "city": "الخبر",
+    "cityRaw": "الخبر",
+    "sec": "",
+    "lat": 26.344516,
+    "lon": 50.138103,
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "349",
+    "n": "فرع الراكة",
+    "city": "الخبر",
+    "cityRaw": "الخبر",
+    "sec": "",
+    "lat": 26.3626,
+    "lon": 50.197096,
+    "officialMapStatus": "reviewed",
+    "nb": "الراكة الشمالية",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_district_column_composite_branch_identity_street_and_exact_locator_pin",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "349",
+      "previousNeighborhood": null,
+      "reviewReason": "Explicit table district الراكة الشمالية with matching code, branch name, city and Khalid Ibn Al-Walid street; exact locator/local physical pin.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "sourceRowID": "3149",
+          "sourceName": "فرع الراكه",
+          "sourceCity": "الخبر",
+          "sourceStreet": "خالد بن الوليد",
+          "nb": "الراكة الشمالية"
+        },
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "id": "1678",
+          "codeTitle": "349. Al Rakah",
+          "name": "فرع الراكة",
+          "city": "الخبر",
+          "address": "شارع خالد ابن الوليد , الخبر , الخبر",
+          "addressEN": "Khaled Ibn Al Walid St. , AL-KHOBAR , AL-KHOBAR",
+          "lat": 26.3626,
+          "lon": 50.197096,
+          "phone": "013-810-0226"
+        }
+      ]
+    }
+  },
+  {
+    "c": "356",
+    "n": "فرع الخزامى",
+    "city": "الخبر",
+    "cityRaw": "الخبر",
+    "sec": "",
+    "lat": 26.1883482,
+    "lon": 50.1875068,
+    "nb": "الخزامى",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_exact_name_city_and_physical_pin",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "356",
+      "previousNeighborhood": "البحيره",
+      "reviewReason": "Live-expanded official address explicitly حي الخزامى with exact local pin.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "id": "8761",
+          "codeTitle": "356. Al Khozama",
+          "name": "فرع الخزامى",
+          "city": "الخبر",
+          "address": "حي الخزامى - طريق الملك خالد , الخبر , الخبر",
+          "addressEN": "Al Khuzama Dist. King Khalid Road , AL-KHOBAR , AL-KHOBAR",
+          "lat": 26.1883482,
+          "lon": 50.1875068,
+          "phone": "013-898-0335 <br/> 013-898-0446"
+        }
+      ]
+    }
+  },
+  {
+    "c": "359",
+    "n": "فرع العليا - الخبر",
+    "city": "الخبر",
+    "cityRaw": "الخبر",
+    "sec": "",
+    "lat": 26.2933889,
+    "lon": 50.1860793,
+    "nb": "العلي",
+    "candidateCoordinates": {
+      "lat": 26.293389,
+      "lon": 50.186079,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "365",
+    "n": "فرع الجسر",
+    "city": "الخبر",
+    "cityRaw": "الخبر",
+    "sec": "",
+    "lat": 26.20574,
+    "lon": 50.208396,
+    "nb": "الجسر",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "205",
+    "n": "فرع الخرج",
+    "city": "الخرج",
+    "cityRaw": "الخرج",
+    "sec": "",
+    "lat": 24.153751,
+    "lon": 47.302176,
+    "nb": "السليماني",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "211",
+    "n": "فرع المصانع الحربية",
+    "city": "الخرج",
+    "cityRaw": "الخرج",
+    "sec": "",
+    "lat": 24.143374,
+    "lon": 47.305514,
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "272",
+    "n": "خزامى الخرج",
+    "city": "الخرج",
+    "cityRaw": "الخرج",
+    "sec": "",
+    "lat": 24.1351704,
+    "lon": 47.2756681,
+    "nb": "الخزامي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "310",
+    "n": "فرع الخفجي",
+    "city": "الخفجي",
+    "cityRaw": "الخفجي",
+    "sec": "",
+    "lat": 28.43655,
+    "lon": 48.494443,
+    "nb": "الريان",
+    "candidateCoordinates": {
+      "lat": 28.43655,
+      "lon": 48.494443,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "314",
+    "n": "المنطقة المحايدة",
+    "city": "الخفجي",
+    "cityRaw": "الخفجي",
+    "sec": "",
+    "lat": 28.48663,
+    "lon": 48.4939,
+    "nb": "الفيصلي",
+    "candidateCoordinates": {
+      "lat": 28.48663,
+      "lon": 48.4939,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "291",
+    "n": "فرع الدلم",
+    "city": "الدلم",
+    "cityRaw": "الدلم",
+    "sec": "",
+    "lat": 23.99542293,
+    "lon": 47.13930948,
+    "nb": "العويمري",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "302",
+    "n": "فرع الدمام الرئيسي",
+    "city": "الدمام",
+    "cityRaw": "الدمام",
+    "sec": "وسط",
+    "lat": 26.4429163,
+    "lon": 50.1046308,
+    "nb": "الدواسر",
+    "officialMapStatus": "reviewed",
+    "serviceAudience": "business_services_only",
+    "serviceAudienceSource": "Riyad_Bank_Branches_By_City.xlsx — المراجعة، 2026-10-05"
+  },
+  {
+    "c": "303",
+    "n": "فرع شارع الأمير محمد",
+    "city": "الدمام",
+    "cityRaw": "الدمام",
+    "sec": "وسط",
+    "lat": 26.4402673933607,
+    "lon": 50.1076777813535,
+    "nb": "السوق",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "322",
+    "n": "فرع الجلوية",
+    "city": "الدمام",
+    "cityRaw": "الدمام",
+    "sec": "وسط",
+    "lat": 26.441974,
+    "lon": 50.079568,
+    "nb": "الجلوية",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "327",
+    "n": "فرع شارع بن خلدون",
+    "city": "الدمام",
+    "cityRaw": "الدمام",
+    "sec": "شرق",
+    "lat": 26.42631,
+    "lon": 50.1003,
+    "nb": "ابن خلدون",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "342",
+    "n": "فرع غرناطة",
+    "city": "الدمام",
+    "cityRaw": "الدمام",
+    "sec": "وسط",
+    "lat": 26.427534,
+    "lon": 50.072643,
+    "nb": "غرناطة",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "343",
+    "n": "حي بدر الدمام",
+    "city": "الدمام",
+    "cityRaw": "الدمام",
+    "sec": "غرب",
+    "lat": 26.420889,
+    "lon": 50.026028,
+    "nb": "بدر",
+    "candidateCoordinates": {
+      "lat": 26.420889,
+      "lon": 50.026028,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_in_address_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "بدر",
+          "city": "الدمام",
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "basis": "official_locator_explicit_district_in_address_exact_branch_code",
+          "sourceName": "حي بدر الدمام",
+          "sourceAddress": "الدمام حي بدر طريق الملك سعود بن عبدالعزيز , الدمام",
+          "sourceLocationID": "1672"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "343"
+    }
+  },
+  {
+    "c": "344",
+    "n": "فرع كورنيش الدمام",
+    "city": "الدمام",
+    "cityRaw": "الدمام",
+    "sec": "وسط",
+    "lat": 26.45567,
+    "lon": 50.11737,
+    "nb": "الشاطئ الغربي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "346",
+    "n": "فرع المريكبات",
+    "city": "الدمام",
+    "cityRaw": "الدمام",
+    "sec": "شرق",
+    "lat": 26.41262,
+    "lon": 50.108828,
+    "nb": "المريكبات",
+    "officialMapStatus": "reviewed",
+    "serviceAudience": "business_services_only",
+    "serviceAudienceSource": "Riyad_Bank_Branches_By_City.xlsx — المراجعة، 2026-10-05",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "المريكبات",
+          "city": "الدمام",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع المركبات",
+          "sourceStreet": "محمد بن فهد",
+          "sourceRowID": "3139"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "346"
+    }
+  },
+  {
+    "c": "347",
+    "n": "فرع الفيصلية",
+    "city": "الدمام",
+    "cityRaw": "الدمام",
+    "sec": "غرب",
+    "lat": 26.407382,
+    "lon": 50.060494,
+    "nb": "الفيصلية",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الفيصليه",
+          "city": "الدمام",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع الفيصلية",
+          "sourceStreet": "الملك فهد",
+          "sourceRowID": "3762"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "347"
+    }
+  },
+  {
+    "c": "348",
+    "n": "فرع الواحة",
+    "city": "الدمام",
+    "cityRaw": "الدمام",
+    "sec": "شرق",
+    "lat": 26.38613,
+    "lon": 50.09582,
+    "nb": "الواحة",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "350",
+    "n": "فرع الريان",
+    "city": "الدمام",
+    "cityRaw": "الدمام",
+    "sec": "شرق",
+    "lat": 26.412869,
+    "lon": 50.096231,
+    "nb": "الريان",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "351",
+    "n": "فرع المزروعية",
+    "city": "الدمام",
+    "cityRaw": "الدمام",
+    "sec": "شرق",
+    "lat": 26.437292,
+    "lon": 50.128921,
+    "nb": "المزروعية",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "353",
+    "n": "فرع الشارع الأول",
+    "city": "الدمام",
+    "cityRaw": "الدمام",
+    "sec": "شرق",
+    "lat": 26.4296535,
+    "lon": 50.1181464,
+    "nb": "الناصرية",
+    "candidateCoordinates": {
+      "lat": 26.429654,
+      "lon": 50.118146,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "605",
+    "n": "فرع الدوادمي",
+    "city": "الدوادمي",
+    "cityRaw": "الدوادمي",
+    "sec": "",
+    "lat": 24.49989199,
+    "lon": 44.38102786,
+    "nb": "الفيصلية",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_district_column_composite_branch_identity_street_and_exact_locator_pin",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "605",
+      "previousNeighborhood": "الفيصلي",
+      "reviewReason": "Truncated local label corrected only after explicit official table district, matching code/name/city/street and exact official physical pin.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "sourceRowID": "6899",
+          "sourceName": "فرع الدوادمي",
+          "sourceCity": "الدوادمي",
+          "sourceStreet": "الملك عبدالعزيز",
+          "nb": "الفيصليه"
+        },
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "id": "1712",
+          "codeTitle": "605. Al-Dawadmi",
+          "name": "فرع الدوادمي",
+          "city": "الدوادمي",
+          "address": "طريق الملك عبد العزيز , الدوادمي , الدوادمي",
+          "addressEN": "King Abdulaziz Rd , AL-DAWADMI , AL-DAWADMI",
+          "lat": 24.49989199,
+          "lon": 44.38102786,
+          "phone": "011-642-1413"
+        }
+      ]
+    }
+  },
+  {
+    "c": "607",
+    "n": "فرع الرس",
+    "city": "الرس",
+    "cityRaw": "الرس",
+    "sec": "",
+    "lat": 25.87806,
+    "lon": 43.520696,
+    "nb": "الحزم",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "604",
+    "n": "منفذ الرقعي",
+    "city": "الرقعي",
+    "cityRaw": "الرقعي",
+    "sec": "",
+    "lat": 29.061601,
+    "lon": 46.637462,
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "201",
+    "n": "فرع الياسمين",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شمال",
+    "lat": 24.8173125,
+    "lon": 46.6450625,
+    "nb": "الياسمين",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_in_address_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الياسمين",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "basis": "official_locator_explicit_district_in_address_exact_branch_code",
+          "sourceName": "فرع الياسمين",
+          "sourceAddress": "الرياض ، حي الياسمين على طريق الملك عبدالعزيز , الرياض , الرياض",
+          "sourceLocationID": "1579"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "201"
+    }
+  },
+  {
+    "c": "202",
+    "n": "فرع الملز شارع جرير",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "وسط",
+    "lat": 24.67123,
+    "lon": 46.732462,
+    "nb": "الملز",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "203",
+    "n": "فرع البطحاء",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "وسط",
+    "lat": 24.6408891,
+    "lon": 46.7202534,
+    "nb": "البطحاء",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "204",
+    "n": "طريق الامير مشعل بن عبدالعزيز",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "غرب",
+    "lat": 24.6855625,
+    "lon": 46.5746875,
+    "nb": "عرقة",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "207",
+    "n": "فرع السليمانية",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "وسط",
+    "lat": 24.710553,
+    "lon": 46.692746,
+    "nb": "السليمانية",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "209",
+    "n": "فرع العليا",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "وسط",
+    "lat": 24.684135,
+    "lon": 46.689671,
+    "nb": "العليا",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "210",
+    "n": "فرع لبن",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "غرب",
+    "lat": 24.630056,
+    "lon": 46.562194,
+    "nb": "لبن",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "212",
+    "n": "التخصصي",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "وسط",
+    "lat": 24.69813,
+    "lon": 46.66821514,
+    "nb": "المعذر الشمالي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "213",
+    "n": "فرع الندوة",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.7934296,
+    "lon": 46.868543,
+    "nb": "الندوة",
+    "officialMapStatus": "reviewed",
+    "priorCoordinateAudit": {
+      "name": "فرع السعادة",
+      "lat": 24.685181,
+      "lon": 46.842437,
+      "source": "site data before matching official branch row by code",
+      "replacedOn": "2026-10-07"
+    },
+    "coordinateSource": "دليل بنك الرياض المعتمد: مطابقة الإحداثيات برمز الفرع 213 (2026-10-05)",
+    "coordinateVerification": "official_locator_code_match"
+  },
+  {
+    "c": "214",
+    "n": "فرع الحمراء",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.787097,
+    "lon": 46.75722,
+    "nb": "الحمراء",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_in_address_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الحمراء",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "basis": "official_locator_explicit_district_in_address_exact_branch_code",
+          "sourceName": "فرع الحمراء",
+          "sourceAddress": "حي الحمراء – طريق الإمام عبدالله بن سعود بن عبد العزيز , الرياض , الرياض",
+          "sourceLocationID": "5261"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "214"
+    }
+  },
+  {
+    "c": "216",
+    "n": "فرع السويدي",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "غرب",
+    "lat": 24.598083,
+    "lon": 46.687113,
+    "nb": "السويدي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "218",
+    "n": "فرع المربع",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "وسط",
+    "lat": 24.64913,
+    "lon": 46.71537,
+    "nb": "المربع",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "222",
+    "n": "فرع الصناعية الثانية",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "",
+    "lat": 24.55126826,
+    "lon": 46.89063183,
+    "nb": "المدينه الصناعي الثاني",
+    "officialMapStatus": "reviewed",
+    "serviceAudience": "business_services_only",
+    "serviceAudienceSource": "Riyad_Bank_Branches_By_City.xlsx — المراجعة، 2026-10-05"
+  },
+  {
+    "c": "223",
+    "n": "فرع الروضة",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.740818,
+    "lon": 46.75835,
+    "nb": "الروضة",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "224",
+    "n": "فرع ظهرة البديعة",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "غرب",
+    "lat": 24.5969008,
+    "lon": 46.63707665,
+    "nb": "ظهرة البديعة",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "225",
+    "n": "مركز الملك عبدالله المالي - كافد",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شمال",
+    "lat": 24.762354,
+    "lon": 46.641639,
+    "nb": "العقيق",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_in_address_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "العقيق",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "basis": "official_locator_explicit_district_in_address_exact_branch_code",
+          "sourceName": "مركز الملك عبدالله المالي - كافد",
+          "sourceAddress": "مدينة الملك عبدالله المالية  , حي العقيق , الرياض",
+          "sourceLocationID": "8918565"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "225"
+    }
+  },
+  {
+    "c": "226",
+    "n": "فرع العزيزية",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "جنوب",
+    "lat": 24.5886409,
+    "lon": 46.77775446,
+    "nb": "العزيزية",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "العزيزية",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع العزيزية",
+          "sourceStreet": "طريق العزيزية",
+          "sourceRowID": "2983"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "226"
+    }
+  },
+  {
+    "c": "228",
+    "n": "فرع حي الشفا",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "جنوب",
+    "lat": 24.56328,
+    "lon": 46.68332,
+    "nb": "الشفا",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الشفا",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع الشفا",
+          "sourceStreet": "ديراب",
+          "sourceRowID": "2951"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "228"
+    }
+  },
+  {
+    "c": "229",
+    "n": "فرع الرمال",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.8481812,
+    "lon": 46.8024029,
+    "nb": "الرمال",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الرمال",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع الرمال 3",
+          "sourceStreet": "وادي الساحل",
+          "sourceRowID": "2049"
+        },
+        {
+          "nb": "الرمال",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "basis": "official_locator_explicit_district_in_address_exact_branch_code",
+          "sourceName": "فرع الرمال",
+          "sourceAddress": "حي الرمال طريق وادي الساحل , الرياض",
+          "sourceLocationID": "7974486"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "229"
+    }
+  },
+  {
+    "c": "230",
+    "n": "الروابي",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.682945,
+    "lon": 46.78936801,
+    "nb": "الروابي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "232",
+    "n": "فرع عرقة",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "غرب",
+    "lat": 24.690331,
+    "lon": 46.595732,
+    "nb": "عرقة",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "233",
+    "n": "جامعة الأميرة نورة",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "",
+    "lat": 24.85949,
+    "lon": 46.728268,
+    "nb": "مطار الملك خالد",
+    "officialMapStatus": "reviewed",
+    "priorCoordinateAudit": {
+      "name": "جامعة الأميرة نورة",
+      "lat": 24.8551743,
+      "lon": 46.7181492,
+      "source": "site data before matching official branch row by code",
+      "replacedOn": "2026-10-07"
+    },
+    "coordinateSource": "دليل بنك الرياض المعتمد: مطابقة الإحداثيات برمز الفرع 233 (2026-10-05)",
+    "coordinateVerification": "official_locator_code_match"
+  },
+  {
+    "c": "234",
+    "n": "فرع حي الورود",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "وسط",
+    "lat": 24.733652,
+    "lon": 46.67883,
+    "nb": "الورود",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الورود",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع الورود",
+          "sourceStreet": "الملك عبدالله",
+          "sourceRowID": "2417"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "234"
+    }
+  },
+  {
+    "c": "235",
+    "n": "فرع النزهة",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "وسط",
+    "lat": 24.76696,
+    "lon": 46.7095,
+    "nb": "النزهة",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "النزهة",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع النزهة",
+          "sourceStreet": "طريق الامام سعود",
+          "sourceRowID": "2570"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "235"
+    }
+  },
+  {
+    "c": "236",
+    "n": "فرع الريان",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.7083269,
+    "lon": 46.77344717,
+    "nb": "الريان",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "237",
+    "n": "فرع المونسية",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.81332,
+    "lon": 46.755581,
+    "nb": "المونسية",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_in_address_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "المونسية",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "basis": "official_locator_explicit_district_in_address_exact_branch_code",
+          "sourceName": "فرع المونسية",
+          "sourceAddress": "طريق الشيخ حسن بن حسين بن علي - حي المونسية , الرياض , الرياض",
+          "sourceLocationID": "24993"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "237"
+    }
+  },
+  {
+    "c": "238",
+    "n": "فرع النسيم الشرقي",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.74209071,
+    "lon": 46.82716663,
+    "nb": "النسيم الشرقي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "239",
+    "n": "فرع القدس",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.76581989,
+    "lon": 46.75503354,
+    "nb": "القدس",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "240",
+    "n": "فرع الاندلس",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.75593236,
+    "lon": 46.78954552,
+    "nb": "الأندلس",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "241",
+    "n": "فرع الرائد",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "وسط",
+    "lat": 24.71427657,
+    "lon": 46.63430255,
+    "nb": "الرائد",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "242",
+    "n": "فرع المحمدية",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شمال",
+    "lat": 24.7363,
+    "lon": 46.65934,
+    "nb": "المحمدية",
+    "officialMapStatus": "reviewed",
+    "geographicReview": {
+      "checkedAt": "2026-10-28T17:57:59.728420+00:00",
+      "status": "reviewed",
+      "cityBasis": "physical_place",
+      "district": "المحمدية",
+      "sectorBasis": "portal_directional_display_scope_not_municipal_boundary",
+      "sources": [
+        "https://sa.aqar.fm/عقارات/الرياض/شمال-الرياض/حي-المحمدية",
+        "https://mof.gov.sa/mediacenter/circulars/Pages/Ads_004.aspx"
+      ],
+      "confidence": "verified_district_operational_crosswalk"
+    }
+  },
+  {
+    "c": "244",
+    "n": "فرع العريجاء",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "غرب",
+    "lat": 24.57718188,
+    "lon": 46.58092385,
+    "nb": "العريجاء",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "245",
+    "n": "فرع المروج",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شمال",
+    "lat": 24.76561,
+    "lon": 46.65936,
+    "nb": "المروج",
+    "officialMapStatus": "reviewed",
+    "geographicReview": {
+      "checkedAt": "2026-10-28T17:57:59.728420+00:00",
+      "status": "reviewed",
+      "cityBasis": "physical_place",
+      "district": "المروج",
+      "sectorBasis": "portal_directional_display_scope_not_municipal_boundary",
+      "sources": [
+        "https://sa.aqar.fm/عقارات/الرياض/شمال-الرياض/حي-المروج"
+      ],
+      "confidence": "verified_district_operational_crosswalk"
+    }
+  },
+  {
+    "c": "246",
+    "n": "العقيق",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شمال",
+    "lat": 24.79224,
+    "lon": 46.63094,
+    "nb": "العقيق",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "العقيق",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع العقيق",
+          "sourceStreet": "الملك قهد",
+          "sourceRowID": "2966"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "246"
+    }
+  },
+  {
+    "c": "247",
+    "n": "فرع طريق خريص",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.72478903,
+    "lon": 46.77925475,
+    "nb": "الريان",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "248",
+    "n": "فرع مدينة الملك فهد الطبية",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "وسط",
+    "lat": 24.68936942,
+    "lon": 46.70306539,
+    "nb": "السليمانية",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "250",
+    "n": "فرع الندى",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شمال",
+    "lat": 24.80433333,
+    "lon": 46.69394444,
+    "nb": "الندى",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_in_address_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الندى",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "basis": "official_locator_explicit_district_in_address_exact_branch_code",
+          "sourceName": "فرع الندى",
+          "sourceAddress": "حي الندى - طريق عثمان بن عفان , الرياض , الرياض",
+          "sourceLocationID": "8854"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "250"
+    }
+  },
+  {
+    "c": "251",
+    "n": "نمار",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "غرب",
+    "lat": 24.553507,
+    "lon": 46.560681,
+    "nb": "نمار",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_in_address_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "نمار",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "basis": "official_locator_explicit_district_in_address_exact_branch_code",
+          "sourceName": "نمار",
+          "sourceAddress": "حي نمار طريق نجم الدين الايوبي , الرياض , الرياض",
+          "sourceLocationID": "8759"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "251"
+    }
+  },
+  {
+    "c": "256",
+    "n": "جامعة الأميرة نورة (2)",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "",
+    "lat": 24.85949,
+    "lon": 46.728268,
+    "nb": "مطار الملك خالد",
+    "candidateCoordinates": {
+      "lat": 24.85949,
+      "lon": 46.728268,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "257",
+    "n": "فرع المروة",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "جنوب",
+    "lat": 24.54828045,
+    "lon": 46.68619603,
+    "nb": "المروة",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "المروة",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع المروه",
+          "sourceStreet": "الخليل بن أحمد",
+          "sourceRowID": "2953"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "257"
+    }
+  },
+  {
+    "c": "258",
+    "n": "فرع المصيف",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شمال",
+    "lat": 24.76954,
+    "lon": 46.68995,
+    "nb": "المصيف",
+    "officialMapStatus": "reviewed",
+    "serviceAudience": "business_services_only",
+    "serviceAudienceSource": "Riyad_Bank_Branches_By_City.xlsx — المراجعة، 2026-10-05",
+    "geographicReview": {
+      "checkedAt": "2026-10-28T17:57:59.728420+00:00",
+      "status": "reviewed",
+      "cityBasis": "physical_place",
+      "district": "المصيف",
+      "sectorBasis": "portal_directional_display_scope_not_municipal_boundary",
+      "sources": [
+        "https://sa.aqar.fm/blog/الرياض/حي-المصيف",
+        "https://www.al-jazirah.com/2015/20150817/rv4.htm"
+      ],
+      "confidence": "verified_district_operational_crosswalk"
+    }
+  },
+  {
+    "c": "259",
+    "n": "فرع الواحة",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "وسط",
+    "lat": 24.74552778,
+    "lon": 46.72416667,
+    "nb": "الواحة",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "260",
+    "n": "فرع الربيع",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شمال",
+    "lat": 24.79021917,
+    "lon": 46.6575185,
+    "nb": "الربيع",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الربيع",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع الربيع",
+          "sourceStreet": "الملك عبدالعزيز",
+          "sourceRowID": "2178"
+        },
+        {
+          "nb": "الربيع",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع الربيع",
+          "sourceStreet": "الملك عبدالعزيز",
+          "sourceRowID": "2960"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "260"
+    }
+  },
+  {
+    "c": "261",
+    "n": "فرع الدائري الغربي",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "غرب",
+    "lat": 24.5763786,
+    "lon": 46.6064121,
+    "nb": "السويدي الغربي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "262",
+    "n": "طريق الدائري الجنوبي",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "غرب",
+    "lat": 24.566904,
+    "lon": 46.653342,
+    "nb": "شبرا",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "شبرا",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع الدائري الجنوبي",
+          "sourceStreet": "الدائري الجنوبي",
+          "sourceRowID": "2118"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "262"
+    }
+  },
+  {
+    "c": "264",
+    "n": "فرع المنصورة",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "جنوب",
+    "lat": 24.600548,
+    "lon": 46.749626,
+    "nb": "العزيزية",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_district_column_composite_branch_identity_street_and_exact_locator_pin",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "264",
+      "previousNeighborhood": "العزيزية",
+      "reviewReason": "Table explicitly assigns العزيزية despite branch display name المنصورة. Live-expanded locator confirms same name, city, South Ring Road, phone0112138887 and exact physical pin.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "sourceRowID": "2858",
+          "sourceName": "فرع المنصورة",
+          "sourceCity": "الرياض",
+          "sourceStreet": "الدائري الجنوبي",
+          "nb": "العزيزية"
+        },
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "id": "1623",
+          "codeTitle": "264. Al-Mansorah District",
+          "name": "فرع المنصورة",
+          "city": "الرياض",
+          "address": "طريق الدائري الجنوبي , الرياض , الرياض",
+          "addressEN": "Southern Ring Rd , Al-RIYADH , Al-RIYADH",
+          "lat": 24.600548,
+          "lon": 46.749626,
+          "phone": "011-213-8887"
+        }
+      ]
+    }
+  },
+  {
+    "c": "265",
+    "n": "فرع الربوة",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "وسط",
+    "lat": 24.6918865,
+    "lon": 46.7663443,
+    "nb": "الربوة",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الربوة",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع الربوه",
+          "sourceStreet": "عثمان بن عفان",
+          "sourceRowID": "2482"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "265"
+    }
+  },
+  {
+    "c": "267",
+    "n": "فرع قرطبة",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.79975709,
+    "lon": 46.73670166,
+    "nb": "قرطبة",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "قرطبة",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع قرطبة",
+          "sourceStreet": "الدائري الشمالي",
+          "sourceRowID": "2172"
+        },
+        {
+          "nb": "قرطبة",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع قرطبه",
+          "sourceStreet": "الدائري الشمالي",
+          "sourceRowID": "2961"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "267"
+    }
+  },
+  {
+    "c": "268",
+    "n": "فرع البديعة",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "غرب",
+    "lat": 24.61987,
+    "lon": 46.67924,
+    "nb": "البديعة",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "البديعة",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع البديعة",
+          "sourceStreet": "الشيخ عبدالعزيز بن باز",
+          "sourceRowID": "2864"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "268"
+    }
+  },
+  {
+    "c": "270",
+    "n": "فرع النهضة",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.78064,
+    "lon": 46.82862,
+    "nb": "النهضة",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "النهضة",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع النهضه",
+          "sourceStreet": "بندر بن عبدالعزيز",
+          "sourceRowID": "2962"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "270"
+    }
+  },
+  {
+    "c": "271",
+    "n": "فرع الدرعية",
+    "city": "الدرعية",
+    "cityRaw": "الدرعية",
+    "sec": "",
+    "lat": 24.75205419,
+    "lon": 46.5754088,
+    "nb": "العاصمه",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "285",
+    "n": "فرع النرجس",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شمال",
+    "lat": 24.8577382,
+    "lon": 46.6462897,
+    "nb": "النرجس",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "النرجس",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع النرجس 285 (2)",
+          "sourceStreet": "أبو بكر الصديق",
+          "sourceRowID": "2045"
+        },
+        {
+          "nb": "النرجس",
+          "city": "الرياض",
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "basis": "official_locator_explicit_district_in_address_exact_branch_code",
+          "sourceName": "فرع النرجس",
+          "sourceAddress": "حي النرجس طريق أبو بكر الصديق , الرياض",
+          "sourceLocationID": "7935114"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "285"
+    }
+  },
+  {
+    "c": "286",
+    "n": "فرع شارع الستين",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "وسط",
+    "lat": 24.68511,
+    "lon": 46.725354,
+    "nb": "الزهراء",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "290",
+    "n": "طريق الحجاز",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "جنوب",
+    "lat": 24.597169,
+    "lon": 46.711541,
+    "nb": "اليمامة",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "297",
+    "n": "فرع شارع الاحساء",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "وسط",
+    "lat": 24.685493,
+    "lon": 46.733409,
+    "nb": "الزهراء",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "299",
+    "n": "فرع النسيم الغربي",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.724892,
+    "lon": 46.821203,
+    "nb": "النسيم الغربي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "619",
+    "n": "فرع الزلفي",
+    "city": "الزلفي",
+    "cityRaw": "الزلفي",
+    "sec": "",
+    "lat": 26.3062055,
+    "lon": 44.8258888,
+    "nb": "الفاروق",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "517",
+    "n": "فرع السليل",
+    "city": "السليل",
+    "cityRaw": "السليل",
+    "sec": "",
+    "lat": 20.473706,
+    "lon": 45.575449,
+    "nb": "النخيل",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "106",
+    "n": "فرع برحة قزاز",
+    "city": "الطائف",
+    "cityRaw": "الطائف",
+    "sec": "",
+    "lat": 21.27571,
+    "lon": 40.40814,
+    "nb": "المركزي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "124",
+    "n": "فرع شبرا",
+    "city": "الطائف",
+    "cityRaw": "الطائف",
+    "sec": "",
+    "lat": 21.27771,
+    "lon": 40.411862,
+    "nb": "",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "138",
+    "n": "فرع الحوية",
+    "city": "الطائف",
+    "cityRaw": "الطائف",
+    "sec": "",
+    "lat": 21.43963,
+    "lon": 40.50025,
+    "nb": "المعترض",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "150",
+    "n": "فرع حي الشهداء",
+    "city": "الطائف",
+    "cityRaw": "الطائف",
+    "sec": "",
+    "lat": 21.2548,
+    "lon": 40.43534,
+    "nb": "المعارض",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "793",
+    "n": "مركز مبيعات الطائف",
+    "city": "الطائف",
+    "cityRaw": "الطائف",
+    "sec": "",
+    "lat": 21.277948,
+    "lon": 40.441409,
+    "nb": "البيعة",
+    "officialMapStatus": "reviewed",
+    "branchType": "sales-center",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_exact_name_city_and_physical_pin",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "793",
+      "previousNeighborhood": "الجال",
+      "reviewReason": "Live-expanded official address explicitly حي البيعة with exact local pin. Exact source EN code includes space before dot.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "id": "7295418",
+          "codeTitle": "793 .TAIF SALES HUB",
+          "name": "793 مركز مبيعات الطائف",
+          "city": "الطائف",
+          "address": "مدينة الطائف – حي البيعة – شارع الخمسين , الطائف",
+          "addressEN": "TAIF CITY ALBAYAH Dist. ALKHAMSEEN STREET , AL-TAIF",
+          "lat": 21.277948,
+          "lon": 40.441409,
+          "phone": "NA"
+        }
+      ]
+    }
+  },
+  {
+    "c": "337",
+    "n": "فرع الدوحة",
+    "city": "الظهران",
+    "cityRaw": "الظهران",
+    "sec": "",
+    "lat": 26.32298,
+    "lon": 50.16244,
+    "nb": "الدوحه الجنوبي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "414",
+    "n": "فرع العلا",
+    "city": "العلا",
+    "cityRaw": "العلا",
+    "sec": "",
+    "lat": 26.605509,
+    "lon": 37.925577,
+    "nb": "الصخيرات",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "601",
+    "n": "فرع الغاط",
+    "city": "الغاط",
+    "cityRaw": "الغاط",
+    "sec": "",
+    "lat": 26.02745,
+    "lon": 44.948463,
+    "nb": "الخزامي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "407",
+    "n": "فرع القريات",
+    "city": "القريات",
+    "cityRaw": "القريات",
+    "sec": "",
+    "lat": 31.325955,
+    "lon": 37.337796,
+    "nb": "الشفا",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "273",
+    "n": "فرع الرحاب",
+    "city": "بريدة",
+    "cityRaw": "بريدة",
+    "sec": "",
+    "lat": 26.419393,
+    "lon": 43.904746,
+    "nb": "الرحاب",
+    "candidateCoordinates": {
+      "lat": 26.419393,
+      "lon": 43.904746,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "306",
+    "n": "فرع القطيف",
+    "city": "القطيف",
+    "cityRaw": "القطيف",
+    "sec": "",
+    "lat": 26.5840625,
+    "lon": 50.0185625,
+    "candidateCoordinates": {
+      "lat": 26.584063,
+      "lon": 50.018563,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "326",
+    "n": "فرع تاروت",
+    "city": "القطيف",
+    "cityRaw": "القطيف",
+    "sec": "",
+    "lat": 26.5717743,
+    "lon": 50.0346914,
+    "nb": "الرضا",
+    "candidateCoordinates": {
+      "lat": 26.571774,
+      "lon": 50.034691,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_in_address_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الرضا",
+          "city": "القطيف",
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "basis": "official_locator_explicit_district_in_address_exact_branch_code",
+          "sourceName": "فرع تاروت",
+          "sourceAddress": "القطيف ، حي الرضا على طريق احد , القطيف",
+          "sourceLocationID": "6921839"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "326"
+    }
+  },
+  {
+    "c": "345",
+    "n": "فرع شارع القدس",
+    "city": "القطيف",
+    "cityRaw": "القطيف",
+    "sec": "",
+    "lat": 26.5664014,
+    "lon": 50.0116137,
+    "nb": "البحر",
+    "officialMapStatus": "reviewed",
+    "candidateCoordinates": {
+      "lat": 26.5664368,
+      "lon": 50.0116546,
+      "status": "superseded_by_independent_verification",
+      "reason": "مرشح سابق؛ الإحداثي المعروض حُسم بمطابقة مستقلة للاسم والرقم والشارع."
+    },
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "166",
+    "n": "القنفذة",
+    "city": "القنفذة",
+    "cityRaw": "القنفذة",
+    "sec": "",
+    "lat": 19.1376875,
+    "lon": 41.0711875,
+    "candidateCoordinates": {
+      "lat": 19.137687,
+      "lon": 41.071188,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "217",
+    "n": "فرع القويعية",
+    "city": "القويعية",
+    "cityRaw": "القويعية",
+    "sec": "",
+    "lat": 24.06326,
+    "lon": 45.28119,
+    "nb": "الزهور",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "340",
+    "n": "فرع شارع الظهران",
+    "city": "المبرز",
+    "cityRaw": "المبرز",
+    "sec": "",
+    "lat": 25.42618,
+    "lon": 49.573505,
+    "nb": "الفتح",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "606",
+    "n": "فرع المجمعة",
+    "city": "المجمعة",
+    "cityRaw": "المجمعة",
+    "sec": "",
+    "lat": 25.9069,
+    "lon": 45.35013,
+    "nb": "الفيحاء",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "105",
+    "n": "فرع المدينة المنورة الرئيسي",
+    "city": "المدينة المنورة",
+    "cityRaw": "المدينة المنورة",
+    "sec": "",
+    "lat": 24.496325,
+    "lon": 39.606174,
+    "nb": "الشهداء",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "107",
+    "n": "شارع الأمير محمد",
+    "city": "المدينة المنورة",
+    "cityRaw": "المدينة المنورة",
+    "sec": "",
+    "lat": 24.4770625,
+    "lon": 39.6459375,
+    "nb": "العريض",
+    "candidateCoordinates": {
+      "lat": 24.477062,
+      "lon": 39.645938,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "108",
+    "n": "مركز مبيعات المدينة المنورة",
+    "city": "المدينة المنورة",
+    "cityRaw": "المدينة المنورة",
+    "sec": "",
+    "lat": 24.4313279,
+    "lon": 39.5831424,
+    "nb": "القصواء",
+    "officialMapStatus": "reviewed",
+    "branchType": "sales-center"
+  },
+  {
+    "c": "114",
+    "n": "فرع العوالي",
+    "city": "المدينة المنورة",
+    "cityRaw": "المدينة المنورة",
+    "sec": "",
+    "lat": 24.4458062,
+    "lon": 39.6662536,
+    "nb": "وادي مهزور",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "115",
+    "n": "فرع قباء",
+    "city": "المدينة المنورة",
+    "cityRaw": "المدينة المنورة",
+    "sec": "",
+    "lat": 24.450867,
+    "lon": 39.611801,
+    "nb": "الدويمه",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "167",
+    "n": "فرع سلطانة",
+    "city": "المدينة المنورة",
+    "cityRaw": "المدينة المنورة",
+    "sec": "",
+    "lat": 24.488317,
+    "lon": 39.579528,
+    "nb": "بئر عثمان",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "168",
+    "n": "فرع العزيزية",
+    "city": "المدينة المنورة",
+    "cityRaw": "المدينة المنورة",
+    "sec": "",
+    "lat": 24.42175,
+    "lon": 39.52699,
+    "nb": "العزيزية",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_district_column_composite_branch_identity_street_and_exact_locator_pin",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "168",
+      "previousNeighborhood": "العزيزي",
+      "reviewReason": "Truncated local label corrected only after explicit official table district, matching code/name/city/street and exact official physical pin.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "sourceRowID": "1104",
+          "sourceName": "فرع العزيزية",
+          "sourceCity": "المدينة المنورة",
+          "sourceStreet": "العزيزية",
+          "nb": "العزيزية"
+        },
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "id": "1560",
+          "codeTitle": "168. Al Aziziah Branch - Al Madinah",
+          "name": "فرع العزيزية",
+          "city": "المدينة المنورة",
+          "address": "شارع سليم بن عمرو - شارع العزيزية , المدينة المنورة , المدينة المنورة",
+          "addressEN": "Salim Ibn Amr - Al-Aziziah St , AL-MADINAH AL-MUNAWWARAH , AL-MADINAH AL-MUNAWWARAH",
+          "lat": 24.42175,
+          "lon": 39.52699,
+          "phone": "014-840-0284"
+        }
+      ]
+    }
+  },
+  {
+    "c": "603",
+    "n": "فرع المذنب",
+    "city": "المذنب",
+    "cityRaw": "المذنب",
+    "sec": "",
+    "lat": 25.8544453,
+    "lon": 44.2256744,
+    "nb": "الجديده",
+    "candidateCoordinates": {
+      "lat": 25.854445,
+      "lon": 44.225674,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "221",
+    "n": "فرع المزاحمية",
+    "city": "المزاحمية",
+    "cityRaw": "المزاحمية",
+    "sec": "",
+    "lat": 24.47243,
+    "lon": 46.27973,
+    "nb": "الاندلس",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "357",
+    "n": "فرع النعيرية",
+    "city": "النعيرية",
+    "cityRaw": "النعيرية",
+    "sec": "",
+    "lat": 27.4738125,
+    "lon": 48.4891875,
+    "nb": "المحمدي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "523",
+    "n": "النماص",
+    "city": "النماص",
+    "cityRaw": "النماص",
+    "sec": "",
+    "lat": 19.12406,
+    "lon": 42.13007,
+    "nb": "السلام",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "334",
+    "n": "فرع شارع الماجد",
+    "city": "الهفوف",
+    "cityRaw": "الهفوف",
+    "sec": "",
+    "lat": 25.370495,
+    "lon": 49.585837,
+    "nb": "النعاثل",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "336",
+    "n": "فرع النجاح",
+    "city": "الهفوف",
+    "cityRaw": "الهفوف",
+    "sec": "",
+    "lat": 25.3943798,
+    "lon": 49.6052108,
+    "nb": "الاندلس",
+    "candidateCoordinates": {
+      "lat": 25.39438,
+      "lon": 49.605211,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "330",
+    "n": "فرع ام الحمام",
+    "city": "أم الحمام",
+    "cityRaw": "أم الحمام",
+    "sec": "",
+    "lat": 26.5167797,
+    "lon": 49.9994616,
+    "candidateCoordinates": {
+      "lat": 26.51678,
+      "lon": 49.999462,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "413",
+    "n": "فرع أملج",
+    "city": "أملج",
+    "cityRaw": "أملج",
+    "sec": "",
+    "lat": 25.02544,
+    "lon": 37.26577,
+    "nb": "البلد",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "145",
+    "n": "فرع بدر",
+    "city": "بدر",
+    "cityRaw": "بدر",
+    "sec": "",
+    "lat": 23.78182,
+    "lon": 38.79193,
+    "nb": "الغزوه",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "249",
+    "n": "مركز مبيعات بريدة",
+    "city": "بريدة",
+    "cityRaw": "بريدة",
+    "sec": "",
+    "lat": 26.3208413,
+    "lon": 44.0153188,
+    "nb": "البساتين",
+    "officialMapStatus": "reviewed",
+    "branchType": "sales-center"
+  },
+  {
+    "c": "602",
+    "n": "الأفق",
+    "city": "بريدة",
+    "cityRaw": "بريدة",
+    "sec": "",
+    "lat": 26.391566,
+    "lon": 43.950968,
+    "nb": "الاسكان",
+    "candidateCoordinates": {
+      "lat": 26.391566,
+      "lon": 43.950968,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "608",
+    "n": "فرع الصفراء",
+    "city": "بريدة",
+    "cityRaw": "بريدة",
+    "sec": "",
+    "lat": 26.3686,
+    "lon": 43.92809,
+    "nb": "الروضه",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "611",
+    "n": "فرع بريدة الرئيسي",
+    "city": "بريدة",
+    "cityRaw": "بريدة",
+    "sec": "",
+    "lat": 26.33571,
+    "lon": 43.967579,
+    "nb": "الخبيب",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "624",
+    "n": "فرع الريان",
+    "city": "بريدة",
+    "cityRaw": "بريدة",
+    "sec": "",
+    "lat": null,
+    "lon": null,
+    "nb": "الريان",
+    "candidateCoordinates": {
+      "lat": 26.392187,
+      "lon": 43.923938,
+      "status": "unmatched_map_result_not_code_verified",
+      "reason": "الإحداثي المرشح محفوظ كما كان؛ مصدره نتيجة خرائط لا تعرض كود الفرع، ولم يثبت ربطها بالفرع 624."
+    },
+    "officialMapStatus": "held",
+    "coordinateSource": null,
+    "distanceScope": "city",
+    "locationReview": "conflicting_pins_unmatched_map_candidate_and_official_locator",
+    "locationReviewSource": "Riyad_Bank_Branches_By_City.xlsx، ورقة التحقق من الخرائط، A195 وB198:E198؛ محدد البنك الرسمي، الرمز 624، لقطة 2026-10-16",
+    "coordinateReview": {
+      "previousActiveCoordinates": {
+        "lat": 26.3921875,
+        "lon": 43.9239375
+      },
+      "previousCandidateCoordinates": {
+        "lat": 26.392187,
+        "lon": 43.923938,
+        "status": "superseded_by_official_locator",
+        "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+      },
+      "previousClaimedCoordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+      "previousClaimAssessment": "unsupported_official_code_match_claim",
+      "officialLocatorCandidate": {
+        "lat": 26.37623,
+        "lon": 43.91068,
+        "address": "طريق النهضة , بريدة , بريدة"
+      },
+      "resolution": "unresolved_do_not_use_either_candidate_for_distances"
+    },
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الريان",
+          "city": "بريدة",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع الريان",
+          "sourceStreet": "طريق النهضة",
+          "sourceRowID": "6001"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "624"
+    }
+  },
+  {
+    "c": "309",
+    "n": "بقيق",
+    "city": "بقيق",
+    "cityRaw": "بقيق",
+    "sec": "",
+    "lat": 25.9303381976021,
+    "lon": 49.6627386285661,
+    "nb": "المدينه",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "المدينة",
+          "city": "بقيق",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع بقيق",
+          "sourceStreet": "شارع 36",
+          "sourceRowID": "7510"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "309"
+    }
+  },
+  {
+    "c": "319",
+    "n": "فرع مجمع ارامكو",
+    "city": "بقيق",
+    "cityRaw": "بقيق",
+    "sec": "",
+    "lat": 25.93995,
+    "lon": 49.66754,
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "515",
+    "n": "فرع بلجرشي",
+    "city": "بلجرشي",
+    "cityRaw": "بلجرشي",
+    "sec": "",
+    "lat": 19.86301,
+    "lon": 41.56289,
+    "officialMapStatus": "reviewed",
+    "nb": "مخطط العريسة الشمالي",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_district_column_composite_branch_identity_street_and_exact_locator_pin",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "515",
+      "previousNeighborhood": null,
+      "reviewReason": "Explicit table district مخطط العريسة الشمالي with matching code, branch name, city and King Saud street; exact locator/local physical pin.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "sourceRowID": "5195",
+          "sourceName": "فرع بلجرشي",
+          "sourceCity": "بلجرشي",
+          "sourceStreet": "الملك سعود",
+          "nb": "مخطط العريسة الشمالي"
+        },
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "id": "1700",
+          "codeTitle": "515. Baljorashy",
+          "name": "فرع بلجرشي ",
+          "city": "بلجرشي",
+          "address": "طريق الملك سعود , بلجرشي , بلجرشي",
+          "addressEN": "King Saud Rd , BALJURASHI , BALJURASHI",
+          "lat": 19.86301,
+          "lon": 41.56289,
+          "phone": "017-722-1010"
+        }
+      ]
+    }
+  },
+  {
+    "c": "503",
+    "n": "فرع بيشة",
+    "city": "بيشة",
+    "cityRaw": "بيشة",
+    "sec": "",
+    "lat": 20.0034,
+    "lon": 42.6008,
+    "nb": "الفهد",
+    "officialMapStatus": "reviewed",
+    "priorCoordinateAudit": {
+      "name": "فرع بيشة",
+      "lat": 20.0112277,
+      "lon": 42.6188388,
+      "source": "site data before matching official branch row by code",
+      "replacedOn": "2026-10-07"
+    },
+    "coordinateSource": "دليل بنك الرياض المعتمد: مطابقة الإحداثيات برمز الفرع 503 (2026-10-05)",
+    "coordinateVerification": "official_locator_code_match"
+  },
+  {
+    "c": "401",
+    "n": "طريق الملك خالد",
+    "city": "تبوك",
+    "cityRaw": "تبوك",
+    "sec": "",
+    "lat": 28.4136875,
+    "lon": 36.5370625,
+    "nb": "مخطط الراجحي",
+    "candidateCoordinates": {
+      "lat": 28.413688,
+      "lon": 36.537062,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "405",
+    "n": "فرع الوجه",
+    "city": "الوجه",
+    "cityRaw": "الوجه",
+    "sec": "",
+    "lat": 26.255051,
+    "lon": 36.463137,
+    "candidateCoordinates": {
+      "lat": 26.255051,
+      "lon": 36.463137,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "409",
+    "n": "فرع تبوك",
+    "city": "تبوك",
+    "cityRaw": "تبوك",
+    "sec": "",
+    "lat": 28.38481,
+    "lon": 36.5624,
+    "nb": "البلده القديمه",
+    "candidateCoordinates": {
+      "lat": 28.38481,
+      "lon": 36.5624,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "coordinateVerification": "official_number_coordinate_specific_google_bank_place_corroborated"
+  },
+  {
+    "c": "410",
+    "n": "فرع المهرجان",
+    "city": "تبوك",
+    "cityRaw": "تبوك",
+    "sec": "",
+    "lat": 28.4046261,
+    "lon": 36.5656571,
+    "nb": "المهرجان ب",
+    "candidateCoordinates": {
+      "lat": 28.404626,
+      "lon": 36.565657,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "coordinateVerification": "official_number_coordinate_specific_google_bank_place_corroborated"
+  },
+  {
+    "c": "416",
+    "n": "مدينة الملك عبدالعزيز العسكرية",
+    "city": "تبوك",
+    "cityRaw": "تبوك",
+    "sec": "",
+    "lat": 28.3603125,
+    "lon": 36.5714375,
+    "nb": "الحمراء",
+    "candidateCoordinates": {
+      "lat": 28.360312,
+      "lon": 36.571438,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "coordinateVerification": "official_number_coordinate_specific_google_bank_place_corroborated",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_in_address_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الحمراء",
+          "city": "تبوك",
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "basis": "official_locator_explicit_district_in_address_exact_branch_code",
+          "sourceName": "مدينة الملك عبدالعزيز العسكرية",
+          "sourceAddress": "حي الحمراء طريق الامام تركي بن عبدالله , تبوك",
+          "sourceLocationID": "1864"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "416"
+    }
+  },
+  {
+    "c": "421",
+    "n": "فرع المروج",
+    "city": "تبوك",
+    "cityRaw": "تبوك",
+    "sec": "",
+    "lat": 28.424299,
+    "lon": 36.575441,
+    "nb": "المروج الاول",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "133",
+    "n": "فرع تربة",
+    "city": "تربة",
+    "cityRaw": "تربة",
+    "sec": "",
+    "lat": 21.212251,
+    "lon": 41.637267,
+    "nb": "السلام",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "173",
+    "n": "الشاطئ",
+    "city": "جازان",
+    "cityRaw": "جازان",
+    "sec": "",
+    "lat": 16.926493,
+    "lon": 42.549869,
+    "nb": "الشاطئ",
+    "candidateCoordinates": {
+      "lat": 16.926493,
+      "lon": 42.549869,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "504",
+    "n": "فرع جازان",
+    "city": "جازان",
+    "cityRaw": "جازان",
+    "sec": "",
+    "lat": 16.902549743,
+    "lon": 42.550506591,
+    "nb": "الشاطئ",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "711",
+    "n": "مركز مبيعات جازان",
+    "city": "جازان",
+    "cityRaw": "جازان",
+    "sec": "",
+    "lat": 16.9328125,
+    "lon": 42.5658125,
+    "nb": "الروضة",
+    "candidateCoordinates": {
+      "lat": 16.932813,
+      "lon": 42.565812,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "branchType": "sales-center",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_in_address_exact_branch_code",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الروضة",
+          "city": "جازان",
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "basis": "official_locator_explicit_district_in_address_exact_branch_code",
+          "sourceName": "711.مركز مبيعات جازان",
+          "sourceAddress": "حي الروضة طريق الملك فهد , جازان",
+          "sourceLocationID": "8802558"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "711"
+    }
+  },
+  {
+    "c": "101",
+    "n": "فرع جدة الرئيسي",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "وسط",
+    "lat": 21.4844375,
+    "lon": 39.1833125,
+    "nb": "البلد",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "102",
+    "n": "فرع الشرفية",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "وسط",
+    "lat": 21.5134667,
+    "lon": 39.1827,
+    "nb": "الشرفية",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "103",
+    "n": "فرع الكندرة",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "وسط",
+    "lat": 21.48615,
+    "lon": 39.20374,
+    "nb": "الكندرة",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "109",
+    "n": "فرع الغرفة التجارية الصناعية",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "وسط",
+    "lat": 21.50715,
+    "lon": 39.1733,
+    "nb": "البغدادية الغربية",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "110",
+    "n": "فرع الحمدانية",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "شرق",
+    "lat": 21.745026,
+    "lon": 39.190296,
+    "nb": "الحمدانية",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "117",
+    "n": "فرع الفيحاء",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "وسط",
+    "lat": 21.49152,
+    "lon": 39.22083,
+    "nb": "الفيحاء",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "119",
+    "n": "فرع البوادي",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "وسط",
+    "lat": 21.59511,
+    "lon": 39.17272,
+    "nb": "البوادي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "120",
+    "n": "فرع المحجر",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "جنوب",
+    "lat": 21.455053,
+    "lon": 39.198174,
+    "nb": "المحجر",
+    "candidateCoordinates": {
+      "lat": 21.455053,
+      "lon": 39.198174,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "125",
+    "n": "فرع مدائن الفهد",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "جنوب",
+    "lat": 21.472432,
+    "lon": 39.233402,
+    "nb": "مدائن الفهد",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "135",
+    "n": "فرع البغدادية",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "وسط",
+    "lat": 21.49633,
+    "lon": 39.18583,
+    "nb": "البغدادية",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "136",
+    "n": "فرع شارع فلسطين",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "وسط",
+    "lat": 21.52351,
+    "lon": 39.16519,
+    "nb": "الرويس",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "137",
+    "n": "فرع المساعدية",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "غرب",
+    "lat": 21.53931,
+    "lon": 39.16841,
+    "nb": "الحمراء",
+    "candidateCoordinates": {
+      "lat": 21.53931,
+      "lon": 39.16841,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "139",
+    "n": "فرع شارع المكرونة",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "وسط",
+    "lat": 21.5482,
+    "lon": 39.194812,
+    "nb": "العزيزية",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "142",
+    "n": "فرع القاعدة البحرية",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "جنوب",
+    "lat": 21.39684,
+    "lon": 39.18914,
+    "nb": "قاعدة الملك فيصل البحرية",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "147",
+    "n": "فرع طريق الميناء",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "جنوب",
+    "lat": 21.468974,
+    "lon": 39.185188,
+    "nb": "الهنداوية",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "149",
+    "n": "فرع السلامة",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "غرب",
+    "lat": 21.586789,
+    "lon": 39.158332,
+    "nb": "السلامة",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "151",
+    "n": "المدينة الصناعية",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "جنوب",
+    "lat": 21.4163,
+    "lon": 39.22649,
+    "nb": "المنطقة الصناعية",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "152",
+    "n": "فرع المنتزهات",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "شرق",
+    "lat": 21.450094,
+    "lon": 39.288437,
+    "nb": "المنتزهات",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "153",
+    "n": "فرع الصفا",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "وسط",
+    "lat": 21.579013,
+    "lon": 39.21871,
+    "nb": "الصفا",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الصفا",
+          "city": "جدة",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع طيبه",
+          "sourceStreet": "أم القرى",
+          "sourceRowID": "1752"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "153"
+    }
+  },
+  {
+    "c": "157",
+    "n": "فرع التحلية",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "غرب",
+    "lat": 21.5474375,
+    "lon": 39.1303125,
+    "nb": "الروضة",
+    "officialMapStatus": "reviewed",
+    "priorCoordinateAudit": {
+      "name": "فرع التحلية",
+      "lat": 21.55571,
+      "lon": 39.171872,
+      "source": "site data before matching official branch row by code",
+      "replacedOn": "2026-10-07"
+    },
+    "coordinateSource": "دليل بنك الرياض المعتمد: مطابقة الإحداثيات برمز الفرع 157 (2026-10-05)",
+    "coordinateVerification": "official_locator_code_match",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الروضة",
+          "city": "جدة",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع التحلية",
+          "sourceStreet": "الملك عبد العزيز",
+          "sourceRowID": "1150"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "157"
+    }
+  },
+  {
+    "c": "165",
+    "n": "شارع الأمير عبد المجيد",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "شمال",
+    "lat": 21.7554467,
+    "lon": 39.0655442,
+    "nb": "اللؤلؤ",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "169",
+    "n": "فرع المروة",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "وسط",
+    "lat": 21.62386,
+    "lon": 39.20605,
+    "nb": "المروة",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "170",
+    "n": "فرع صاري",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "غرب",
+    "lat": 21.57611,
+    "lon": 39.14695,
+    "nb": "السلامة",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "السلامة",
+          "city": "جدة",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع صاري",
+          "sourceStreet": "شارع صاري",
+          "sourceRowID": "1694"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "170"
+    }
+  },
+  {
+    "c": "172",
+    "n": "الرحيلي",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "شرق",
+    "lat": 21.796833,
+    "lon": 39.137139,
+    "nb": "طيبة",
+    "candidateCoordinates": {
+      "lat": 21.796833,
+      "lon": 39.137139,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "176",
+    "n": "فرع حي العزيزية",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "",
+    "lat": 21.55758,
+    "lon": 39.20362,
+    "nb": "",
+    "officialMapStatus": "reviewed",
+    "locationReview": "official_exact_code_pin_verified",
+    "locationReviewSource": "https://www.riyadbank.com/ar/branches-atms",
+    "mapsQ": "https://www.google.com/maps/search/?api=1&query=%D9%81%D8%B1%D8%B9%20%D8%AD%D9%8A%20%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%D9%8A%D8%A9%20%D8%A8%D9%86%D9%83%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%AC%D8%AF%D8%A9%20%D8%AD%D9%8A%20%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%D9%8A%D8%A9",
+    "coordinateReview": {
+      "previousStatus": "held",
+      "previousReview": "no_confirmed_pin_full_city_scope",
+      "checkedAt": "2026-10-28T22:11:00Z",
+      "source": "https://www.riyadbank.com/ar/branches-atms",
+      "officialLocatorId": "1563",
+      "officialBranchCode": "176",
+      "resolution": "exact_branch_code_name_and_city_match"
+    },
+    "coordinateSource": "https://www.riyadbank.com/ar/branches-atms"
+  },
+  {
+    "c": "180",
+    "n": "فرع الاستاد الرياضي",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "جنوب",
+    "lat": 21.43862,
+    "lon": 39.25319,
+    "nb": "الجوهرة",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "183",
+    "n": "فرع حي المحمدية",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "غرب",
+    "lat": 21.69548,
+    "lon": 39.11831,
+    "nb": "المحمدية",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "المحمدية",
+          "city": "جدة",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع المحمديه",
+          "sourceStreet": "الامام البخاري",
+          "sourceRowID": "1356"
+        },
+        {
+          "nb": "المحمدية",
+          "city": "جدة",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع المحمديه",
+          "sourceStreet": "الامام البخاري",
+          "sourceRowID": "1020"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "183"
+    }
+  },
+  {
+    "c": "184",
+    "n": "فرع طريق الحرمين",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "شرق",
+    "lat": 21.54773,
+    "lon": 39.23706,
+    "nb": "الواحة",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "185",
+    "n": "شارع الأمير سلطان",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "غرب",
+    "lat": 21.61728,
+    "lon": 39.13849,
+    "nb": "النهضة",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "النهضة",
+          "city": "جدة",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع الأمير سلطان",
+          "sourceStreet": "الأمير سلطان",
+          "sourceRowID": "1753"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "185"
+    }
+  },
+  {
+    "c": "186",
+    "n": "فرع شارع حراء",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "غرب",
+    "lat": 21.60687,
+    "lon": 39.12428,
+    "nb": "الزهراء",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الزهراء",
+          "city": "جدة",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع طريق حراء",
+          "sourceStreet": "شارع حراء",
+          "sourceRowID": "1754"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "186"
+    }
+  },
+  {
+    "c": "188",
+    "n": "فرع الفلاح",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "",
+    "lat": 21.44082,
+    "lon": 39.2816,
+    "nb": "الامير فواز الجنوبي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "190",
+    "n": "طريق الملك –  المحمدية",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "غرب",
+    "lat": 21.64412,
+    "lon": 39.11198,
+    "nb": "المحمدية",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "610",
+    "n": "فرع برزان حائل",
+    "city": "حائل",
+    "cityRaw": "حائل",
+    "sec": "",
+    "lat": 27.527154,
+    "lon": 41.704638,
+    "nb": "برزان",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "613",
+    "n": "فرع حائل",
+    "city": "حائل",
+    "cityRaw": "حائل",
+    "sec": "",
+    "lat": 27.5136724,
+    "lon": 41.6962192,
+    "nb": "المحطه",
+    "candidateCoordinates": {
+      "lat": 27.513672,
+      "lon": 41.696219,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "coordinateVerification": "official_number_coordinate_specific_google_bank_place_corroborated"
+  },
+  {
+    "c": "614",
+    "n": "فرع حائل الصناعية",
+    "city": "حائل",
+    "cityRaw": "حائل",
+    "sec": "",
+    "lat": 27.4792952,
+    "lon": 41.7291551,
+    "nb": "المنطقه الصناعي",
+    "candidateCoordinates": {
+      "lat": 27.479295,
+      "lon": 41.729155,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "622",
+    "n": "فرع البحيرة",
+    "city": "حائل",
+    "cityRaw": "حائل",
+    "sec": "",
+    "lat": 27.49733,
+    "lon": 41.69875,
+    "nb": "البحيره",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "البحيرة",
+          "city": "حائل",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع البحيرة",
+          "sourceStreet": "الملك سعود",
+          "sourceRowID": "6160"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "622"
+    }
+  },
+  {
+    "c": "612",
+    "n": "فرع حفر الباطن",
+    "city": "حفر الباطن",
+    "cityRaw": "حفر الباطن",
+    "sec": "",
+    "lat": 28.436907,
+    "lon": 45.973064,
+    "nb": "ابو موسي الاشعري",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "615",
+    "n": "فرع مدينة الملك خالد العسكرية",
+    "city": "حفر الباطن",
+    "cityRaw": "حفر الباطن",
+    "sec": "",
+    "lat": 27.99146187,
+    "lon": 45.5560009,
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "621",
+    "n": "فرع الخالدية",
+    "city": "حفر الباطن",
+    "cityRaw": "حفر الباطن",
+    "sec": "",
+    "lat": 28.4159173,
+    "lon": 45.96994231,
+    "nb": "الخالدية",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_district_column_exact_locator_pin_with_official_bilingual_branch_alias_resolution",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "621",
+      "previousNeighborhood": "الخالدي",
+      "reviewReason": "Official PDF directly pairs code621, English King Faisal ST and Arabic فرع الخالدية with device3769, resolving name discrepancy in district table. Same current branch code/city/KingAbdelAziz street and exact local pin. Explicit district proof comes from neighborhood column, not branch name.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "sourceRowID": "3769",
+          "sourceName": "فرع شارع الملك فيصل",
+          "sourceCity": "حفر الباطن",
+          "sourceStreet": "الملك عبدالعزيز",
+          "nb": "الخالدية"
+        },
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "sourceLocationID": "1725",
+          "sourceName": "فرع الخالدية",
+          "sourceCity": "حفر الباطن",
+          "sourceAddress": "طريق الملك عبد العزيز , حفر الباطن , حفر الباطن",
+          "featureLat": 28.4159173,
+          "featureLon": 45.96994231
+        },
+        {
+          "source": "https://www.riyadbank.com/documents/20121/4468324/V4%2B4.pdf",
+          "page": 1,
+          "sourceRowBranchCode": "621",
+          "sourceNameEN": "King Faisal ST",
+          "sourceNameAR": "فرع الخالدية",
+          "deviceID": "3769",
+          "evidenceMethod": "downloaded official PDF rendered with pdftoppm and visually inspected"
+        }
+      ]
+    }
+  },
+  {
+    "c": "406",
+    "n": "فرع حقل",
+    "city": "حقل",
+    "cityRaw": "حقل",
+    "sec": "",
+    "lat": 29.2835088,
+    "lon": 34.9551601,
+    "nb": "الظهره",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "293",
+    "n": "حوطة سدير",
+    "city": "حوطة سدير",
+    "cityRaw": "حوطة سدير",
+    "sec": "",
+    "lat": 25.5948125,
+    "lon": 45.6193125,
+    "nb": "القادسي",
+    "candidateCoordinates": {
+      "lat": 25.594812,
+      "lon": 45.619312,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "coordinateVerification": "official_number_google_city_and_pin_corroborated"
+  },
+  {
+    "c": "505",
+    "n": "فرع خميس مشيط",
+    "city": "خميس مشيط",
+    "cityRaw": "خميس مشيط",
+    "sec": "",
+    "lat": 18.305652,
+    "lon": 42.721572,
+    "nb": "المنتزه",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "506",
+    "n": "فرع مدينة الملك فيصل العسكرية",
+    "city": "خميس مشيط",
+    "cityRaw": "خميس مشيط",
+    "sec": "",
+    "lat": 18.21504,
+    "lon": 42.80854,
+    "candidateCoordinates": {
+      "lat": 18.21504,
+      "lon": 42.80854,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "507",
+    "n": "فرع النعمان",
+    "city": "خميس مشيط",
+    "cityRaw": "خميس مشيط",
+    "sec": "",
+    "lat": 18.3295625,
+    "lon": 42.7604375,
+    "nb": "مخطط الموسي",
+    "candidateCoordinates": {
+      "lat": 18.329563,
+      "lon": 42.760438,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "518",
+    "n": "فرع السوق التجاري",
+    "city": "خميس مشيط",
+    "cityRaw": "خميس مشيط",
+    "sec": "",
+    "lat": 18.2735976,
+    "lon": 42.7375015,
+    "nb": "ذهبان الغربي",
+    "candidateCoordinates": {
+      "lat": 18.273598,
+      "lon": 42.737502,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "521",
+    "n": "طريق الملك فهد",
+    "city": "خميس مشيط",
+    "cityRaw": "خميس مشيط",
+    "sec": "",
+    "lat": 18.3029375,
+    "lon": 42.6905625,
+    "nb": "الربيع",
+    "candidateCoordinates": {
+      "lat": 18.302937,
+      "lon": 42.690562,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "415",
+    "n": "فرع خيبر",
+    "city": "خيبر",
+    "cityRaw": "خيبر",
+    "sec": "",
+    "lat": 25.70491,
+    "lon": 39.28935,
+    "nb": "الفيصلية",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_district_column_composite_branch_identity_street_and_exact_locator_pin",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "415",
+      "previousNeighborhood": "الفيصلي",
+      "reviewReason": "Truncated local label corrected only after explicit official table district, matching code/name/city/street and exact official physical pin.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "sourceRowID": "4170",
+          "sourceName": "فرع خيبر",
+          "sourceCity": "خيبر",
+          "sourceStreet": "الملك عبدالله",
+          "nb": "الفيصلية"
+        },
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "id": "1686",
+          "codeTitle": "415. Khaybar",
+          "name": "فرع خيبر",
+          "city": "خيبر",
+          "address": "طريق الملك عبد الله , خيبر , خيبر",
+          "addressEN": "King Abdullah Rd , KHAYBAR , KHAYBAR",
+          "lat": 25.70491,
+          "lon": 39.28935,
+          "phone": "014-882-1430"
+        }
+      ]
+    }
+  },
+  {
+    "c": "403",
+    "n": "فرع دومة الجندل",
+    "city": "دومة الجندل",
+    "cityRaw": "دومة الجندل",
+    "sec": "",
+    "lat": 29.79921,
+    "lon": 39.86045,
+    "nb": "العزيزية",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_district_column_composite_branch_identity_street_and_exact_locator_pin",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "403",
+      "previousNeighborhood": "العزيزي",
+      "reviewReason": "Truncated local label corrected only after explicit official table district, matching code/name/city/street and exact official physical pin.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "sourceRowID": "4417",
+          "sourceName": "فرع دومة الجندل",
+          "sourceCity": "دومة الجندل",
+          "sourceStreet": "الملك عبدالعزيز",
+          "nb": "العزيزية"
+        },
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "id": "1853",
+          "codeTitle": "403. Dowmat Al-Jaundal",
+          "name": "فرع دومة الجندل",
+          "city": "دومة الجندل",
+          "address": "طريق الملك عبد العزيز , دومة الجندل , دومة الجندل",
+          "addressEN": "King Abdulaziz Rd , DAWMAT AL JANDAL , DAWMAT AL JANDAL",
+          "lat": 29.79921,
+          "lon": 39.86045,
+          "phone": "014-622-3959"
+        }
+      ]
+    }
+  },
+  {
+    "c": "128",
+    "n": "فرع رابغ",
+    "city": "رابغ",
+    "cityRaw": "رابغ",
+    "sec": "",
+    "lat": 22.793982,
+    "lon": 39.033272,
+    "nb": "الصمد",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "307",
+    "n": "فرع راس تنورة",
+    "city": "رأس تنورة",
+    "cityRaw": "رأس تنورة",
+    "sec": "",
+    "lat": null,
+    "lon": null,
+    "nb": "الدانه",
+    "candidateCoordinates": {
+      "lat": 26.707635,
+      "lon": 50.065796,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "held",
+    "distanceScope": "city",
+    "locationReview": "source_conflict_no_confirmed_pin_full_city_scope",
+    "locationReviewSource": "Riyad_Bank_Branches_By_City.xlsx — المراجعة، 2026-10-05",
+    "mapsQ": "https://www.google.com/maps/search/?api=1&query=%D9%81%D8%B1%D8%B9%20%D8%B1%D8%A3%D8%B3%20%D8%AA%D9%86%D9%88%D8%B1%D8%A9%20%D8%A8%D9%86%D9%83%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%20%D8%A7%D9%84%D8%AF%D8%A7%D9%86%D9%87%20%D8%B1%D8%A3%D8%B3%20%D8%AA%D9%86%D9%88%D8%B1%D8%A9"
+  },
+  {
+    "c": "618",
+    "n": "رياض الخبراء",
+    "city": "رياض الخبراء",
+    "cityRaw": "رياض الخبراء",
+    "sec": "",
+    "lat": 26.046785,
+    "lon": 43.559965,
+    "nb": "التعاون",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "509",
+    "n": "فرع سبت العلاية",
+    "city": "سبت العلاية",
+    "cityRaw": "سبت العلاية",
+    "sec": "",
+    "lat": 19.55982,
+    "lon": 41.9576,
+    "nb": "الخالدية",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الخالدية",
+          "city": "سبت العلايا",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع سبت العلايا",
+          "sourceStreet": "الملك خالد",
+          "sourceRowID": "5509"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "509"
+    }
+  },
+  {
+    "c": "408",
+    "n": "فرع سكاكا",
+    "city": "سكاكا",
+    "cityRaw": "سكاكا",
+    "sec": "",
+    "lat": 29.9691,
+    "lon": 40.20272,
+    "nb": "الشفاء",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "313",
+    "n": "فرع سيهات",
+    "city": "سيهات",
+    "cityRaw": "سيهات",
+    "sec": "",
+    "lat": 26.488061,
+    "lon": 50.038246,
+    "nb": "الديره",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "510",
+    "n": "فرع شرورة",
+    "city": "شرورة",
+    "cityRaw": "شرورة",
+    "sec": "",
+    "lat": 17.489423,
+    "lon": 47.114403,
+    "nb": "الفيصلي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "206",
+    "n": "فرع شقراء",
+    "city": "شقراء",
+    "cityRaw": "شقراء",
+    "sec": "",
+    "lat": 25.23651823,
+    "lon": 45.25297803,
+    "nb": "الشفاء",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "529",
+    "n": "صامطة",
+    "city": "صامطة",
+    "cityRaw": "صامطة",
+    "sec": "",
+    "lat": 16.6091519,
+    "lon": 42.9401937,
+    "nb": "صامطه",
+    "candidateCoordinates": {
+      "lat": 16.609152,
+      "lon": 42.940194,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "coordinateVerification": "official_number_google_city_and_pin_corroborated"
+  },
+  {
+    "c": "513",
+    "n": "فرع صبيا",
+    "city": "صبيا",
+    "cityRaw": "صبيا",
+    "sec": "",
+    "lat": 17.17072,
+    "lon": 42.6467,
+    "nb": "النهضه",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "315",
+    "n": "فرع صفوى",
+    "city": "صفوى",
+    "cityRaw": "صفوى",
+    "sec": "",
+    "lat": 26.650779,
+    "lon": 49.956329,
+    "nb": "حزم",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "404",
+    "n": "فرع ضباء",
+    "city": "ضباء",
+    "cityRaw": "ضباء",
+    "sec": "",
+    "lat": 27.359867,
+    "lon": 35.690436,
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "219",
+    "n": "فرع ضرماء",
+    "city": "ضرما",
+    "cityRaw": "ضرما",
+    "sec": "",
+    "lat": 24.60245,
+    "lon": 46.12678,
+    "nb": "العنقري",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "العنقري",
+          "city": "ضرما",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع ضرماء",
+          "sourceStreet": "الملك عبد العزيز",
+          "sourceRowID": "2319"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "219"
+    }
+  },
+  {
+    "c": "411",
+    "n": "فرع طريف",
+    "city": "طريف",
+    "cityRaw": "طريف",
+    "sec": "",
+    "lat": 31.67662,
+    "lon": 38.66417,
+    "nb": "الصناعي القديمه",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "402",
+    "n": "فرع عرعر",
+    "city": "عرعر",
+    "cityRaw": "عرعر",
+    "sec": "",
+    "lat": 30.967667,
+    "lon": 41.014969,
+    "nb": "المساعدية",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_district_column_composite_branch_identity_street_and_exact_locator_pin",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "402",
+      "previousNeighborhood": "المساعدي",
+      "reviewReason": "Truncated local label corrected only after explicit official table district, matching code/name/city/street and exact official physical pin.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "sourceRowID": "4415",
+          "sourceName": "فرع عرعر",
+          "sourceCity": "عرعر",
+          "sourceStreet": "الملك عبدالعزيز",
+          "nb": "المساعدية"
+        },
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "id": "1852",
+          "codeTitle": "402. Arar Branch",
+          "name": "فرع عرعر",
+          "city": "عرعر",
+          "address": "طريق الملك عبد العزيز , عرعر , عرعر",
+          "addressEN": "King Abdulaziz Rd , ARAR , ARAR",
+          "lat": 30.967667,
+          "lon": 41.014969,
+          "phone": "014-664-3912"
+        }
+      ]
+    }
+  },
+  {
+    "c": "616",
+    "n": "فرع الجابرية",
+    "city": "عنيزة",
+    "cityRaw": "عنيزة",
+    "sec": "",
+    "lat": 26.0764892,
+    "lon": 43.9809026,
+    "nb": "الريان",
+    "candidateCoordinates": {
+      "lat": 26.076489,
+      "lon": 43.980903,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "coordinateVerification": "official_number_city_district_google_bank_pin_corroborated_address_conflict",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "الريان",
+          "city": "عنيزه",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع الجابريه",
+          "sourceStreet": "شارع الريان",
+          "sourceRowID": "6460"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "616"
+    }
+  },
+  {
+    "c": "617",
+    "n": "فرع عنيزة",
+    "city": "عنيزة",
+    "cityRaw": "عنيزة",
+    "sec": "",
+    "lat": 26.086304,
+    "lon": 43.989502,
+    "nb": "المطار",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "328",
+    "n": "فرع قرية العليا",
+    "city": "قرية العليا",
+    "cityRaw": "قرية العليا",
+    "sec": "",
+    "lat": 27.564904,
+    "lon": 47.702929,
+    "nb": "الروضه",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "525",
+    "n": "محايل عسير",
+    "city": "محايل عسير",
+    "cityRaw": "محايل عسير",
+    "sec": "",
+    "lat": 18.54543,
+    "lon": 42.04635,
+    "nb": "البلد",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "البلد",
+          "city": "محايل عسير",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع محايل عسير",
+          "sourceStreet": "الملك عبدالعزيز",
+          "sourceRowID": "5293"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "525"
+    }
+  },
+  {
+    "c": "104",
+    "n": "فرع مكة المكرمة الرئيسي",
+    "city": "مكة المكرمة",
+    "cityRaw": "مكة المكرمة",
+    "sec": "",
+    "lat": 21.3993125,
+    "lon": 39.8836875,
+    "nb": "المرسلات",
+    "candidateCoordinates": {
+      "lat": 21.399313,
+      "lon": 39.883688,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05"
+  },
+  {
+    "c": "121",
+    "n": "فرع المعابدة",
+    "city": "مكة المكرمة",
+    "cityRaw": "مكة المكرمة",
+    "sec": "",
+    "lat": 21.44077,
+    "lon": 39.84108,
+    "nb": "الخنساء",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "122",
+    "n": "فرع الستين",
+    "city": "مكة المكرمة",
+    "cityRaw": "مكة المكرمة",
+    "sec": "",
+    "lat": 21.426169,
+    "lon": 39.78924,
+    "nb": "النزهه",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "130",
+    "n": "الزايدي",
+    "city": "مكة المكرمة",
+    "cityRaw": "مكة المكرمة",
+    "sec": "",
+    "lat": 21.401293,
+    "lon": 39.707523,
+    "nb": "الزايدي",
+    "candidateCoordinates": {
+      "lat": 21.401293,
+      "lon": 39.707523,
+      "status": "superseded_by_official_locator",
+      "reason": "لا يُستخدم كإحداثي نشط بعد اعتماد نقطة الدليل الرسمي برمز الفرع."
+    },
+    "officialMapStatus": "reviewed",
+    "coordinateSource": "مطابق برمز الفرع من دليل بنك الرياض المعتمد بتاريخ 2026-10-05",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_exact_name_city_and_physical_pin",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "status": "verified_explicit_district",
+      "branchCode": "130",
+      "previousNeighborhood": "الحمراء وام الجود",
+      "reviewReason": "Live-expanded official address explicitly حي الزايدي with exact local pin.",
+      "sources": [
+        {
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "id": "1540",
+          "codeTitle": "130. Al-Zaydi",
+          "name": "الزايدي",
+          "city": "مكة المكرمة",
+          "address": "مكة المكرمة حي الزايدي طريق الأمير نايف بن عبدالعزيز , مكة المكرمة",
+          "addressEN": "Makkah, Al-Zaydi, Prince Naif bin Abdulaziz Road , MAKKAH AL-MUKARRAMAH",
+          "lat": 21.401293,
+          "lon": 39.707523,
+          "phone": "8001242225"
+        }
+      ]
+    }
+  },
+  {
+    "c": "178",
+    "n": "فرع حي العوالي",
+    "city": "مكة المكرمة",
+    "cityRaw": "مكة المكرمة",
+    "sec": "",
+    "lat": 21.350122,
+    "lon": 39.904446,
+    "nb": "العوالي",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "العوالي",
+          "city": "مكة المكرمة",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع حي العوالي",
+          "sourceStreet": "ابراهيم الجفالي",
+          "sourceRowID": "1883"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "178"
+    }
+  },
+  {
+    "c": "179",
+    "n": "فرع الصناعية",
+    "city": "مكة المكرمة",
+    "cityRaw": "مكة المكرمة",
+    "sec": "",
+    "lat": 21.49162,
+    "lon": 39.793228,
+    "nb": "البحيرات",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "187",
+    "n": "فرع حي الرصيفة",
+    "city": "مكة المكرمة",
+    "cityRaw": "مكة المكرمة",
+    "sec": "",
+    "lat": 21.40559,
+    "lon": 39.78801,
+    "nb": "الرصيفه",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "189",
+    "n": "فرع الشرائع",
+    "city": "مكة المكرمة",
+    "cityRaw": "مكة المكرمة",
+    "sec": "",
+    "lat": 21.47098,
+    "lon": 39.94235,
+    "nb": "الشرائع",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "508",
+    "n": "فرع نجران",
+    "city": "نجران",
+    "cityRaw": "نجران",
+    "sec": "",
+    "lat": 17.489317,
+    "lon": 44.133369,
+    "nb": "ابا السعود",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+    "neighborhoodBasis": "official_table_explicit_neighborhood_column_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "أبا السعود",
+          "city": "نجران",
+          "source": "https://www.riyadbank.com/ar/riyad-bank-atms-withdraw-5-10-100-",
+          "basis": "official_table_explicit_neighborhood_column_exact_branch_code",
+          "sourceName": "فرع نجران",
+          "sourceStreet": "عبد العزيز",
+          "sourceRowID": "5193"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "508"
+    }
+  },
+  {
+    "c": "511",
+    "n": "فرع الفيصلية",
+    "city": "نجران",
+    "cityRaw": "نجران",
+    "sec": "",
+    "lat": 17.524746,
+    "lon": 44.200474,
+    "nb": "الفيصلي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "526",
+    "n": "فرع العريسة",
+    "city": "نجران",
+    "cityRaw": "نجران",
+    "sec": "",
+    "lat": 17.5607116,
+    "lon": 44.3130541,
+    "nb": "العريسه",
+    "officialMapStatus": "reviewed",
+    "neighborhoodSource": "https://www.riyadbank.com/ar/branches-atms",
+    "neighborhoodBasis": "official_locator_explicit_district_in_address_exact_branch_code",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "العريسة",
+          "city": "نجران",
+          "source": "https://www.riyadbank.com/ar/branches-atms",
+          "basis": "official_locator_explicit_district_in_address_exact_branch_code",
+          "sourceName": "فرع العريسة",
+          "sourceAddress": "حي العريسة - طريق الملك عبدالعزيز , نجران , نجران",
+          "sourceLocationID": "8760"
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "526"
+    }
+  },
+  {
+    "c": "516",
+    "n": "فرع وادي الدواسر",
+    "city": "وادي الدواسر",
+    "cityRaw": "وادي الدواسر",
+    "sec": "",
+    "lat": 20.460682,
+    "lon": 44.805503,
+    "nb": "اللدام الشمالي",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "111",
+    "n": "فرع ينبع الرئيسي",
+    "city": "ينبع",
+    "cityRaw": "ينبع",
+    "sec": "",
+    "lat": 24.085398,
+    "lon": 38.061292,
+    "nb": "الحدائق",
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "123",
+    "n": "فرع ينبع الصناعية",
+    "city": "ينبع",
+    "cityRaw": "ينبع",
+    "sec": "",
+    "lat": 24.00218,
+    "lon": 38.1977,
+    "officialMapStatus": "reviewed"
+  },
+  {
+    "c": "397",
+    "n": "مركز مبيعات الدمام — الندى",
+    "city": "الدمام",
+    "cityRaw": "الدمام",
+    "sec": "",
+    "lat": 26.36641,
+    "lon": 50.07039,
+    "nb": "الندي",
+    "branchType": "sales-center",
+    "codeStatus": "local_internal_reference",
+    "codeStatusSource": "Riyad_Bank_Branches_By_City.xlsx — مراكز مبيعات الأفراد، 2026-10-05؛ المرجع يثبت الموقع ولا يورد كود فرع رسمي."
+  },
+  {
+    "c": "243",
+    "n": "مركز مبيعات القادسية",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "شرق",
+    "lat": 24.817485,
+    "lon": 46.818009,
+    "nb": "القادسية",
+    "branchType": "sales-center",
+    "neighborhoodSource": "https://maps.yango.com/ar-sa/org/riyad_bank_sales_hub/59594690233/",
+    "neighborhoodBasis": "map_provider_explicit_business_address_and_exact_feature_point_matches_existing_branch_within_0_2m",
+    "neighborhoodVerifiedAt": "2026-10-28",
+    "neighborhoodEvidence": {
+      "sources": [
+        {
+          "nb": "القادسية",
+          "city": "الرياض",
+          "source": "https://maps.yango.com/ar-sa/org/riyad_bank_sales_hub/59594690233/",
+          "basis": "map_provider_explicit_business_address_and_exact_feature_point_matches_existing_branch_within_0_2m",
+          "sourceName": "مركز مبيعات بنك الرياض",
+          "sourceAddress": "الرياض, حي القادسية, وادى السهل, RFJC7210",
+          "featureLat": 24.817486,
+          "featureLon": 46.818009
+        }
+      ],
+      "status": "verified_explicit_district",
+      "branchCode": "243"
+    }
+  },
+  {
+    "c": "197",
+    "n": "مركز مبيعات السنابل",
+    "city": "جدة",
+    "cityRaw": "جدة",
+    "sec": "جنوب",
+    "lat": 21.397768,
+    "lon": 39.287667,
+    "nb": "السنابل",
+    "branchType": "sales-center",
+    "codeStatus": "local_internal_reference",
+    "codeStatusSource": "Riyad_Bank_Branches_By_City.xlsx — مراكز مبيعات الأفراد، 2026-10-05؛ المرجع يثبت الموقع ولا يورد كود فرع رسمي."
+  },
+  {
+    "c": "252",
+    "n": "فرع نادي الهلال",
+    "city": "الرياض",
+    "cityRaw": "الرياض",
+    "sec": "غرب",
+    "lat": null,
+    "lon": null,
+    "nb": "",
+    "officialMapStatus": "held",
+    "distanceScope": "city",
+    "operatingStatus": "unknown",
+    "locationReview": "owner_accepted_identity_and_sector_no_invented_coordinates",
+    "locationReviewSource": "فروع الرياض .pdf، الصفحتان 19 و20؛ تصنيف غرب الرياض بتوجيه المستخدم بتاريخ 2026-10-16",
+    "coordinateSource": null,
+    "auditReviewPolicy": "owner_supplied_do_not_research",
+    "ownerAcceptance": {
+      "accepted": true,
+      "source": "تعليمات خالد الماطر",
+      "scope": "الاسم والفرع وتصنيف غرب الرياض معتمدة من صاحب البيانات؛ لا إعادة تحقق خارجي ضمن العمل الحالي",
+      "independentlyVerified": false
+    }
+  }
+]
