@@ -2,6 +2,8 @@
 
 These notices accompany the distributed image files. Active city imagery includes source-attributed real photographs and generated decorative city illustrations, selected by the CITY_HERO_ASSETS mapping in assets/app.js. Archived files are retained and are not automatically displayed. Image-specific rights, source links, modification notices and license information are retained below and in [the standalone notices page](assets/images/cities/credits.html); an unspecified license is not an open-license claim. The employee interface links attributed city images to their source notices.
 
+The entry screen uses the original facade photograph supplied by the site owner. The SVG viewBox frames the photograph without changing the underlying JPEG.
+
 ## الرياض
 
 Riyadh skyline, Olaya district — B.alotaby

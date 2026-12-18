@@ -149,4 +149,25 @@ dialog.detail{padding:0;border:0;border-radius:17px;width:min(760px,calc(100vw -
   body:has(.start) .site-foot .wrap{padding-block:8px}
 }
 
-.head-title{grid-column:2}.head-title .brand-name{text-decoration:none}.site-foot .footer-updated{grid-column:2}
+.head-title{grid-column:2}.head-title .brand-name{text-decoration:none}
+
+/* Fit the entry controls and credit on short phones without changing type sizes. */
+@media (max-width: 760px) and (max-height: 760px) {
+  body:has(.start){display:flex;flex-direction:column;height:100svh}
+  body:has(.start) .head-main{min-height:56px}
+  body:has(.start) #app{flex:1 1 auto;min-height:0}
+  body:has(.start .branch-list:not(:empty), .start #greet:not([hidden]), .start #geo-status:not([hidden])){height:auto}
+  .start{display:flex;height:100%;padding-block:4px}
+  .start .entry-shell{display:flex;flex-direction:column;width:100%}
+  .start .entry-visual{flex:1 1 246px;min-height:122px;max-height:246px}
+  .start-card{flex:0 0 auto;padding-block:6px}
+  body:has(.start) .site-foot .wrap{padding-block:8px}
+  .start-card .field{margin-bottom:4px}
+  .start-card .field label{margin-bottom:2px}
+  .start-card .input,.start-card .select{height:48px;min-height:48px}
+}
+@media (max-width: 760px) and (max-height: 625px) {
+  body:has(.start) .head-main{min-height:48px}
+  .start-card .input,.start-card .select{height:44px;min-height:44px}
+  .start-card .go-branch,.start-card .geo-btn{min-height:44px;padding-block:5px}
+}
