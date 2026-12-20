@@ -1,4 +1,4 @@
-import {personalClasses,validatePersonalClass,financingDeductions,residentMortgageProperties} from './pricing.mjs?v=e3ea02a7f3a4c07b';
+import {personalClasses,validatePersonalClass,financingDeductions,residentMortgageProperties} from './pricing.mjs?v=a623c1176a57580b';
 export const ranks = {
  'جندي / جندي أول':[44,44], 'عريف':[46,46], 'وكيل رقيب':[48,48], 'رقيب / رقيب أول':[50,50], 'رئيس رقباء':[52,52],
  'ملازم / ملازم أول':[44,42], 'نقيب':[48,46], 'رائد':[50,48], 'مقدم':[52,50], 'عقيد':[54,52], 'عميد':[56,54], 'لواء':[58,56]
@@ -417,3 +417,4 @@ export function calculate(x) {
  const clientDownPayment=funding.propertyValue-packageAmount-sized.net;
  return validateMortgageMinimum({...sized,...funding,borrowingCapacity:result.net,clientInitialDownPayment:Math.max(0,clientDownPayment-funding.extraDownPayment),clientDownPayment,priceEstimated:false,financedProperty:sized.net,customerGap:clientDownPayment,required:clientDownPayment});
 }
+
