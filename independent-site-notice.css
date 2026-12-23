@@ -1,0 +1,15 @@
+.independent-site-notice {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 12px max(20px, calc((100% - 820px) / 2));
+  background: #f2f3f4;
+  color: #535b63;
+  border-bottom: 1px solid #dde1e4;
+  font: 400 13px/1.9 Tahoma, Arial, sans-serif;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+@media (max-width: 600px) {
+  .independent-site-notice { padding: 10px 20px; font-size: 12px; }
+}
