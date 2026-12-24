@@ -1,7 +1,7 @@
 import {installUpdates} from './updates.mjs?v=50e6fde898dca20e';
 import {personalRate,mortgageRate,financingDeductions,personalClasses,residentMortgageProperties} from './pricing.mjs?v=a623c1176a57580b';
 import {stages,approvalDraws} from './draws.mjs?v=d697f464270110f1';
-import {ranks,validateBirth,hijriDate,gregorianToHijri,calculatePersonal,calculate,mortgageWindow,estimatePension,propertyFunding,validateMortgageIncome} from './engine.mjs?v=d9becd6c2a18cc38';
+import {ranks,validateBirth,hijriDate,gregorianToHijri,calculatePersonal,calculate,mortgageWindow,estimatePension,propertyFunding,validateMortgageIncome} from './engine.mjs?v=5db06cf317aa94a2';
 import {prepareReport,downloadReport,shareReport,invalidateReport} from './pdf.mjs?v=77a6d95346d8c9fb';
 const $=id=>document.getElementById(id), num=id=>readAmount($(id).value);
 const companyMode=new URLSearchParams(window.location.search).get('company')==='1';
@@ -406,6 +406,3 @@ function restoreUpdateDraft(draft){
  document.querySelectorAll('input[data-number],input[data-percentage]').forEach(normalizeNumericField);if(!$('phone').value)$('phone').value='0';applyCompanyIdentity();update();showCalculationPage(!!state.calculationOpen);window.requestAnimationFrame(()=>window.scrollTo({top:draft.scroll||0}));
 }
 if(typeof window.addEventListener==='function')installUpdates({capture:captureUpdateDraft,restore:restoreUpdateDraft});
-
-
-

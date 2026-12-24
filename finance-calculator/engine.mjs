@@ -417,4 +417,3 @@ export function calculate(x) {
  const clientDownPayment=funding.propertyValue-packageAmount-sized.net;
  return validateMortgageMinimum({...sized,...funding,borrowingCapacity:result.net,clientInitialDownPayment:Math.max(0,clientDownPayment-funding.extraDownPayment),clientDownPayment,priceEstimated:false,financedProperty:sized.net,customerGap:clientDownPayment,required:clientDownPayment});
 }
-
