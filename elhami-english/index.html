@@ -12,139 +12,1177 @@ body{background:#fff;color:#183e60}main{padding-top:32px}.header{min-height:82px
 
 @media(max-width:650px){.book-entry{grid-template-columns:120px minmax(0,1fr);gap:16px;padding:18px 16px;align-items:center}.coverface{width:120px;border-left-width:3px}.cover-title{padding:10px 10px 11px;border-top-width:5px}.imprint{font-size:6px;letter-spacing:1px}.cover-title h2{font-size:25px;margin-top:8px}.cover-image{height:108px}.cover-band{padding:6px 8px;font-size:9px;letter-spacing:1px}.level-box{width:20px;height:20px;font-size:14px}.book-entry-body{align-self:center}.book-meta{font-size:12px;line-height:1.8}.book-meta span{padding:0 2px}.book-progress{margin:13px 0}.book-progress>div:last-child{font-size:12px}.book-main-actions{flex-direction:column;gap:7px}.book-main-actions button{padding:7px 9px;font-size:14px;flex:initial;width:100%}.book-shortcuts{flex-direction:column;gap:7px;margin-top:12px}.book-shortcuts button{font-size:12px;text-align:right}.book-state{font-size:11px;margin-bottom:6px}.stat span{font-size:12px}}
 @media(max-width:360px){.book-entry{grid-template-columns:100px minmax(0,1fr);gap:12px;padding:15px 13px}.coverface{width:100px}.cover-title h2{font-size:23px}.cover-image{height:95px}.imprint{font-size:5px}.stat span{font-size:11px}}
+
+.bookpage .story .word{background:#e9e1ce;border:0;border-bottom:0;border-radius:4px;color:inherit;padding:.02em .12em;display:inline;line-height:inherit;box-decoration-break:clone;-webkit-box-decoration-break:clone}.bookpage .story .word:hover{background:#dfd2b5}.bookpage .story .word:focus-visible{outline:2px solid #7596ab;outline-offset:3px}
+
+.riyadh-cover{border-left-color:#c5a464;background:#07396d}.riyadh-cover .cover-title{background:#07396d;border-top-color:#c5a464;padding:25px 23px 22px}.riyadh-cover .imprint{color:#bfd4e5}.riyadh-cover .cover-title h2{color:white;font-size:45px;margin-top:23px}.cover-place{display:block;color:#d8c098;letter-spacing:5px;font:12px Arial,sans-serif;margin-top:27px}.cover-identity{background:#f2f6f7;padding:18px 12px;display:flex;align-items:center;justify-content:center;border-top:1px solid #e6ddd0;border-bottom:1px solid #e6ddd0}.cover-identity img{width:160px;height:60px;object-fit:contain}.riyadh-cover .cover-band{padding:12px 17px}.word-context{color:#48677e;border-top:1px solid #dbe5ed;padding-top:14px;font-size:15px;line-height:1.9}
+@media(max-width:650px){.riyadh-cover .cover-title{padding:15px 11px}.riyadh-cover .imprint{font-size:6px}.riyadh-cover .cover-title h2{font-size:29px;margin-top:13px}.cover-place{font-size:7px;letter-spacing:3px;margin-top:19px}.cover-identity{padding:10px 7px}.cover-identity img{width:97px;height:35px}.riyadh-cover .cover-band{padding:7px 9px}}
+@media(max-width:360px){.riyadh-cover .cover-title h2{font-size:25px}.cover-identity img{width:82px;height:33px}}
 </style></head><body><header><div class="wrap header"><button class="brand" data-action="home" aria-label="إلهامي، المكتبة"><div><img src="./logo.png" alt="ELHAMI" width="170" height="62" style="object-fit:contain;display:block"></div></button><nav class="nav" aria-label="التنقل الرئيسي"><button data-action="home">المكتبة</button><button data-action="glossary">كلماتي</button><button data-action="review">المراجعة</button><button data-action="results">حصيلتي</button></nav></div></header><main id="main" class="wrap" tabindex="-1"></main><footer><div class="wrap footerinner"><span>إعداد: خالد الماطر</span></div></footer><nav class="bottomnav" aria-label="التنقل للجوال"><button data-action="home"><svg viewBox="0 0 24 24"><path d="M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3ZM12 6v15"/></svg>المكتبة</button><button data-action="glossary"><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5ZM8 8h8M8 12h8M8 16h5"/></svg>كلماتي</button><button data-action="review"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 8M4 4v6h6M12 7v5l3 2"/></svg>المراجعة</button><button data-action="results"><svg viewBox="0 0 24 24"><path d="M4 21V11h4v10M10 21V6h4v15M16 21V3h4v18"/></svg>حصيلتي</button></nav><dialog id="contentsDialog" aria-labelledby="contentsTitle"></dialog><dialog id="wordDialog" aria-labelledby="wordTitle"></dialog><div id="announcer" class="sr" aria-live="polite"></div><script>
-const book={id:'new-start-v1',title:'A New Start',ar:'بداية جديدة',description:'مدينة لا تعرفك. مفتاح لغرفة صغيرة. ورسالة قد تغيّر كل شيء.',intro:'Sami has a new job in a new city. He wants a quiet room and a chance to begin again. But when a neighbour asks for help, Sami must decide what kind of person he wants to be.',introAr:'يبدأ سامي عملًا في مدينة جديدة، ويبحث عن غرفة هادئة وفرصة لبداية مختلفة. لكن طلبًا من أحد الجيران يضعه أمام قرار لم يكن يتوقعه.',chapters:[
-{title:'A Key and a Map',ar:'مفتاح وخريطة',text:[
-`The bus arrived in the city at four in the afternoon. Sami stood beside it with one bag and a piece of paper. On the paper was an address: 18 Garden Street. His new job started on Monday. Today was Friday, and he needed a place to sleep.`,
-`At the station, he bought a map. His phone had very little power left. He found Garden Street near a park, not far from the city centre. He could walk there and save some money. The streets were busier than the streets in his old town. People moved quickly, but Sami stopped at every corner to check the map.`,
-`A woman was watering flowers outside number eighteen. “You must be Sami,” she said. “I'm Mrs Green. Your room is upstairs.” She opened the door and gave him a small silver key. The room had a bed, a desk and a window above the garden. It was smaller than his old room, but it was bright.`,
-`“My son has a café near the park,” Mrs Green said. “He needs help on Saturday mornings. You don't have to work there, but it's a good place to meet people.” Sami thanked her. He put his bag on the bed and called his sister. “I have a room,” he told her. “And I have a map.” “Good,” she said. “Now you need a friend.”`,
-`After the call, Sami looked out of the window. A young woman was sitting in the garden. She had a yellow notebook on her knees, but she was not writing. She was looking at the closed building across the road. Above its door were the words: GARDEN STREET READING ROOM.`
-],translation:'وصل سامي عصر الجمعة إلى مدينة جديدة قبل بدء عمله يوم الاثنين. اشترى خريطة لأن شحن هاتفه كان قليلًا، وسار إلى عنوان غرفته. استقبلته السيدة غرين وأعطته مفتاحًا، وأخبرته عن مقهى ابنها. اتصل بأخته فقالت إنه يحتاج الآن إلى صديق. ومن نافذته رأى شابة تحمل دفترًا أصفر وتنظر إلى غرفة قراءة مغلقة.',words:[['address','عنوان','On the paper was an address.'],['save','يوفّر','He could walk there and save some money.'],['upstairs','في الطابق العلوي','Your room is upstairs.'],['neighbour','جار / جارة','Sami will soon meet a neighbour.']],grammar:{title:'Have و Has: ما الذي لديك؟',explain:'عندما يأتي have بمعنى يملك أو لديه: نستخدم has مع he وshe وit، وhave مع I وyou وwe وthey. في الماضي نستخدم had مع جميع الضمائر.',examples:[['I have a room.','لدي غرفة.'],['My son has a café.','ابني لديه مقهى.'],['The room had a bed.','كانت الغرفة تحتوي على سرير.']]},summary:'Sami arrives in a new city and rents a room from Mrs Green. He sees a woman with a yellow notebook near a closed reading room.',questions:[
-['فهم','Why does Sami buy a map?',['His phone has little power.','He works in a map shop.','He wants to give it to his sister.','Mrs Green asks for one.'],0,'شحن هاتفه قليل، لذلك اشترى خريطة ليجد الطريق.'],
-['فهم','What does his sister think he needs next?',['A bigger bag.','A friend.','A new phone.','Another key.'],1,'قالت أخته: Now you need a friend.'],
-['مفردات','In “save some money”, save means:',['ينفق','يستعير','يوفّر','يعدّ'],2,'اختار المشي لتقليل ما ينفقه على المواصلات.'],
-['تعبيرات','“A place to sleep” means:',['وقت للنوم','شخص نائم','طريق قصير','مكان للنوم'],3,'a place to + فعل: مكان للقيام بشيء.'],
-['قواعد','Choose the correct sentence.',['She have a room.','She has a room.','She having a room.','She haves a room.'],1,'مع She نستخدم has في المضارع بمعنى لديها.']
-]},
-{title:'The Yellow Notebook',ar:'الدفتر الأصفر',text:[
-`On Saturday morning, Sami went into the garden with a cup of tea. The young woman was there again. This time she was writing in the yellow notebook. “Is that a story?” he asked. She smiled. “Not yet. It's a list of things to do. I'm Lina. I live next door.”`,
-`Lina told him about the reading room. For twenty years, people from the street met there to read, study and talk. Children came after school, and older people came in the mornings. Now the town wanted to close it because very few people were using it.`,
-`“We've asked for one more chance,” Lina said. “We can open it for a special day next Saturday. If enough people come, the town will let us use it for three more months. Then we have to show that people really need it.” “Who is helping you?” Sami asked. Lina looked at the notebook. There were only two names on her list.`,
-`“My brother Adam and Mrs Green. But Mrs Green can't carry heavy boxes. We have to clean the room, find books and tell everyone about the day.” Sami thought about his new job. He wanted to rest before Monday. He did not want to make promises that he could not keep.`,
-`“I can give you two hours today,” he said. “I can't promise more yet.” Lina wrote his name in the notebook. “Two hours is a beginning.” Across the road, she turned a large key in the reading room door. The air inside was cold. There were empty shelves, dusty tables and a clock that did not work. On one wall, someone wrote: A GOOD BOOK OPENS A DOOR. Sami put down his cup. “Where do we start?”`
-],translation:'تعرف سامي إلى جارته لينا. أخبرته أن البلدية تريد إغلاق غرفة القراءة لقلة مستخدميها. حصلت لينا على فرصة لفتحها ليوم خاص، وإذا جاء عدد كافٍ من الناس يمكنهم استخدامها ثلاثة أشهر أخرى. احتاجت إلى المساعدة في التنظيف وجمع الكتب وإخبار الناس. وعد سامي بساعتين فقط حتى لا يلتزم بما لا يستطيع فعله، ثم دخل معها الغرفة.',words:[['list','قائمة','It is a list of things to do.'],['chance','فرصة','We have asked for one more chance.'],['promise','يعد / وعد','I cannot promise more yet.'],['shelves','رفوف','There were empty shelves.']],grammar:{title:'Have to و Don’t have to',explain:'have to تعني يجب أو يتعين. نستخدم has to مع he وshe وit. أما don’t have to فتعني ليس ضروريًا؛ ولا تعني ممنوع. المنع يُعبّر عنه بـ must not.',examples:[['We have to clean the room.','علينا تنظيف الغرفة.'],["You don't have to work there.",'ليس ضروريًا أن تعمل هناك.'],['You must not block the door.','يجب ألا تسد الباب.']]},summary:'Lina has one chance to save the local reading room. Sami promises two hours of help and joins her inside.',questions:[
-['فهم','Why might the reading room close?',['The books are too expensive.','Very few people are using it.','Lina is leaving the city.','It has no windows.'],1,'قلة الاستخدام هي سبب قرار الإغلاق.'],
-['فهم','Why does Sami offer only two hours?',['He dislikes books.','The room closes at noon.','He wants to make a promise he can keep.','Lina refuses more help.'],2,'لا يريد أن يعد بوقت لا يستطيع الالتزام به.'],
-['مفردات','What are shelves?',['رفوف','نوافذ','مفاتيح','مقاعد'],0,'تُوضع الكتب على shelves؛ ومفردها shelf.'],
-['تعبيرات','“One more chance” means:',['نفس المشكلة','كل الفرص','فرصة ضائعة','فرصة إضافية'],3,'more هنا تفيد الإضافة: فرصة أخرى.'],
-['قواعد',"You don't have to come. This means:",['يجب أن تأتي','ممنوع أن تأتي','ليس ضروريًا أن تأتي','أنت لا تستطيع المجيء'],2,'عدم الضرورة يختلف عن المنع أو عدم القدرة.']
-]},
-{title:'A Small Mistake',ar:'خطأ صغير',text:[
-`On Monday, Sami arrived at his new office fifteen minutes early. The company sold tables and chairs to schools and small businesses. His manager, Anna, showed him his desk. “Today, just learn how things work,” she said. “Ask questions. Nobody knows everything on the first day.”`,
-`At ten, a customer called about six chairs. Sami wrote down the order and sent an email to the store. He checked the customer's name twice. But while he was answering another call, he typed the wrong day. The chairs would arrive on Thursday instead of Tuesday.`,
-`At lunch, Sami read the email again and saw the mistake. For a moment, he hoped that nobody would notice. Then he remembered Lina's list. One small promise could matter to someone else. He went to Anna's desk. “I've made a mistake,” he said. “Can we still change the date?”`,
-`Anna looked at the order. “Yes, if we call the store now. Thank you for telling me.” Together, they changed the date. Then Sami called the customer and checked that Tuesday was still right. When he put down the phone, his hands were no longer cold.`,
-`“A mistake is easier to fix when we can see it,” Anna said. “Next time, read the whole order before you send it.” After work, Sami passed the café near the park. Adam was putting chairs outside. He was Lina's brother and Mrs Green's son. “Lina says you helped on Saturday,” Adam said. “Will you come in?” Over a cup of tea, Sami told him about his first day. Adam laughed kindly. “I once put salt in a cake. We all have a first day.”`
-],translation:'بدأ سامي عمله في شركة تبيع الأثاث. أخطأ في كتابة يوم توصيل طلب، ثم اكتشف الخطأ. تردد لحظة، لكنه أخبر مديرته آنا. اتصلا بالمخزن وصححا الموعد، ثم أكد سامي الموعد مع العميل. بعد العمل تعرف إلى آدم، أخي لينا وابن السيدة غرين، وطمأنه آدم بأن الجميع يخطئون في بداياتهم.',words:[['customer','عميل / زبون','A customer called about six chairs.'],['order','طلب شراء','Sami wrote down the order.'],['mistake','خطأ','I have made a mistake.'],['instead of','بدلًا من','Thursday instead of Tuesday.']],grammar:{title:'الماضي البسيط والماضي المستمر',explain:'نستخدم الماضي المستمر was/were + فعل ينتهي بـ ing لوصف فعل كان جاريًا. وقد يأتي الماضي البسيط معه لحدث وقع في ذلك الوقت. was مع I/he/she/it، وwere مع you/we/they.',examples:[['While he was answering another call, he typed the wrong day.','بينما كان يجيب عن مكالمة أخرى، كتب اليوم الخطأ.'],['They were working when the phone rang.','كانوا يعملون عندما رن الهاتف.']]},summary:'Sami sends an order with the wrong delivery day. He tells Anna, and they fix it together. Later, he meets Adam at the café.',questions:[
-['فهم','What was wrong with the order?',['The delivery day.','The number of chairs.','The price.','The customer’s name.'],0,'كتب الخميس بدل الثلاثاء، ولم يكن الخطأ في عدد الكراسي.'],
-['فهم','How does Anna respond?',['She sends him home.','She ignores the mistake.','She cancels every order.','She helps him change the date.'],3,'ساعدته على الاتصال بالمخزن وتصحيح الموعد.'],
-['مفردات','What does “order” mean in this chapter?',['ترتيب أبجدي','طلب شراء','تعليمات عسكرية','هدوء'],1,'المقصود طلب العميل لشراء الكراسي.'],
-['تعبيرات','“Instead of Tuesday” means:',['قبل الثلاثاء','خلال الثلاثاء','بدلًا من الثلاثاء','كل ثلاثاء'],2,'instead of تستخدم للتعبير عن الاستبدال.'],
-['قواعد','While they ___, the phone rang.',['was working','were working','working','are work'],1,'مع they في الماضي المستمر: were working.']
-]},
-{title:'The Wrong Message',ar:'الرسالة الخطأ',text:[
-`By Wednesday evening, the reading room looked different. Sami and Lina cleaned the windows. Adam brought a working clock from the café. Mrs Green put flowers on a table. There were still not enough books, but Lina had a plan. She sent a message to her neighbours: “Bring a book on Saturday. Take a book home. Stay for a story.”`,
-`Sami offered to share the message with his new work friends. On his phone, he found an old picture of the reading room. Under it were the words OPEN DAY: FRIDAY, 10 A.M. He did not notice the day. He sent the picture to the office group and put his phone in his pocket.`,
-`An hour later, Anna replied: “Friday? I thought you said Saturday.” Sami opened the picture again. His face grew hot. “I've done it again,” he said to Lina. “I've sent the wrong information.” Lina stopped moving books. “How many people have seen it?” “I don't know. But I can send a new message now.”`,
-`They made a new picture with the correct day and date. Sami wrote: “Please use this new picture. The day is Saturday, not Friday. I'm sorry about the mistake.” He sent it to the same group and asked people to remove the old picture if they shared it elsewhere.`,
-`“You don't have to be perfect to help,” Lina said. “But you have to check the details.” Sami wrote three words on a small card: STOP. READ. CHECK. He put it beside his phone. Then Anna sent another message. “Saturday is better for us. Can I bring some books from the office?” For the first time that evening, Sami smiled. A corrected mistake could still lead to something good.`
-],translation:'تحسنت غرفة القراءة، وأرسلت لينا دعوة للجيران. شارك سامي صورة قديمة مع زملائه دون الانتباه إلى أنها تذكر يوم الجمعة بدل السبت. نبهته آنا، فاعترف بالخطأ وصنع مع لينا صورة صحيحة وأرسل توضيحًا إلى المجموعة نفسها. وضع بطاقة تذكره بالتوقف والقراءة والتحقق. ثم عرضت آنا إحضار كتب من المكتب.',words:[['share','يشارك / يرسل للآخرين','Sami offered to share the message.'],['notice','ينتبه إلى','He did not notice the day.'],['details','تفاصيل','You have to check the details.'],['correct','صحيح','They used the correct day.']],grammar:{title:'المضارع التام: نتيجة تصل إلى الآن',explain:'يتكون من have/has + التصريف الثالث. نستخدمه هنا لحدث وقع وله نتيجة حاضرة، دون ذكر وقت ماضٍ محدد. مع وقت محدد مثل yesterday نستخدم الماضي البسيط في هذه الأمثلة. have هنا فعل مساعد، وليست بمعنى يملك.',examples:[["I've sent the wrong information.",'لقد أرسلت المعلومات الخطأ، وأثر ذلك قائم الآن.'],['She has checked the date.','لقد تحققت من التاريخ.'],['I sent it yesterday.','أرسلته أمس: وقت ماضٍ محدد.']]},summary:'Sami shares an old picture with the wrong day. He sends a clear correction. Anna then offers books for the reading room.',questions:[
-['فهم','What is wrong with the old picture?',['The address.','The colour.','The day of the event.','The name of the room.'],2,'الصورة القديمة تعلن الجمعة، والفعالية يوم السبت.'],
-['فهم','What does Sami do after the mistake?',['He deletes the office group.','He sends a correction to the same group.','He blames Lina.','He changes the event to Friday.'],1,'أوصل التصحيح إلى من وصلتهم المعلومة الخطأ.'],
-['مفردات','“Check the details” means:',['غيّر الخطة','أغلق الهاتف','انس الرسالة','تحقق من التفاصيل'],3,'details هي التفاصيل الصغيرة مثل اليوم والتاريخ.'],
-['تعبيرات','“For the first time” means:',['للمرة الأولى','كل مرة','في الوقت المحدد','في النهاية'],0,'تعبير يحدد أن الأمر يحدث أول مرة.'],
-['قواعد','She ___ checked the date.',['have','has','is','does'],1,'مع She في المضارع التام: has + checked.']
-]},
-{title:'An Empty Shelf',ar:'رف فارغ',text:[
-`On Thursday, Anna brought two boxes of books to the office. Sami carried them to Garden Street after work. Lina opened the first box and pulled out a book about plants. “Mrs Green will love this,” she said. There were stories, travel books and a large book of maps. But there were only three children's books.`,
-`“Most of the people who wrote to me have young children,” Lina said. “If we don't find more books for them, they won't stay.” Adam thought for a moment. “There is a bookshop behind the station. It sells old books. We could ask the owner.”`,
-`The next evening, Sami and Lina visited the shop. Mr Bell, the owner, listened to their plan. “I can lend you twenty books,” he said. “You must bring them back on Monday. Please write down every title.” Sami took out a pen. He made a list while Lina checked the books. They put a blue paper mark inside each one, so they could tell them apart from the other books.`,
-`Mr Bell gave them a small book with no pictures. “This was my favourite when I was a boy,” he said. Lina opened it, then closed it gently. “Will you come and read to the children?” Mr Bell looked surprised. “I haven't read to a group for years.” “You don't have to read for long,” Sami said. “Just ten minutes.”`,
-`The old man looked around his quiet shop. At last he said, “Ten minutes, then.” On the walk home, Lina carried one box and Sami carried the other. “You asked him for something more useful than books,” Sami said. “What?” “His time.” Lina smiled. “Books can't read themselves.” At the reading room, they filled the empty shelf. The blue marks looked like little flags.`
-],translation:'أحضرت آنا كتبًا كثيرة، لكن كتب الأطفال كانت قليلة. ذهب سامي ولينا إلى متجر كتب قديمة، فوافق السيد بيل على إعارتهم عشرين كتابًا حتى الاثنين. سجلا العناوين ووضعا علامات زرقاء لتمييز الكتب المستعارة. دعته لينا إلى القراءة للأطفال، وتردد ثم وافق على عشر دقائق. عادا وملآ الرف الفارغ.',words:[['lend','يُعير','I can lend you twenty books.'],['borrow','يستعير','They borrow books from Mr Bell.'],['owner','مالك / صاحب','Mr Bell is the owner.'],['title','عنوان كتاب','Write down every title.']],grammar:{title:'المقارنة بين شيئين',explain:'نضيف غالبًا er إلى الصفة القصيرة، ونستخدم more قبل كثير من الصفات الأطول. نستخدم than لذكر الطرف الآخر. بعض الصفات غير منتظمة، مثل good التي تصبح better.',examples:[['This room is smaller than my old room.','هذه الغرفة أصغر من غرفتي القديمة.'],['His time is more useful than another box.','وقته أنفع من صندوق آخر.'],['Saturday is better for us.','السبت أنسب لنا.']]},summary:'The group needs more children’s books. Mr Bell lends them twenty books and agrees to read to the children on Saturday.',questions:[
-['فهم','Which books does the group especially need?',['Books about plants.','Children’s books.','Office guides.','Books of maps.'],1,'الكثير من المهتمين سيأتون مع أطفالهم.'],
-['فهم','Why do they put blue marks inside the books?',['To change their titles.','To sell them at a higher price.','To help children draw.','To identify the borrowed books.'],3,'حتى يميزوا كتب السيد بيل ويعيدوها.'],
-['مفردات','Mr Bell lends books. Sami ___ them.',['borrows','buys','loses','writes'],0,'lend من جهة المُعير، وborrow من جهة المستعير.'],
-['تعبيرات','“Write down every title” asks them to:',['يقرؤوا الكتب كلها','يغيروا العناوين','يسجلوا كل عنوان','يغلقوا المتجر'],2,'write down تعني يسجل كتابة.'],
-['قواعد','This book is ___ than that one.',['usefuler','more useful','most useful','more usefuller'],1,'نستخدم more useful للمقارنة، لا usefuler.']
-]},
-{title:'Rain at the Door',ar:'المطر عند الباب',text:[
-`Rain woke Sami on Saturday. It hit the window hard. In the garden, water ran between the flowers. He looked at his phone. It was eight o'clock. The reading room would open in two hours. There were already three messages from Lina. The last one said, “Please come when you can.”`,
-`Inside the room, a dark line of water was moving across the floor near the front door. Adam was trying to stop it with old towels. Lina was looking at the weather on her phone. “If the rain gets worse, people will stay at home,” she said. “And we must not put books near this door.”`,
-`Sami moved the lowest box to a dry table. Then he checked the path outside. A pile of wet leaves was stopping the water from flowing away. He and Adam cleared the leaves, and the water slowly fell. They dried the entrance and put a sign beside the wet ground. Nobody wanted a visitor to fall.`,
-`At half past nine, Mr Bell arrived in a large raincoat. He carried his old book under it. “The bus was late,” he said, “but a promise is a promise.” Lina offered him a chair. For a few minutes, the four of them sat and listened to the rain. There were books on every shelf, but no readers.`,
-`At five to ten, a little girl appeared at the window. Her father stood behind her with a red umbrella. She pointed at the books. Sami opened the door carefully. “Are we too early?” the father asked. “You're just in time,” Sami said. Mr Bell stood up and opened his book. Outside, the rain was still falling. Inside, a story was about to begin.`
-],translation:'استيقظ سامي يوم الفعالية على مطر شديد. وصل الماء إلى المدخل، فنقلوا الكتب إلى مكان جاف. اكتشف سامي أن أوراق الشجر تسد مجرى الماء، فأزالها مع آدم وجففا المدخل ووضعا تنبيهًا. حضر السيد بيل رغم تأخر الحافلة. وقبل العاشرة بخمس دقائق وصلت أول طفلة مع أبيها، وبدأ الاستعداد لقراءة القصة.',words:[['entrance','مدخل','They dried the entrance.'],['leaves','أوراق الشجر','Wet leaves were stopping the water.'],['carefully','بحذر / بعناية','Sami opened the door carefully.'],['visitor','زائر','Nobody wanted a visitor to fall.']],grammar:{title:'If: شرط ونتيجة متوقعة',explain:'للحديث عن احتمال في المستقبل نستخدم في هذا النمط: If + مضارع بسيط، ثم will + الفعل الأساسي. لا نضع will بعد if في هذا الاستخدام.',examples:[['If the rain gets worse, people will stay at home.','إذا اشتد المطر، سيبقى الناس في منازلهم.'],["If we don't find books, they won't stay.",'إذا لم نجد كتبًا، فلن يبقوا.']]},summary:'Heavy rain threatens the open day. Sami and Adam clear the water outside the entrance. Mr Bell arrives, followed by the first visitors.',questions:[
-['فهم','What stops the water from flowing away?',['A broken chair.','A closed window.','Wet leaves.','A box of books.'],2,'تجمعت أوراق الشجر المبللة وسدت مسار الماء.'],
-['فهم','Why do they move the books?',['To protect them from water.','To take them back early.','To hide them from visitors.','To sell the tables.'],0,'نقلوها إلى مكان جاف بعيدًا عن الماء.'],
-['مفردات','“Entrance” is the place where you:',['sleep','enter','cook','pay'],1,'entrance هو المدخل.'],
-['تعبيرات','“Just in time” means:',['بعد فوات الأوان','قبل أسبوع','بلا موعد','في الوقت المناسب تمامًا'],3,'وصلت الطفلة قبل بدء القراءة مباشرة.'],
-['قواعد','If it rains, we ___ inside.',['will stay','stayed','staying','are stay'],0,'في النتيجة المستقبلية نستخدم will + stay.']
-]},
-{title:'More Than Numbers',ar:'أكثر من أرقام',text:[
-`By eleven o'clock, sixteen people were in the reading room. Some listened to Mr Bell. Others looked at travel books or talked quietly near the window. Adam brought tea from the café. Mrs Green arrived with a plate of small cakes. The room smelled of warm tea and wet coats.`,
-`The little girl sat close to Mr Bell. Her name was Ella. When he finished the story, she did not move. “Can you read another one?” she asked. Mr Bell looked at Lina. “I said ten minutes,” he said. Then he smiled. “But I didn't say only ten.”`,
-`At noon, a woman from the town office arrived. Her name was Ms Reed. Lina showed her a list of visitors. Twenty-three people were there by then. “Last month, only six people came in a whole week,” Lina said. Ms Reed looked around the room. “Today is a special day,” she replied. “How will you keep people coming next week?”`,
-`Lina opened her yellow notebook, but said nothing. They had worked hard for this day. They did not yet have a plan for the next one. Sami wanted to say, “Lots of people will come.” But he could not promise that. Instead, he took a clean piece of paper and wrote: WHAT WOULD YOU LIKE TO DO HERE?`,
-`People wrote simple answers. An older man wanted a quiet place to read the news. Two students wanted a table for studying. Ella's father offered to bring her every Saturday for a story. Three people offered an hour of help each week. Lina made a new list with names and times. Ms Reed read it slowly. “Now you're showing me a plan,” she said. “Send it to the office on Monday. We'll make our decision on Tuesday.” For Sami, Tuesday suddenly seemed very far away.`
-],translation:'ازداد الزوار واستمتع الأطفال بقراءة السيد بيل. حضرت السيدة ريد من البلدية وسألت عن استمرار الحضور بعد اليوم الخاص. بدل أن يقدم سامي وعدًا لا يضمنه، سأل الزوار عما يريدون فعله في المكان. ظهرت احتياجات ومواعيد وعروض تطوع محددة. طلبت السيدة ريد إرسال الخطة الاثنين، على أن يصدر القرار الثلاثاء.',words:[['offer','يعرض / عرض','Three people offered an hour of help.'],['decision','قرار','We will make our decision on Tuesday.'],['quiet','هادئ','He wanted a quiet place to read.'],['so far','حتى الآن','Twenty-three people have come so far.']],grammar:{title:'Will: قرار أو وعد أو مستقبل',explain:'نستخدم will مع جميع الضمائر، وبعدها الفعل الأساسي دون s أو to. الصيغة المختصرة ’ll، والنفي will not أو won’t. هنا نركز على إعلان ما سيحدث لاحقًا.',examples:[["We'll make our decision on Tuesday.",'سنتخذ قرارنا الثلاثاء.'],["I will help next week.",'سأساعد الأسبوع المقبل.'],["She won't come today.",'لن تأتي اليوم.']]},summary:'Ms Reed asks for a plan beyond the open day. The visitors explain what they need and offer regular help. The town will decide on Tuesday.',questions:[
-['فهم','What does Ms Reed want to know?',['Who made the cakes.','Why the café is closed.','How much Sami earns.','How people will keep using the room.'],3,'اهتمامها باستمرار الاستخدام، لا بنجاح يوم واحد فقط.'],
-['فهم','Why does Sami ask the visitors a question?',['To choose a cake.','To build a plan from their needs.','To find his lost phone.','To stop the story.'],1,'يجمع احتياجاتهم والتزاماتهم ليبنوا خطة حقيقية.'],
-['مفردات','A decision is:',['مقعد','دعوة','قرار','خريطة'],2,'قرار البلدية سيصدر الثلاثاء.'],
-['تعبيرات','“Make a decision” means:',['يتخذ قرارًا','يصنع دفترًا','يرسل طلبًا','يؤجل اجتماعًا'],0,'هذا تركيب شائع: make a decision.'],
-['قواعد','She will ___ next Saturday.',['helps','to help','help','helping'],2,'بعد will يأتي الفعل الأساسي: help.']
-]},
-{title:'A Door Stays Open',ar:'باب يبقى مفتوحًا',text:[
-`On Monday evening, Sami returned the twenty books to Mr Bell. He checked every blue mark against the list. All the books were there. “Thank you,” he said. “The children loved them.” Mr Bell took the box, then put five books back into Sami's bag. “These are a gift,” he said. “And if the room stays open, I'll read on the first Saturday of each month.”`,
-`On Tuesday, Sami checked his phone too often. At work, he nearly sent an order without reading it. Then he saw the small card beside his phone: STOP. READ. CHECK. He put the phone away, checked the order and finished his work. He could care about the reading room and still do his job well.`,
-`At six, he walked into Mrs Green's kitchen. Lina, Adam and Mr Bell were sitting around the table. Nobody spoke. Then Lina turned her laptop towards him. There was a message from the town office. The room could stay open for three months. They had to keep a record of visits and send a short report each month. The town would look at the results before making a longer plan.`,
-`“So we've won?” Sami asked. “We've won a beginning,” Lina said. “Now we have to keep our promises.” They made tea and chose times for the next week. Sami could help on Saturday mornings. Adam would bring tea. Mrs Green would welcome visitors, and Lina would keep the records.`,
-`Later, Sami called his sister. “I have a room,” he said. “I have a job. And I have friends.” “Then you don't need the map now?” she asked. Sami looked at the folded paper on his desk. Garden Street was a small line near the park. A week ago, it was only an address. “I'll keep it,” he said. “It reminds me that knowing the way is only the start.” Across the road, a light came on in the reading room. This time, the door was open.`
-],translation:'أعاد سامي الكتب كاملة، وأهدى السيد بيل خمسة كتب للغرفة وعرض القراءة شهريًا. وافقت البلدية على استمرار غرفة القراءة ثلاثة أشهر مع سجل للزيارات وتقرير شهري، ثم مراجعة النتائج. وزع الأصدقاء المسؤوليات. أخبر سامي أخته بأنه أصبح يملك غرفة وعملًا وأصدقاء، وقرر الاحتفاظ بالخريطة تذكيرًا ببدايته.',words:[['record','سجل / يسجل','They have to keep a record of visits.'],['report','تقرير','They will send a short report each month.'],['remind','يذكّر','It reminds me of my first week.'],['gift','هدية','These books are a gift.']],grammar:{title:'Ask / Tell + شخص + To',explain:'للتعبير عن طلب فعل من شخص نستخدم ask + الشخص + to + الفعل. ولإخباره أو توجيهه لفعل شيء نستخدم tell بالطريقة نفسها. في النفي نضع not قبل to.',examples:[['Lina asked Sami to help.','طلبت لينا من سامي أن يساعد.'],['Anna told him to check the order.','طلبت منه آنا التحقق من الطلب.'],['She told him not to hurry.','طلبت منه ألا يتعجل.']]},summary:'The town allows the reading room to stay open for three months, with regular reports. Sami keeps his map and begins a new routine with his friends.',questions:[
-['فهم','What does the town allow?',['The room can stay open for three months.','The group can sell the building.','The room can stay open forever without reports.','Sami can leave his job.'],0,'الموافقة لثلاثة أشهر مع متابعة الزيارات وتقارير شهرية.'],
-['فهم','Why does Sami keep the map?',['He wants to sell it.','It reminds him of his beginning.','He cannot find his office.','Mr Bell asks for it.'],1,'أصبحت الخريطة تذكيرًا بالبداية وما بناه بعدها.'],
-['مفردات','A “report” here means:',['هدية','مفتاح','تقرير','صندوق'],2,'البلدية تريد تقريرًا شهريًا عن استخدام الغرفة.'],
-['تعبيرات','“Keep our promises” means:',['نكتب أسماءنا','نحتفظ بالكتب','نغير مواعيدنا','نفي بوعودنا'],3,'keep a promise تعني يفي بوعد.'],
-['قواعد','Anna told him ___ the order.',['checking','to check','check to','checked'],1,'tell + شخص + to + الفعل الأساسي.']
-]}
-]};
+const book={
+  "id": "new-start-riyadh-v2",
+  "title": "A New Start",
+  "ar": "بداية جديدة",
+  "description": "",
+  "intro": "",
+  "introAr": "",
+  "chapters": [
+    {
+      "title": "The Wrong Platform",
+      "ar": "الرصيف الخطأ",
+      "text": [
+        "Sami reached Qasr Al Hokm station with a bag, two room advertisements and an interview email. Above him, Riyadh moved in many directions. On his phone, every street looked easy. Outside the station, he discovered that a line on a small screen could be a very long road.",
+        "He wanted to see a room in Al Murabba before his interview on Sunday. He followed a group towards a platform, then stopped. The sign showed a destination he did not expect. At Qasr Al Hokm, the Blue and Orange Lines met. He was standing beside the wrong line.",
+        "'First visit?' a man asked. He held a bicycle helmet and a small bag of bread. 'First day,' Sami said. 'I'm Murad. I deliver things around the city. I still get lost sometimes.' Sami showed him the address. Murad pointed to the line on the map, then to the sign above them.",
+        "'Before you follow people, check where they're going.' Sami smiled, but stayed still until he understood the route. He disliked asking twice. Murad seemed to notice. 'A second question is cheaper than a second journey,' he said. Then his phone rang, and he hurried away.",
+        "Later, Sami walked through the old centre. Near Al Masmak, heavy walls and four corner towers rose above the streets. A display told the story of Abdulaziz returning to Riyadh in 1902. Sami took a photograph to send his sister. 'A landmark,' she wrote back. 'Good. But have you found a room?' He put away the phone. He was collecting pictures when he needed an address.",
+        "The first room advertisement said 'near the centre'. The owner explained that this did not mean near Sami's future office. The second room cost more, but the office address was within walking distance. Sami could not judge either place from the rent alone.",
+        "At a small shop, he bought water and asked about the second address. A woman repairing the cover of an old book looked up. 'That's the room above my shop,' she said. 'I'm Noura. You can see it after I finish this page. It belongs to a customer, and I promised it today.'",
+        "Sami waited. Through the open doorway behind her, he saw tables, books and a wall clock. One chair had a handwritten sign: PLEASE LEAVE THIS PLACE FREE. When he asked why, Noura did not answer at once. 'Someone comes here after work,' she said. 'He needs that chair more than you think.'"
+      ],
+      "translation": "وصل سامي إلى محطة قصر الحكم لزيارة غرفة قبل مقابلة عمل. كاد يتجه إلى الخط الخطأ، وساعده مراد على فهم المسار. صار يرى الفرق بين الموقع على الشاشة والمسافة التي سيعيشها يوميًا. قاده البحث عن السكن إلى محل نورة لترميم الكتب، وهناك لفت انتباهه كرسي محفوظ لشخص لم يأتِ بعد.",
+      "words": [
+        [
+          "destination",
+          "وجهة",
+          "Check your destination before you board.",
+          "المكان الذي تتجه إليه الرحلة؛ السياق يحدد الوجهة المقصودة."
+        ],
+        [
+          "platform",
+          "رصيف القطار",
+          "He followed a group towards a platform.",
+          "هنا رصيف انتظار القطار، وليس منصة إلكترونية."
+        ],
+        [
+          "landmark",
+          "مَعلم بارز",
+          "Al Masmak became a landmark on his map.",
+          "مكان معروف يساعد على تمييز المدينة أو الاستدلال على الموقع."
+        ],
+        [
+          "within walking distance",
+          "على مسافة يمكن قطعها مشيًا",
+          "The office was within walking distance.",
+          "التعبير يصف قربًا عمليًا للمشي، ولا يحدد عدد دقائق ثابتًا."
+        ]
+      ],
+      "grammar": {
+        "title": "المقارنة في الاختيار",
+        "explain": "نستخدم صفة المقارنة ثم than لمقارنة خيارين. مع صفات قصيرة مثل cheap نستخدم cheaper، ومع كثير من الصفات الأطول نستخدم more. والمقارنة قد تتناول التكلفة أو الوقت أو الملاءمة.",
+        "examples": [
+          [
+            "A second question is cheaper than a second journey.",
+            "السؤال مرة ثانية أقل كلفة من رحلة ثانية."
+          ],
+          [
+            "This route is more convenient than the other one.",
+            "هذا المسار أنسب من الآخر."
+          ]
+        ]
+      },
+      "summary": "Sami learns to check a route instead of following a crowd. His search for a room takes him to Noura’s book-repair shop, where an empty chair raises a question.",
+      "questions": [
+        [
+          "فهم",
+          "Why does Sami stop before taking the train?",
+          [
+            "He has reached Al Murabba.",
+            "The sign does not match his route.",
+            "Murad tells him to leave Riyadh.",
+            "His interview has been cancelled."
+          ],
+          1,
+          "راجع وجهة الخط قبل الركوب؛ المشكلة كانت في المسار الذي يتبعه."
+        ],
+        [
+          "فهم",
+          "What does the room search make Sami question?",
+          [
+            "Whether all rooms need a map.",
+            "Whether photographs prove a room is good.",
+            "Whether low rent means a low total cost.",
+            "Whether Noura owns the metro station."
+          ],
+          2,
+          "بعد مقارنة قرب المكتب بالمسافة، لم يعد الإيجار وحده كافيًا للحكم."
+        ],
+        [
+          "مفردات",
+          "Here, a platform is where Sami:",
+          [
+            "waits for a train",
+            "submits a job application",
+            "compares room prices",
+            "meets an employer online"
+          ],
+          0,
+          "تحدد المحطة والقطار معنى platform في هذا السياق."
+        ],
+        [
+          "تعبيرات",
+          "If an office is within walking distance, it is:",
+          [
+            "on the same floor",
+            "open to every visitor",
+            "far enough to require a car",
+            "close enough to reach on foot"
+          ],
+          3,
+          "يعني أن المسافة مناسبة للمشي، ولا يشترط أن يكون المكتب في المبنى نفسه."
+        ],
+        [
+          "قواعد",
+          "Choose the correct comparison.",
+          [
+            "This room is more cheaper than that room.",
+            "This room is cheaper than that room.",
+            "This room is cheapest than that room.",
+            "This room is cheap than that room."
+          ],
+          1,
+          "cheap صفة قصيرة، وصيغة المقارنة هي cheaper than."
+        ]
+      ]
+    },
+    {
+      "title": "The Cost of a Cheap Room",
+      "ar": "ثمن الغرفة الرخيصة",
+      "text": [
+        "The room above the shop was clean, but one window faced a wall. Sami tested the tap, opened the cupboard and listened to the street. It was not the room from his best dreams. It was a room he could afford while he found his feet.",
+        "Noura placed a sheet of paper on the table. The room had a fixed monthly rent. There was also a deposit, which could be returned after he left if the room was in good condition and the agreed payments were complete. The deposit was money he would need now, even if he could get it back later.",
+        "'Do I have to pay three months in advance?' Sami asked. 'No. One month,' she replied. He remembered the cheaper advertisement. That owner wanted several months at once. The lower monthly price did not help if Sami could not pay the first amount.",
+        "He opened a note on his phone. Under each room, he wrote rent, travel costs, time and the first payment. The cheaper room was far from the interview address. Repeated journeys would cost money, and the long trip could make an early start harder. He wrote TOTAL COST above the two lists.",
+        "'And if the job doesn't work out?' he asked. Noura pointed to the notice period. He had to tell her thirty days before leaving. They read the dates together and wrote down the condition of the room. Sami took a copy of the agreement. He could understand a friendly smile, but he could not keep one as a record.",
+        "Before paying, he asked if he could try the journey to the office. He walked there, found the correct entrance and returned by another street. He did not test every possible delay, but he knew more than he knew from the advertisement. The buildings no longer looked like small squares on his phone.",
+        "That evening, he passed the King Abdulaziz Historical Center in Al Murabba. Between the streets were gardens, cultural buildings and Murabba Palace. The palace once stood outside the old city. Now Riyadh reached far beyond it. He sat for a few minutes. Old rooms and new journeys existed beside each other here. He wondered how many people arrived in the city believing that speed was the same as progress.",
+        "When he returned, the chair behind Noura's shop was no longer empty. Murad was sitting there with a book and a pencil. He looked tired. 'You found your destination,' he said. Noura turned off the noisy machine at her desk. For the first time that day, the room was quiet."
+      ],
+      "translation": "فحص سامي الغرفة وقارن الإيجار والدفعة الأولى والتنقل والوقت. فهم أن الإيجار الأقل قد يخفي تكلفة أكبر، وأن التأمين يختلف عن المصروف النهائي. قرأ شرط الإشعار، واختبر طريق المكتب قبل الاتفاق. مر بمركز الملك عبدالعزيز التاريخي، ثم عاد ليكتشف أن مراد هو صاحب الكرسي المحفوظ.",
+      "words": [
+        [
+          "deposit",
+          "مبلغ تأمين",
+          "The deposit could be returned under the agreement.",
+          "مبلغ يُدفع مقدمًا لضمان الالتزام، وتحدد شروط الاتفاق ما يُعاد منه."
+        ],
+        [
+          "in advance",
+          "مقدمًا",
+          "The owner wanted several months in advance.",
+          "الدفع قبل الفترة التي يقابلها، وليس مجرد الدفع في الموعد."
+        ],
+        [
+          "total cost",
+          "التكلفة الإجمالية",
+          "He compared the total cost, not only the rent.",
+          "في القصة تجمع المقارنة السكن والتنقل، مع الانتباه للوقت والسيولة اللازمة."
+        ],
+        [
+          "notice period",
+          "مدة الإشعار",
+          "He read the notice period before agreeing.",
+          "الفترة المتفق عليها لإبلاغ الطرف الآخر قبل المغادرة؛ الثلاثون يومًا شرط هذه القصة فقط."
+        ]
+      ],
+      "grammar": {
+        "title": "Have to: التزام، وDon’t have to: عدم إلزام",
+        "explain": "have to تعبّر عن التزام. don’t have to تعني أن الفعل ليس ضروريًا، أما must not فتعني المنع. مع he وshe وit نستخدم has to، ويصبح السؤال: Does he have to…?",
+        "examples": [
+          [
+            "Do I have to pay three months in advance?",
+            "هل يلزمني دفع ثلاثة أشهر مقدمًا؟"
+          ],
+          [
+            "You don't have to pay three months.",
+            "لا يلزمك دفع ثلاثة أشهر."
+          ],
+          [
+            "You must not change the agreement without consent.",
+            "يجب ألا تغيّر الاتفاق دون موافقة."
+          ]
+        ]
+      },
+      "summary": "Sami compares the real cost of two rooms, reads the agreement and tests his route. He discovers why Murad needs Noura’s quiet reading room.",
+      "questions": [
+        [
+          "فهم",
+          "Why can the cheaper room be harder for Sami to afford at first?",
+          [
+            "It has a higher monthly rent.",
+            "The owner wants several months at once.",
+            "It has no deposit.",
+            "Noura will not give him a copy."
+          ],
+          1,
+          "الدفعة الأولى أكبر، حتى لو كان سعر الشهر أقل."
+        ],
+        [
+          "فهم",
+          "Why does Sami test the journey before paying?",
+          [
+            "To prove that no delay is possible.",
+            "To avoid reading the agreement.",
+            "To replace assumptions with direct experience.",
+            "To check the price of books."
+          ],
+          2,
+          "اختبر المسافة والمدخل بدل الاعتماد الكامل على الإعلان."
+        ],
+        [
+          "مفردات",
+          "Which statement about the deposit matches the story?",
+          [
+            "It is a transport ticket.",
+            "It can never be returned.",
+            "It replaces the notice period.",
+            "It may be returned under the agreement."
+          ],
+          3,
+          "التأمين قد يُعاد حسب الشروط، لكنه يظل مبلغًا يحتاج سامي إلى توفيره الآن."
+        ],
+        [
+          "تعبيرات",
+          "Paying in advance means paying:",
+          [
+            "before the period concerned",
+            "only after moving out",
+            "without an agreement",
+            "only for transport"
+          ],
+          0,
+          "التعبير مرتبط بتوقيت الدفع قبل الفترة أو الخدمة."
+        ],
+        [
+          "قواعد",
+          "You don't have to pay three months. This means:",
+          [
+            "You are forbidden to pay.",
+            "You have already paid.",
+            "Paying three months is not required.",
+            "You must pay three months."
+          ],
+          2,
+          "don’t have to تنفي الإلزام، ولا تفيد المنع."
+        ]
+      ]
+    },
+    {
+      "title": "The Chair by the Window",
+      "ar": "الكرسي قرب النافذة",
+      "text": [
+        "Murad was studying a page of English instructions. Some words belonged to his work. Others belonged to the training course he wanted to enter. At home, three people shared his room, and their working hours were different. The chair at Noura's shop gave him one quiet hour before he went back.",
+        "'I can find almost any address in Riyadh,' he told Sami. 'Finding a quiet place is harder.' At the other table, a young woman closed her laptop. Her name was Dima. She was preparing for a job interview. She had good answers on paper, she said, but the questions changed when a real person asked them.",
+        "Noura introduced the room as The Corner. She opened it behind her book-repair shop three evenings a week. Nobody paid to sit there. Some people repaired a book in return. Others helped a new reader. Noura once taught business studies. After leaving the classroom, she missed seeing a difficult idea become clear to someone. The room gave her that feeling again.",
+        "Then Sami noticed a date circled on the wall. In three weeks, Hamad, the owner of the building, would decide what to do with the extra room. Noura paid rent for her shop, but the room behind it had been free for six months. Hamad now needed income from that space. The circled date was their deadline.",
+        "'He wants to turn it into storage,' Dima said. 'It sounds ugly until you remember that he also has bills.' Noura looked away. She thought the room's value was clear to everyone who entered it. Hamad wanted a plan that could pay its costs and continue after one busy evening.",
+        "Sami offered to tell people at his new workplace about The Corner, if he got the job. Noura asked him to bring ten people. He nearly said yes. Then he looked at Murad's tired face. He could invite ten people; he could not promise that ten people would come.",
+        "'I can make the invitation and help on Thursday,' he said. 'That's my commitment. We need another person for the other evenings.' Murad could help after his delivery shift, but not before it. Dima suggested that they take turns. They wrote down names beside days, including the days each person could not help. They wanted a reliable rota, not the longest list.",
+        "Noura read the small list. There were fewer hours than she wanted. But the hours now belonged to real people with real limits. At the door, she stopped Sami. 'Hamad says I rely on kindness instead of a plan,' she said. 'I need you to help me prove him wrong.' Sami was not sure that Hamad was completely wrong."
+      ],
+      "translation": "فهم سامي أن غرفة القراءة تلبي احتياجات حقيقية: مراد يبحث عن الهدوء للتعلّم، وديمة تستعد لمقابلة. لكن مجانية الغرفة المؤقتة قاربت نهايتها، ومالك المبنى يحتاج إلى دخل. رفض سامي أن يعد بحضور لا يملكه، والتزم بمهام محددة. أدرك أيضًا أن نورة تحتاج إلى خطة، لا إلى إثبات أن المالك شخص سيئ.",
+      "words": [
+        [
+          "deadline",
+          "موعد نهائي",
+          "They had a deadline in three weeks.",
+          "آخر موعد لإنجاز أمر أو تقديمه؛ يختلف عن أي موعد عادي."
+        ],
+        [
+          "commitment",
+          "التزام",
+          "Helping on Thursday was a commitment he could keep.",
+          "شيء تتعهد به وتتحمل مسؤولية الوفاء به."
+        ],
+        [
+          "reliable",
+          "يمكن الاعتماد عليه",
+          "A reliable plan needs people who can keep their promises.",
+          "المقصود ثبات الوفاء، وليس مجرد الحماس أو حسن النية."
+        ],
+        [
+          "take turns",
+          "يتناوبون",
+          "They agreed to take turns.",
+          "يتولى كل شخص دوره في وقت متفق عليه."
+        ]
+      ],
+      "grammar": {
+        "title": "Ask / Tell + شخص + To",
+        "explain": "ask + شخص + to + فعل تُستخدم لطلب فعل من شخص. tell تأتي بالطريقة نفسها عند توجيه الشخص إلى فعل شيء. للنفي نضع not قبل to.",
+        "examples": [
+          [
+            "Noura asked Sami to bring ten people.",
+            "طلبت نورة من سامي إحضار عشرة أشخاص."
+          ],
+          [
+            "He told her not to promise a number.",
+            "طلب منها ألا تعد بعدد."
+          ]
+        ]
+      },
+      "summary": "The Corner matters to people with different needs, but it cannot remain free without a workable plan. Sami begins by making a limited, honest commitment.",
+      "questions": [
+        [
+          "فهم",
+          "Why does Murad value the chair?",
+          [
+            "It is reserved for managers.",
+            "It gives him quiet time to study.",
+            "It belongs to his employer.",
+            "It is near a storage contract."
+          ],
+          1,
+          "حاجته الأساسية وقت هادئ لا يتوافر بسهولة في سكنه المشترك."
+        ],
+        [
+          "فهم",
+          "Why does Sami avoid promising ten visitors?",
+          [
+            "He does not want to help.",
+            "He can control the invitation, not attendance.",
+            "He already has twenty visitors.",
+            "He wants Hamad to close the room."
+          ],
+          1,
+          "يفرق بين مهمة يستطيع تنفيذها ونتيجة تعتمد على قرار أشخاص آخرين."
+        ],
+        [
+          "مفردات",
+          "A reliable helper is someone who:",
+          [
+            "offers the biggest promises",
+            "agrees with every idea",
+            "does what they have agreed to do",
+            "never asks for details"
+          ],
+          2,
+          "الاعتمادية تظهر في الوفاء بالمتفق عليه."
+        ],
+        [
+          "تعبيرات",
+          "If they take turns, they:",
+          [
+            "share the work at different agreed times",
+            "all arrive at the same minute",
+            "cancel the work every week",
+            "let one person do everything"
+          ],
+          0,
+          "يتناوبون بدل تحميل المهمة لشخص واحد."
+        ],
+        [
+          "قواعد",
+          "Noura asked Sami ___ on Thursday.",
+          [
+            "helping",
+            "helped",
+            "help to",
+            "to help"
+          ],
+          3,
+          "ask + شخص + to + الفعل الأساسي."
+        ]
+      ]
+    },
+    {
+      "title": "Available Is Not a Promise",
+      "ar": "متاح لا تعني وعدًا",
+      "text": [
+        "On Sunday morning, Sami arrived for his interview at Bridge Office Services. The company helped small organisations buy desks, chairs and other equipment. Maha, the team leader, asked how he would answer a customer if he did not know the answer. 'I would find out,' he said. 'And if that takes time?' 'I would tell the customer when I'll reply.'",
+        "Maha offered him a paid trial at work. He would help with customer calls while an experienced colleague checked his orders. For the first few days, Sami listened more than he spoke. People rarely wanted only a price. They wanted a date, a clear answer or someone who remembered the last conversation.",
+        "Imad, who worked at a training centre, called about twelve chairs. A course would start on Tuesday morning. The supplier's list showed the chairs as available. Sami felt pleased that he could answer quickly. 'Yes, we can get them to you before the course,' he said.",
+        "Across the desk, Maha raised her hand. After the call, she pointed to the word available. It meant the chairs were in stock. It did not mean a delivery team had time to carry them to that particular room. Sami had turned one piece of information into a larger promise.",
+        "He called the supplier to confirm a delivery slot. Then he called Imad again. 'I have checked the stock. I am checking delivery now. Can you send the exact address, floor and contact name?' Imad paused. 'I thought everything was confirmed.' Sami felt his face grow hot. 'I answered too quickly,' he said.",
+        "The supplier could deliver on Monday afternoon. Imad sent the address in writing, and Sami read it back to him: building, floor, room and time. On the order he wrote SECOND FLOOR, then asked about the lift. Imad said it was working. Sami sent a written summary and asked him to confirm it.",
+        "At lunch, Dima sent a message. The Corner needed a poster. Sami wanted to finish it quickly, but he still had to follow the office order until delivery was complete. He told her when he could help instead of disappearing. In the evening, she replied with a photograph of the first poster. She had started without waiting for him.",
+        "'You don't have to carry every task yourself,' Maha told him as he left. 'But if a task is yours, somebody must know where it stands.' On the way home, Sami received the driver's name for Monday's delivery. It was Murad. The city had begun to join people together in ways his map could not show."
+      ],
+      "translation": "بدأ سامي فترة تجربة مدفوعة في شركة تجهيز مكاتب. كاد يعد العميل إمدادًا في موعد محدد اعتمادًا على توافر المخزون فقط. صحح كلامه، وتحقق من النقل والعنوان والطابق والمصعد، ثم أكد التفاصيل كتابة. تعلّم أن سرعة الرد لا تكفي، وأن زميله في غرفة القراءة مراد سيكون سائق التوصيل.",
+      "words": [
+        [
+          "available",
+          "متاح",
+          "The chairs were available, but delivery was not yet confirmed.",
+          "متاح في المخزون هنا؛ لا تعني الكلمة وحدها حجز الخدمة أو ضمان الموعد."
+        ],
+        [
+          "supplier",
+          "مورّد",
+          "The supplier confirmed a delivery slot.",
+          "الجهة التي تزود الشركة بالبضاعة أو الخدمة."
+        ],
+        [
+          "confirm",
+          "يؤكد / يتحقق ويثبت",
+          "He called to confirm the delivery time.",
+          "تثبيت المعلومة بعد التحقق، لا مجرد تكرار توقع."
+        ],
+        [
+          "in writing",
+          "كتابةً",
+          "The customer sent the details in writing.",
+          "بصيغة مكتوبة يمكن الرجوع إليها."
+        ]
+      ],
+      "grammar": {
+        "title": "المضارع التام ونتيجته الحالية",
+        "explain": "have/has + التصريف الثالث يربط حدثًا سابقًا بحالته أو أثره الآن. في هذا السياق: I have checked the stock تعني أن التحقق تم ونتيجته متاحة الآن. أما وقت ماضٍ محدد مثل yesterday فيناسبه الماضي البسيط.",
+        "examples": [
+          [
+            "I have checked the stock.",
+            "تحققت من المخزون؛ هذه هي الحالة الآن."
+          ],
+          [
+            "I checked it yesterday.",
+            "تحققت منه أمس."
+          ]
+        ]
+      },
+      "summary": "Sami learns that stock availability and a confirmed delivery are different. He corrects an early promise and records the details before the order moves forward.",
+      "questions": [
+        [
+          "فهم",
+          "Why does Maha question Sami’s first promise?",
+          [
+            "The customer asked for a different colour.",
+            "The chairs are not in stock.",
+            "A delivery slot has not been checked.",
+            "Imad has already cancelled the course."
+          ],
+          2,
+          "التوافر في المخزون لا يثبت وجود فريق وموعد مناسبين للتوصيل."
+        ],
+        [
+          "فهم",
+          "What makes Sami’s second answer more useful?",
+          [
+            "He speaks faster.",
+            "He separates checked facts from information still being checked.",
+            "He avoids contacting the customer.",
+            "He promises that no problem can happen."
+          ],
+          1,
+          "يبين ما تحقق منه وما يزال قيد التحقق، ثم يجمع التفاصيل."
+        ],
+        [
+          "مفردات",
+          "In this order, available means:",
+          [
+            "in stock",
+            "already delivered",
+            "free of charge",
+            "booked for this customer"
+          ],
+          0,
+          "السياق يحصر معناها في وجود الكراسي بالمخزون."
+        ],
+        [
+          "تعبيرات",
+          "Why are the details sent in writing?",
+          [
+            "To make the customer wait longer.",
+            "To avoid a delivery date.",
+            "To replace the supplier.",
+            "To create a record both sides can check."
+          ],
+          3,
+          "الكتابة تتيح مراجعة ما اتفق عليه الطرفان."
+        ],
+        [
+          "قواعد",
+          "Choose the sentence with a specific finished time.",
+          [
+            "I have checked it yesterday.",
+            "I checked it yesterday.",
+            "I has checked it yesterday.",
+            "I checking it yesterday."
+          ],
+          1,
+          "مع yesterday نستخدم هنا الماضي البسيط: checked."
+        ]
+      ]
+    },
+    {
+      "title": "The Missing Delivery",
+      "ar": "التوصيل المفقود",
+      "text": [
+        "At twenty past two on Monday, Imad called. 'Your chairs haven't arrived,' he said. 'The room is empty.' Sami opened the order. The supplier's message showed the word ARRIVED beside Murad's name. For a moment, two people seemed to be describing different cities.",
+        "Sami almost told Imad that the driver was already there. Instead, he asked where Imad was waiting. 'At reception, by the main door.' Sami checked the delivery notes. They directed the vehicle to the loading entrance at the back of the building. An address could be correct and still leave two people far apart.",
+        "Murad did not answer the first call. Sami looked at the time and imagined the van turning into another street. He remembered how easily he followed the wrong group at the station. He had a picture in his head, but a picture was not evidence.",
+        "Then Murad sent a photograph. He was at the loading entrance. A sign on the lift said it was out of order. It had stopped working that morning. He could not safely carry twelve chairs upstairs alone. He had called the contact number twice while Imad was in a meeting. He added a message: 'Sorry about the delay.'",
+        "Sami put the facts in order: the delivery address was right, the lift information was now wrong, and the two people had not spoken. He called Imad. 'The driver is at the back entrance. The lift is not working. Do you have a room on the ground floor that can hold the course?'",
+        "There was a long pause. Imad checked with a colleague. A smaller room was free, and the twelve chairs would fit. He met Murad at the loading entrance and showed him the way. The course could start the next morning without moving the chairs upstairs. Sami asked both men to confirm that the delivery was complete.",
+        "After work, Sami found Murad at The Corner. 'I knew you,' Sami said, 'but I didn't know what happened. I had to check.' Murad closed his book. 'That's fair. Being your friend doesn't mean you have to believe every message I send. I was worried that my name would be enough to blame me.'",
+        "Later, Maha read Sami's notes. 'You took responsibility for finding a solution,' she said. 'You didn't take responsibility for facts you couldn't know.' Before leaving, Sami set a reminder to follow up with Imad after the course began. An order marked complete was not yet a customer he understood."
+      ],
+      "translation": "بدت رسالتا العميل والمورّد متناقضتين: العميل لم يرَ الكراسي، والسائق مسجل على أنه وصل. تحقق سامي بدل إصدار حكم. كان مراد عند مدخل التحميل، وتعطل المصعد بعد تأكيد الطلب، ولم تصل مكالماته إلى العميل. ساعد سامي في نقل الدورة إلى قاعة أرضية مناسبة، وأكد اكتمال التوصيل مع الطرفين، ثم حدد متابعة لنتيجة الاستخدام.",
+      "words": [
+        [
+          "evidence",
+          "دليل يمكن الاستناد إليه",
+          "A picture in his head was not evidence.",
+          "يفرق السياق بين التخمين وبين معلومة أو صورة أو سجل يمكن فحصه."
+        ],
+        [
+          "delay",
+          "تأخر / تأخير",
+          "A delivery delay does not explain its cause.",
+          "التأخر نتيجة ظاهرة؛ معرفة سببه تحتاج تحققًا."
+        ],
+        [
+          "responsibility",
+          "مسؤولية",
+          "He took responsibility for finding a solution.",
+          "هنا مسؤولية معالجة الموقف، ولا تعني الاعتراف بأنه تسبب في كل أجزائه."
+        ],
+        [
+          "follow up",
+          "يتابع بعد إجراء سابق",
+          "He planned to follow up after the course began.",
+          "العودة للتحقق من النتيجة، لا مجرد تكرار الاتصال دون غرض."
+        ]
+      ],
+      "grammar": {
+        "title": "الماضي المستمر: ما كان جاريًا وقت الحدث",
+        "explain": "was/were + فعل ينتهي بـ ing تصف نشاطًا كان جاريًا في وقت ماضٍ. يأتي معها الماضي البسيط للحدث الذي وقع خلاله. نستخدم was مع I/he/she/it وwere مع you/we/they.",
+        "examples": [
+          [
+            "He called while Imad was speaking to a colleague.",
+            "اتصل بينما كان عماد يتحدث مع زميل."
+          ],
+          [
+            "They were waiting when the message arrived.",
+            "كانوا ينتظرون عندما وصلت الرسالة."
+          ]
+        ]
+      },
+      "summary": "The delivery problem comes from different entrances, a newly broken lift and missed calls. Sami checks the evidence, helps find another room and follows the result through.",
+      "questions": [
+        [
+          "فهم",
+          "Which fact changed after Sunday’s confirmation?",
+          [
+            "The supplier had no chairs.",
+            "The customer wanted another city.",
+            "The lift stopped working.",
+            "Murad changed his name."
+          ],
+          2,
+          "تعطل المصعد صباح الاثنين؛ لم يكن شرط الأحد ثابتًا حتى التوصيل."
+        ],
+        [
+          "فهم",
+          "What allows the course to go ahead?",
+          [
+            "Moving it to a suitable ground-floor room.",
+            "Marking the order complete before checking.",
+            "Ignoring the customer’s call.",
+            "Sending the driver to another city."
+          ],
+          0,
+          "سأل عن حاجة العميل الفعلية، ثم وجدوا قاعة مناسبة دون نقل الكراسي إلى الأعلى."
+        ],
+        [
+          "مفردات",
+          "Which is evidence rather than an assumption?",
+          [
+            "Sami imagines that the van has left.",
+            "Murad sends a photograph of the broken lift.",
+            "Imad thinks all drivers are late.",
+            "A colleague guesses the delivery was cancelled."
+          ],
+          1,
+          "الصورة معلومة يمكن فحصها؛ بقية الاختيارات تخمينات أو أحكام."
+        ],
+        [
+          "تعبيرات",
+          "To follow up here means to:",
+          [
+            "close the order without asking",
+            "repeat the first promise",
+            "replace every member of the team",
+            "check the result after the earlier action"
+          ],
+          3,
+          "المتابعة تربط الإجراء بنتيجة استخدام العميل للخدمة."
+        ],
+        [
+          "قواعد",
+          "They ___ when the message arrived.",
+          [
+            "were waiting",
+            "was waiting",
+            "have waiting",
+            "are waited"
+          ],
+          0,
+          "مع They في الماضي المستمر نستخدم were waiting."
+        ]
+      ]
+    },
+    {
+      "title": "People Behind the Numbers",
+      "ar": "الأشخاص خلف الأرقام",
+      "text": [
+        "The next Thursday, Dima placed a sheet of paper on Noura's table. Thirty people liked the poster online. Only six said they would come at a particular time. Noura looked disappointed. 'Thirty people care,' she said. 'Perhaps,' Dima replied. 'But caring and coming are different things.'",
+        "Sami thought of the chairs. Available had not meant booked. Now a number under a photograph did not mean someone would use a room. He asked what they actually knew. They had six replies, some questions and several friendly comments. They did not yet have evidence of regular demand.",
+        "They spoke to people who used the shop, and to people who walked past it. A student needed a quiet desk after seven. A mother wanted a short reading session before taking her child home. A retired man wanted help reading instructions on his new phone. Some people did not need The Corner at all.",
+        "Noura wanted to offer every activity. Dima asked her to choose a priority. The room had a few tables and the team had limited hours. They could not run a children's story, a quiet study session and a conversation group in the same small space at the same time.",
+        "On Friday, Sami and Dima walked near the King Abdulaziz Historical Center. He was beginning to recognise Al Murabba without checking every turn. They sat outside after their walk. Dima described an interview she failed the year before. She knew the company, but never asked what the job needed. 'I answered a question they weren't asking,' she said.",
+        "Back at the shop, they drew a weekly plan. Quiet study came on two evenings, with a separate short session for children. Noura could also teach a paid workshop on repairing books. The workshop and the shop's repair work could help pay for the free study space. The two purposes did not have to compete for the same hour.",
+        "They made an estimate for a month: six hundred riyals from workshops, four hundred from extra repairs and two hundred from Noura's shop. These were amounts left after materials and other direct costs. Twelve hundred riyals could support the room, if enough people actually booked. Sami circled the word IF.",
+        "Before printing the plan, they asked for feedback. Murad noticed that one study evening began before he finished work. Dima found another clash. They changed a time and removed one activity. The plan became smaller. Noura was quiet for a while, then drew a line through the old poster. She was finally planning for the people in front of her."
+      ],
+      "translation": "ميّز الفريق بين الإعجاب بصورة والحضور الفعلي، ثم سأل مستخدمي المكان وغير مستخدميه عن حاجاتهم. اختاروا أنشطة قليلة لا تتعارض، ووضعوا تقديرًا لدخل يمكن أن يدعم مساحة مجانية. لم يعاملوا التقدير كأنه دخل مضمون، وعدلوا أوقاتهم بعد ملاحظات مراد وديمة. صار التخطيط مبنيًا على أشخاص وقيود محددة.",
+      "words": [
+        [
+          "demand",
+          "طلب / حاجة فعلية",
+          "They needed evidence of regular demand.",
+          "هنا رغبة فعلية في استخدام الخدمة في وقت محدد، وليس إعجابًا عامًا بالفكرة."
+        ],
+        [
+          "priority",
+          "أولوية",
+          "They had to choose a priority.",
+          "ما يُقدّم عند محدودية الوقت أو المكان أو المال."
+        ],
+        [
+          "estimate",
+          "تقدير تقريبي",
+          "Their estimate depended on real bookings.",
+          "حساب مبني على افتراضات؛ لا يصبح نتيجة مؤكدة لمجرد كتابته."
+        ],
+        [
+          "feedback",
+          "ملاحظات تساعد على التحسين",
+          "They changed the plan after feedback.",
+          "قد تتضمن اعتراضًا أو احتياجًا عمليًا، وليست مدحًا فقط."
+        ]
+      ],
+      "grammar": {
+        "title": "If: احتمال ونتيجة مستقبلية",
+        "explain": "في هذا النمط نستخدم If + المضارع البسيط، ثم will + الفعل الأساسي. صياغة الشرط لا تثبت أن النتيجة ستتحقق؛ إنها تربطها بتحقق الشرط.",
+        "examples": [
+          [
+            "If enough people book, the workshop will help pay the rent.",
+            "إذا حجز عدد كافٍ، ستساعد الورشة في دفع الإيجار."
+          ],
+          [
+            "If the times clash, we won't offer both activities.",
+            "إذا تعارضت الأوقات، فلن نقدم النشاطين معًا."
+          ]
+        ]
+      },
+      "summary": "The team replaces likes and guesses with conversations, limited priorities and a cost-based estimate. Feedback changes the plan before they present it to Hamad.",
+      "questions": [
+        [
+          "فهم",
+          "Why are thirty online likes not enough for the plan?",
+          [
+            "They prove the room is too large.",
+            "They do not show who will attend regularly.",
+            "They show that every visitor will pay.",
+            "They replace the need to choose times."
+          ],
+          1,
+          "الإعجاب لا يثبت حضورًا متكررًا أو حجزًا في وقت محدد."
+        ],
+        [
+          "فهم",
+          "Why does the team remove an activity?",
+          [
+            "Noura no longer values learning.",
+            "Murad wants all the tables.",
+            "The room and available hours have limits.",
+            "Hamad has already approved every activity."
+          ],
+          2,
+          "اختاروا ما يستطيعون تقديمه بدل الوعد بأشياء متعارضة."
+        ],
+        [
+          "مفردات",
+          "An estimate is best understood as:",
+          [
+            "a guaranteed final result",
+            "a legal promise to attend",
+            "a complaint from a customer",
+            "a calculation based on current information and assumptions"
+          ],
+          3,
+          "التقدير هنا يعتمد على حجوزات ودخل لم يتحققا بعد."
+        ],
+        [
+          "تعبيرات",
+          "Which response is useful feedback?",
+          [
+            "The study session starts before I finish work.",
+            "Your poster has thirty likes.",
+            "Every plan must be perfect.",
+            "There is no reason to ask visitors."
+          ],
+          0,
+          "الملاحظة تحدد عائقًا عمليًا يستطيع الفريق تعديل الخطة بسببه."
+        ],
+        [
+          "قواعد",
+          "If enough people book, the workshop ___ the rent.",
+          [
+            "helped pay",
+            "will help pay",
+            "helping pay",
+            "has help pay"
+          ],
+          1,
+          "النتيجة المستقبلية تأتي بصيغة will + الفعل الأساسي."
+        ]
+      ]
+    },
+    {
+      "title": "The Terms of a Chance",
+      "ar": "شروط الفرصة",
+      "text": [
+        "Hamad arrived at the shop carrying a folder of building expenses. Sami expected a man who disliked books. Instead, Hamad stopped beside a repaired school atlas. 'My son had one like that,' he said. Then he sat down, opened his folder and asked about the plan.",
+        "Noura began with the people who needed The Corner. Hamad listened. Then he showed her the cost of recent building repairs. 'I believe the room matters,' he said. 'I also have to pay these bills. Storage brings money without asking anyone to organise an evening.'",
+        "Sami gave him their proposal. It separated confirmed bookings from their estimate. It also showed who would open the room, who would close it and how they would record use. Hamad read the first page twice. Then he asked, 'What happens if the workshop income is lower than you expect?'",
+        "Nobody answered immediately. Noura wanted to say that it would not happen. Dima asked Sami for a pen. They wrote a second plan with fewer workshop bookings. The expected money fell below the room's monthly fee. Sami felt the same cold in his hands as when Imad questioned his delivery promise.",
+        "Hamad offered a trial period of eight weeks. The fee for the room would be twelve hundred riyals per month. If the team also cleaned the shared entrance each week, he could reduce the fee by two hundred. He already paid for that work. They could negotiate the tasks, but could not leave them undefined.",
+        "Noura wanted to accept at once. Sami asked for time to check the work with the others. Murad could not clean on delivery mornings, and Dima could not promise every week. They agreed to take turns, with a second person named if someone was away. It was another cost, even though it did not leave their pockets as money.",
+        "They put the terms in writing: dates, payments, cleaning tasks and a review at the end of eight weeks. Everyone could read the same page. Before signing, Noura asked one more question. 'If the trial succeeds, can we discuss a longer agreement?' Hamad said yes, but made no promise about the result.",
+        "After he left, Noura said, 'I thought you would help me persuade him that I was right.' Sami closed the folder. 'I wanted the room to stay open. Those aren't exactly the same thing.' She looked towards Murad's chair, then back at the agreement. For once, she did not argue."
+      ],
+      "translation": "ظهر أن حمد يقدّر الكتب لكنه يحتاج إلى تغطية نفقات حقيقية. قدم الفريق مقترحًا يميز الحجوزات المؤكدة من التقديرات، واختبروا ما يحدث إذا انخفض الدخل. تفاوضوا على تجربة ثمانية أسابيع، ورسوم محددة يمكن تقليلها مقابل عمل تنظيف محدد. لم يقبلوا التزامات المتطوعين قبل سؤالهم، ووثقوا الشروط وإمكانية مناقشة استمرار لاحق دون ضمانه.",
+      "words": [
+        [
+          "proposal",
+          "مقترح قابل للمناقشة",
+          "Their proposal separated facts from estimates.",
+          "عرض منظم لما يُراد فعله، وكيف، وبأي مسؤوليات وموارد."
+        ],
+        [
+          "trial period",
+          "فترة تجربة",
+          "The trial period was eight weeks.",
+          "مدة محددة لاختبار الترتيب قبل تقرير الاستمرار."
+        ],
+        [
+          "negotiate",
+          "يتفاوض",
+          "They could negotiate the tasks.",
+          "مناقشة الشروط للوصول إلى اتفاق؛ لا تعني حصول طرف على كل ما يريده."
+        ],
+        [
+          "terms",
+          "شروط الاتفاق",
+          "They put the terms in writing.",
+          "هنا أحكام الاتفاق وتفاصيله، وليس المصطلحات اللغوية أو الفصول الدراسية."
+        ]
+      ],
+      "grammar": {
+        "title": "Could: اقتراح أو إمكانية",
+        "explain": "could تُستخدم هنا لطرح إمكانية أو اقتراح بلغة مرنة. بعدها يأتي الفعل الأساسي. لا تعني أن الطرف الآخر وافق، ولذلك يحتاج المقترح إلى رد واضح.",
+        "examples": [
+          [
+            "We could share the cleaning tasks.",
+            "يمكننا اقتسام مهام التنظيف."
+          ],
+          [
+            "Could we review the agreement after eight weeks?",
+            "هل يمكننا مراجعة الاتفاق بعد ثمانية أسابيع؟"
+          ]
+        ]
+      },
+      "summary": "The team negotiates an eight-week trial with clear costs and shared tasks. Noura learns that keeping the room open matters more than proving she was right.",
+      "questions": [
+        [
+          "فهم",
+          "Why does Hamad discuss storage?",
+          [
+            "He wants to remove every book from Riyadh.",
+            "It offers income with fewer organised activities.",
+            "He has already sold the building.",
+            "He needs Sami to start a delivery company."
+          ],
+          1,
+          "للخيار الآخر قيمة اقتصادية من وجهة نظره؛ الاعتراض ليس كراهية للكتب."
+        ],
+        [
+          "فهم",
+          "What does the lower-fee option require?",
+          [
+            "A larger number of online likes.",
+            "A promise without assigned tasks.",
+            "Weekly cleaning of the shared entrance.",
+            "Closing the free study sessions."
+          ],
+          2,
+          "تقليل الرسوم يقابله عمل محدد، وله تكلفة من الوقت والجهد."
+        ],
+        [
+          "مفردات",
+          "The terms include:",
+          [
+            "only the title of the book",
+            "only a list of visitors",
+            "only the room colour",
+            "dates, payments and agreed responsibilities"
+          ],
+          3,
+          "terms تعني تفاصيل الاتفاق التي يمكن للأطراف الرجوع إليها."
+        ],
+        [
+          "تعبيرات",
+          "An eight-week trial period is:",
+          [
+            "a limited test before a further decision",
+            "a permanent guarantee",
+            "a delay with no end date",
+            "a promise that no problems will happen"
+          ],
+          0,
+          "فترة التجربة محددة، ولا تضمن استمرارًا دائمًا."
+        ],
+        [
+          "قواعد",
+          "Choose the correct suggestion.",
+          [
+            "We could to share the work.",
+            "We could share the work.",
+            "We could sharing the work.",
+            "We could shares the work."
+          ],
+          1,
+          "بعد could يأتي الفعل الأساسي دون to أو s."
+        ]
+      ]
+    },
+    {
+      "title": "Before You Say Yes",
+      "ar": "قبل أن تقول نعم",
+      "text": [
+        "On the evening of the first workshop, Noura kept checking the door. Twelve places had been booked. Four people cancelled before the cancellation deadline in their booking terms, so they were entitled to a refund. The team sent the refunds without asking those people to explain their lives.",
+        "The workshop still went ahead with eight learners. Noura showed them how to repair a loose book cover. For the first few minutes, she spoke too quickly. Then a man held up a page the wrong way and laughed at himself. Other people asked questions. The room became less impressive to photograph and much easier to learn in.",
+        "After the workshop, Sami checked the money available for the first month. The completed repair work left four hundred riyals after its direct costs. Noura's shop added two hundred. After cancellations, the workshop contribution was four hundred instead of the six hundred in their first estimate. Together, that was one thousand, not twelve hundred.",
+        "It matched the reduced room fee only because they had agreed to clean the shared entrance. Noura paid it and saved the receipt. Dima checked the rota. Murad was down for a morning when his delivery shift now started earlier. His name looked reassuring on the page, but the time was no longer possible. He told the group before it became a missed promise.",
+        "Sami offered an alternative: he could take that week's task, and Murad could take his later slot. They changed the rota together. It was a way to keep a promise when working hours changed. A name written beside a task was useful only if the person could actually do it. Noura added a short check before each new week. The plan had begun to move with their lives.",
+        "Imad attended the workshop with his daughter. Afterwards, he spoke to Sami beside the shop door. 'You called after our course began,' he said. 'Most people only called before we paid.' The course went well, and the ground-floor room suited the group. Sami's follow-up had turned a delivery problem into a conversation about what the centre needed next.",
+        "The next day, Maha asked Sami to join a meeting. Imad's organisation was opening three more training rooms. It wanted a proposal with prices, responsibilities and delivery dates. It was an opportunity, not an order. Sami opened his notebook and wrote three questions before writing a single promise. Maha pulled up a chair beside him.",
+        "That Friday, he travelled through Qasr Al Hokm again. This time he checked his destination before walking towards the platform. The city was still too large to understand in one month. But now some of its doors had names behind them. At The Corner, Murad saved him a chair. Sami sat down, opened his notebook and turned to a clean page."
+      ],
+      "translation": "أُعيدت مبالغ الحجوزات الملغاة بحسب شروطها، وأقيمت الورشة بثمانية مشاركين. انخفض الدخل المتوقع، فظهر أثر خيار الرسوم الأقل ومسؤولية التنظيف التي تقابله. تغير جدول مراد فعدل الفريق التناوب بدل تجاهل المشكلة. أثمرت متابعة سامي مع العميل فرصة لتقديم مقترح لثلاث قاعات جديدة، لا طلبًا مضمونًا. تنتهي القصة بانتقاله من الخوف من السؤال إلى الاستعداد بأسئلة قبل إطلاق الوعود، تمهيدًا للكتاب التالي في بيئة الأعمال.",
+      "words": [
+        [
+          "refund",
+          "إعادة مبلغ مدفوع",
+          "They received a refund under the booking terms.",
+          "إرجاع مبلغ وفق الشروط المطبقة؛ يختلف عن التخفيض الذي يسبق الدفع."
+        ],
+        [
+          "alternative",
+          "بديل",
+          "Sami offered an alternative time.",
+          "خيار آخر لمعالجة حاجة أو عائق محدد."
+        ],
+        [
+          "opportunity",
+          "فرصة",
+          "It was an opportunity, not an order.",
+          "إمكانية تستحق العمل عليها، لكنها ليست نتيجة أو موافقة مضمونة."
+        ],
+        [
+          "keep a promise",
+          "يفي بوعد",
+          "He checked the time so he could keep a promise.",
+          "الوفاء بما التزم به الشخص؛ عند تغير الظروف يحتاج إلى تواصل واتفاق جديد."
+        ]
+      ],
+      "grammar": {
+        "title": "Will: وعد أو قرار يحتاج إلى حدود واضحة",
+        "explain": "will + الفعل الأساسي تستخدم للمستقبل وللوعد أو القرار في السياق. نستخدمها مع جميع الضمائر دون إضافة s. won’t هي صيغة النفي المختصرة لـ will not.",
+        "examples": [
+          [
+            "I will take this week’s task.",
+            "سأتولى مهمة هذا الأسبوع."
+          ],
+          [
+            "We will send a proposal, not a confirmed delivery promise.",
+            "سنرسل مقترحًا، وليس وعد توصيل مؤكدًا."
+          ],
+          [
+            "She won't confirm the date before checking.",
+            "لن تؤكد الموعد قبل التحقق."
+          ]
+        ]
+      },
+      "summary": "The team honours refunds and adjusts its plan to real income and real working hours. Sami’s careful follow-up leads to a larger business opportunity, which begins with questions rather than promises.",
+      "questions": [
+        [
+          "فهم",
+          "Why does the one-thousand-riyal total cover the room fee?",
+          [
+            "The room was free permanently.",
+            "Four customers paid twice.",
+            "The team chose the reduced-fee option with cleaning tasks.",
+            "Hamad cancelled every condition."
+          ],
+          2,
+          "الخيار المتفق عليه يخفض الرسوم من 1,200 إلى 1,000 مقابل التنظيف؛ العمل لم يكن بلا تكلفة."
+        ],
+        [
+          "فهم",
+          "What does Imad offer Sami at the end?",
+          [
+            "A chance to submit a proposal for more rooms.",
+            "A completed order with every date confirmed.",
+            "A guarantee of unlimited purchases.",
+            "Ownership of the training centre."
+          ],
+          0,
+          "طلب مقترح فرصة للتنافس والتوضيح، وليس بيعًا منجزًا."
+        ],
+        [
+          "مفردات",
+          "A refund differs from a price reduction because a refund:",
+          [
+            "always requires buying another ticket",
+            "returns money already paid",
+            "guarantees the next event will succeed",
+            "replaces the written booking terms"
+          ],
+          1,
+          "المبلغ المدفوع يُعاد؛ أما خفض السعر فقد يسبق الدفع أصلًا."
+        ],
+        [
+          "تعبيرات",
+          "What best helps someone keep a promise when circumstances change?",
+          [
+            "Leaving the old schedule unchanged.",
+            "Waiting until the task is missed.",
+            "Promising more work without asking anyone.",
+            "Explaining the change and agreeing on an alternative."
+          ],
+          3,
+          "الالتزام يتطلب تواصلًا وتعديلًا متفقًا عليه عندما تتغير القدرة على التنفيذ."
+        ],
+        [
+          "قواعد",
+          "She will ___ the date after checking.",
+          [
+            "confirm",
+            "confirms",
+            "to confirm",
+            "confirming"
+          ],
+          0,
+          "بعد will يأتي الفعل الأساسي confirm."
+        ]
+      ]
+    }
+  ]
+};
 const finalQuestions=[
-['فهم','What brings Sami and Lina together?',['A plan to buy a café.','Helping the reading room.','A lost order of chairs.','A journey to another country.'],1,'بدأت علاقتهما من مساعدة غرفة القراءة.'],
-['فهم','Which event happens first?',['Mr Bell reads to Ella.','Ms Reed asks for reports.','Sami arrives at Garden Street.','Anna brings books.'],2,'وصل سامي إلى الشارع قبل بقية هذه الأحداث.'],
-['فهم','Why is the final decision only a beginning?',['They must show regular use over three months.','The town has closed the room.','They have no key.','Nobody has offered help.'],0,'استمرار الموافقة يعتمد على الاستخدام الفعلي والمتابعة.'],
-['فهم','Which action best shows Sami has changed?',['He hides a mistake.','He throws away every list.','He stops talking to people.','He checks an order before sending it.'],3,'تعلم من خطئه وصار يراجع التفاصيل.'],
-['مفردات','You take a book from a friend and will return it. You ___ it.',['lend','borrow','own','sell'],1,'أنت المستعير، لذلك borrow.'],
-['مفردات','An “address” tells you:',['where a place is','how heavy a box is','what a book costs','when a bus was made'],0,'العنوان يحدد موقع المكان.'],
-['مفردات','Choose the meaning of “notice a mistake”.',['يخفي خطأ','يكرر خطأ','ينتبه إلى خطأ','يعتذر عن خطأ'],2,'notice تعني يلاحظ أو ينتبه.'],
-['مفردات','“Make a decision” and “keep a promise” mean:',['يسجل زيارة / يفتح بابًا','يتخذ قرارًا / يفي بوعد','يعد نقودًا / يقرأ كتابًا','يغير قرارًا / ينسى وعدًا'],1,'التعبيران يُتعلمان كوحدتين كاملتين.'],
-['قواعد','My neighbour ___ a small shop.',['have','having','has','haves'],2,'My neighbour مفرد: has.'],
-['قواعد','We ___ finished the work.',['has','are','does','have'],3,'مع we في المضارع التام نستخدم have + التصريف الثالث.'],
-['قواعد','While I ___, Lina called.',['was reading','were reading','am read','readed'],0,'مع I في الماضي المستمر: was reading.'],
-['قواعد','If you come early, we ___ together.',['worked','working','will work','works'],2,'نتيجة مستقبلية: will + work.'],
-['قواعد','You don’t have to stay. You:',['must leave now','can stay, but it is not necessary','are not allowed to stay','cannot stay'],1,'ليس ضروريًا أن تبقى، لكنه مسموح.'],
-['قواعد','This room is ___ than the other room.',['more small','smallest','smaller','most small'],2,'small صفة قصيرة: smaller than.'],
-['قواعد','She asked me ___ a book.',['bringing','to bring','bring to','brought'],1,'ask + شخص + to + فعل.'],
-['قواعد','Tomorrow, he will ___ the report.',['sends','sending','to send','send'],3,'بعد will يأتي الفعل الأساسي دون s أو to.']
+  [
+    "فهم",
+    "Which change best describes Sami across the story?",
+    [
+      "He learns to avoid asking questions.",
+      "He learns to check facts and limits before promising.",
+      "He decides that maps are always wrong.",
+      "He leaves every difficult task to a friend."
+    ],
+    1,
+    "يتغير سلوكه من الاندفاع أو التردد إلى السؤال والتحقق وتحديد الالتزام."
+  ],
+  [
+    "فهم",
+    "Which two situations share the same mistaken assumption?",
+    [
+      "A cheap monthly price means low overall cost; available stock means confirmed delivery.",
+      "A landmark is old; a room has a window.",
+      "Noura repairs books; Murad studies English.",
+      "A customer sends a message; a train reaches a station."
+    ],
+    0,
+    "في الحالتين تتحول معلومة جزئية إلى حكم أوسع دون التحقق من بقية العناصر."
+  ],
+  [
+    "فهم",
+    "Why is Hamad more than an obstacle in the story?",
+    [
+      "He accepts every request immediately.",
+      "He does not need any income.",
+      "His financial limits help the team build a workable agreement.",
+      "He secretly owns the training centre."
+    ],
+    2,
+    "موقفه يجعل الفريق يختبر الاستدامة والتكاليف بدل الاعتماد على النية وحدها."
+  ],
+  [
+    "فهم",
+    "Why does the final business meeting grow naturally from earlier events?",
+    [
+      "Sami sees an advertisement on the train.",
+      "The room’s online likes guarantee a contract.",
+      "Maha wants to stop all deliveries.",
+      "Imad experiences how Sami handles a problem and follows up."
+    ],
+    3,
+    "الفرصة تنشأ من تجربة العميل مع الخدمة والمتابعة، لا من مكافأة عشوائية."
+  ],
+  [
+    "مفردات",
+    "A contact says, “The room is available.” What still needs checking?",
+    [
+      "Whether it can be reserved for the required date and use.",
+      "Whether available means cancelled.",
+      "Whether the contact owns every building.",
+      "Whether the word is a permanent guarantee."
+    ],
+    0,
+    "وجود خيار متاح لا يغني عن تثبيت الموعد والشروط المناسبة."
+  ],
+  [
+    "مفردات",
+    "An estimate becomes more useful when you:",
+    [
+      "treat it as guaranteed income",
+      "hide the assumptions behind it",
+      "state its assumptions and compare it with actual results",
+      "replace actual bookings with online likes"
+    ],
+    2,
+    "تظهر قيمة التقدير عندما تعرف افتراضاته وتراجعه على ضوء الواقع."
+  ],
+  [
+    "مفردات",
+    "In an agreement, “terms” refers to:",
+    [
+      "school semesters only",
+      "conditions the parties agree to",
+      "all words in a dictionary",
+      "transport platforms"
+    ],
+    1,
+    "معنى الكلمة يتحدد بالسياق؛ هنا هي شروط الاتفاق."
+  ],
+  [
+    "مفردات",
+    "Which is the clearest follow-up?",
+    [
+      "“I hope someone delivered the order.”",
+      "“Our advertisement looks good.”",
+      "“There is no need to reply.”",
+      "“Did the delivered equipment work for your course?”"
+    ],
+    3,
+    "السؤال يعود إلى نتيجة الخدمة بعد التوصيل."
+  ],
+  [
+    "قواعد",
+    "The second route is ___ than the first.",
+    [
+      "more convenient",
+      "convenienter",
+      "most convenient",
+      "more convenientest"
+    ],
+    0,
+    "نستخدم more convenient than للمقارنة."
+  ],
+  [
+    "قواعد",
+    "You don't have to attend. What does this allow?",
+    [
+      "You must attend.",
+      "You can choose whether to attend.",
+      "You are forbidden to attend.",
+      "You have already attended."
+    ],
+    1,
+    "عدم الإلزام يترك الاختيار، ولا يعني المنع."
+  ],
+  [
+    "قواعد",
+    "Choose the completed-time sentence.",
+    [
+      "We have sent it last Monday.",
+      "We has sent it last Monday.",
+      "We sent it last Monday.",
+      "We sending it last Monday."
+    ],
+    2,
+    "last Monday وقت ماضٍ محدد، فنستخدم الماضي البسيط."
+  ],
+  [
+    "قواعد",
+    "While Murad ___ at the entrance, Sami called.",
+    [
+      "were waiting",
+      "is waited",
+      "has waiting",
+      "was waiting"
+    ],
+    3,
+    "Murad مفرد، فنستخدم was waiting."
+  ],
+  [
+    "قواعد",
+    "If the terms are clear, both sides ___ what to expect.",
+    [
+      "will know",
+      "knew yesterday",
+      "knowing",
+      "has known"
+    ],
+    0,
+    "في النتيجة المستقبلية: will + know."
+  ],
+  [
+    "قواعد",
+    "Maha asked him ___ the facts first.",
+    [
+      "checking",
+      "to check",
+      "check to",
+      "checked"
+    ],
+    1,
+    "ask + شخص + to + فعل."
+  ],
+  [
+    "قواعد",
+    "We could ___ another time.",
+    [
+      "to choose",
+      "chooses",
+      "choose",
+      "choosing"
+    ],
+    2,
+    "بعد could يأتي الفعل الأساسي دون to."
+  ],
+  [
+    "قواعد",
+    "She will not ___ an unconfirmed date.",
+    [
+      "promises",
+      "to promise",
+      "promising",
+      "promise"
+    ],
+    3,
+    "بعد will not يأتي الفعل الأساسي promise."
+  ]
 ];
 
-const KEY='elhami.reader.v1';
+const KEY='elhami.reader.riyadh.v2';
 const allQuestions=Object.fromEntries([...book.chapters.flatMap((c,i)=>c.questions.map((q,j)=>[`c${i}q${j}`,q])),...finalQuestions.map((q,j)=>[`f${j}`,q])]);
 const escapeHTML=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const esc=escapeHTML;
 const fresh=()=>({version:1,chapter:0,page:0,answers:{},saved:[],read:[],session:null,finalFirst:null,finalLatest:null});
 let storageOK=true,state=fresh();
-try{const raw=JSON.parse(localStorage.getItem(KEY)||'null');if(raw&&raw.version===1){state.chapter=Number.isInteger(raw.chapter)&&raw.chapter>=0&&raw.chapter<8?raw.chapter:0;state.page=Number.isInteger(raw.page)&&raw.page>=0&&raw.page<=2?raw.page:0;state.saved=Array.isArray(raw.saved)?raw.saved.filter(x=>typeof x==='string'):[];state.read=Array.isArray(raw.read)?raw.read.filter(x=>Number.isInteger(x)&&x>=0&&x<8):[];for(const [id,a] of Object.entries(raw.answers||{})){if(allQuestions[id]&&a&&typeof a.first==='boolean'&&typeof a.latest==='boolean')state.answers[id]={first:a.first,latest:a.latest,attempts:Math.max(1,Number(a.attempts)||1),due:Number(a.due)||0};}state.finalFirst=validReport(raw.finalFirst)?raw.finalFirst:null;state.finalLatest=validReport(raw.finalLatest)?raw.finalLatest:null;if(validSession(raw.session))state.session=raw.session;}}catch(e){storageOK=false;}
+try{const raw=JSON.parse(localStorage.getItem(KEY)||'null');if(raw&&raw.version===1){state.chapter=Number.isInteger(raw.chapter)&&raw.chapter>=0&&raw.chapter<8?raw.chapter:0;state.page=Number.isInteger(raw.page)&&raw.page>=0&&raw.page<chapterPages(state.chapter).length?raw.page:0;state.saved=Array.isArray(raw.saved)?raw.saved.filter(x=>typeof x==='string'):[];state.read=Array.isArray(raw.read)?raw.read.filter(x=>Number.isInteger(x)&&x>=0&&x<8):[];for(const [id,a] of Object.entries(raw.answers||{})){if(allQuestions[id]&&a&&typeof a.first==='boolean'&&typeof a.latest==='boolean')state.answers[id]={first:a.first,latest:a.latest,attempts:Math.max(1,Number(a.attempts)||1),due:Number(a.due)||0};}state.finalFirst=validReport(raw.finalFirst)?raw.finalFirst:null;state.finalLatest=validReport(raw.finalLatest)?raw.finalLatest:null;if(validSession(raw.session))state.session=raw.session;}}catch(e){storageOK=false;}
 function validReport(r){return r&&typeof r.at==='number'&&Array.isArray(r.answers)&&r.answers.length===16&&r.answers.every((x,i)=>x.id===`f${i}`&&typeof x.correct==='boolean');}
 function validSession(s){return s&&['chapter','final','review'].includes(s.kind)&&Array.isArray(s.ids)&&s.ids.length>0&&s.ids.every(x=>allQuestions[x])&&Number.isInteger(s.pos)&&s.pos>=0&&s.pos<s.ids.length&&Array.isArray(s.answers)&&s.answers.every((a,i)=>a&&a.id===s.ids[i]&&Number.isInteger(a.selected)&&a.selected>=0&&a.selected<4&&typeof a.correct==='boolean')&&s.answers.length>=s.pos&&s.answers.length<=s.pos+1;}
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(state));storageOK=true;}catch(e){storageOK=false;}}
@@ -163,11 +1201,11 @@ function toast(s){document.querySelector('.toast')?.remove();const d=document.cr
 function navClass(){document.querySelectorAll('.nav button,.bottomnav button').forEach(b=>{const active=b.dataset.action===view;b.classList.toggle('active',active);if(active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});}
 function setView(v,scroll=true){view=v;render();if(scroll){window.scrollTo({top:0,behavior:'instant'});main.focus({preventScroll:true});}}
 function render(){navClass();let html='';if(view==='home')html=homeHTML();if(view==='reader')html=readerHTML();if(view==='glossary')html=glossaryHTML();if(view==='review')html=reviewHTML();if(view==='results')html=resultsHTML();if(view==='quiz')html=quizHTML();if(view==='sessionResult')html=sessionResultHTML();main.innerHTML=(!storageOK?'<div class="savealert" role="status">تعذر حفظ التقدم على هذا المتصفح. يمكنك متابعة القراءة، لكن قد تفقد النتيجة عند إغلاق الصفحة.</div>':'')+html;if(view==='glossary')filterWords();}
-function cover(){return `<div class="coverface" aria-label="A New Start"><div class="cover-title"><span class="imprint">ELHAMI READERS</span><h2>A New<br>Start</h2></div><img class="cover-image" src="./cover.webp" alt="غرفة قراءة في شارع بعد المطر" width="240" height="240"><div class="cover-band"><span>ELHAMI</span><span class="level-box">2</span></div></div>`;}
-function homeHTML(){const total=Object.keys(state.answers).length,c=completed();const visible=libraryFilter==='all'||libraryFilter==='reading'&&state.read.length>0&&c<8||libraryFilter==='completed'&&c===8;return `<div class="library-heading"><h1>المكتبة</h1><button class="text-action" data-action="results">حصيلتي</button></div><div class="stats"><div class="stat"><strong dir="ltr">${c}<small> / 8</small></strong><span>الفصول المنجزة</span></div><div class="stat"><strong dir="ltr">${total}<small> / 56</small></strong><span>الأسئلة المنجزة</span></div><div class="stat"><strong dir="ltr">${c*4}<small> / 32</small></strong><span>كلمات الفصول المنجزة</span></div></div><div class="library-top"><h2>كتبي</h2><div class="filterbar" role="group" aria-label="تصفية الكتب">${[['all','الكل'],['reading','قيد القراءة'],['completed','المكتملة']].map(([id,label])=>`<button data-action="library-filter" data-filter="${id}" aria-pressed="${libraryFilter===id}">${label}</button>`).join('')}</div></div>${visible?`<section class="book-entry"><button class="cover-button" data-action="open-book" aria-label="فتح كتاب A New Start">${cover()}</button><div class="book-entry-body"><span class="book-state">${c===8?'مكتمل':state.read.length?'قيد القراءة':'لم تبدأ'}</span><h2 class="en" lang="en">A New Start</h2><div class="book-meta">الفصول: 8 <span>·</span> الأسئلة: 56</div><div class="book-progress"><div class="progress" role="progressbar" aria-label="الفصول المنجزة" aria-valuemin="0" aria-valuemax="8" aria-valuenow="${c}"><span style="width:${c/8*100}%"></span></div><div><span>تقدّمي</span><strong dir="ltr">${Math.round(c/8*100)}%</strong></div></div><div class="book-main-actions"><button class="primary" data-action="open-book">${state.read.length?'متابعة القراءة':'فتح الكتاب'}</button><button data-action="contents">الفهرس</button></div><div class="book-shortcuts"><button data-action="start-final">التقييم الختامي${state.finalLatest?' · '+formatPercent(percent(state.finalLatest.answers)):''}</button><button data-action="review">المراجعة</button></div></div></section>`:'<section class="panel empty">لا توجد كتب هنا.</section>'}${state.session?`<div class="session-strip"><span>تدريب محفوظ · السؤال ${state.session.pos+1} من ${state.session.ids.length}</span><button class="primary" data-action="continue-session">متابعة التدريب</button></div>`:''}`;}
+function cover(){return `<div class="coverface riyadh-cover" aria-label="A New Start — Riyadh"><div class="cover-title"><span class="imprint">ELHAMI READERS</span><h2>A New<br>Start</h2><span class="cover-place">RIYADH</span></div><div class="cover-identity" aria-hidden="true"><img src="./logo.png" alt="" width="160" height="60"></div><div class="cover-band"><span>ELHAMI</span><span class="level-box">2</span></div></div>`;}
+function homeHTML(){const total=Object.keys(state.answers).length,c=completed();const visible=libraryFilter==='all'||libraryFilter==='reading'&&state.read.length>0&&c<8||libraryFilter==='completed'&&c===8;return `<div class="library-heading"><h1>المكتبة</h1><button class="text-action" data-action="results">حصيلتي</button></div><div class="stats"><div class="stat"><strong dir="ltr">${c}<small> / 8</small></strong><span>الفصول المنجزة</span></div><div class="stat"><strong dir="ltr">${total}<small> / 56</small></strong><span>الأسئلة المنجزة</span></div><div class="stat"><strong dir="ltr">${c*4}<small> / 32</small></strong><span>كلمات الفصول المنجزة</span></div></div><div class="library-top"><h2>كتبي</h2><div class="filterbar" role="group" aria-label="تصفية الكتب">${[['all','الكل'],['reading','قيد القراءة'],['completed','المكتملة']].map(([id,label])=>`<button data-action="library-filter" data-filter="${id}" aria-pressed="${libraryFilter===id}">${label}</button>`).join('')}</div></div>${visible?`<section class="book-entry"><button class="cover-button" data-action="open-book" aria-label="فتح كتاب A New Start">${cover()}</button><div class="book-entry-body"><span class="book-state">${c===8?'مكتمل':state.read.length?'قيد القراءة':'لم تبدأ'}</span><h2 class="en" lang="en">A New Start</h2><div class="book-meta">الرياض <span>·</span> الفصول: 8 <span>·</span> الأسئلة: 56</div><div class="book-progress"><div class="progress" role="progressbar" aria-label="الفصول المنجزة" aria-valuemin="0" aria-valuemax="8" aria-valuenow="${c}"><span style="width:${c/8*100}%"></span></div><div><span>تقدّمي</span><strong dir="ltr">${Math.round(c/8*100)}%</strong></div></div><div class="book-main-actions"><button class="primary" data-action="open-book">${state.read.length?'متابعة القراءة':'فتح الكتاب'}</button><button data-action="contents">الفهرس</button></div><div class="book-shortcuts"><button data-action="start-final">التقييم الختامي${state.finalLatest?' · '+formatPercent(percent(state.finalLatest.answers)):''}</button><button data-action="review">المراجعة</button></div></div></section>`:'<section class="panel empty">لا توجد كتب هنا.</section>'}${state.session?`<div class="session-strip"><span>تدريب محفوظ · السؤال ${state.session.pos+1} من ${state.session.ids.length}</span><button class="primary" data-action="continue-session">متابعة التدريب</button></div>`:''}`;}
 function readerHTML(){const c=book.chapters[chapter];return `<div class="book-toolbar"><button data-action="home">المكتبة</button><span class="en" lang="en">A New Start</span><button data-action="contents">الفهرس</button></div><div class="workspace"><aside class="sidebar"><h3>الفهرس</h3><div class="chapterlist">${contentsItems()}</div><button class="secondary" style="margin-top:20px;width:100%" data-action="start-final">التقييم الختامي</button></aside><section class="book-main"><nav class="tabs" aria-label="أقسام الكتاب">${[['read','القراءة'],['words','الكلمات'],['grammar','القواعد'],['practice','الأسئلة']].map(([id,label])=>`<button class="${tab===id?'active':''}" data-action="tab" data-tab="${id}" ${tab===id?'aria-current="true"':''}>${label}</button>`).join('')}</nav>${tab==='read'?readingHTML(c):`<div class="section-chapter"><span>الفصل ${chapter+1}</span><h1 class="en" lang="en">${c.title}</h1></div>`+(tab==='words'?wordsHTML(c.words):tab==='grammar'?grammarHTML(c):practiceHTML())}</section></div>`;}
-function highlighted(s){const terms=book.chapters.flatMap(c=>c.words.map(w=>w[0])).sort((a,b)=>b.length-a.length);const pattern=new RegExp('\\b('+terms.map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')\\b','gi');let out='',last=0;for(const m of s.matchAll(pattern)){out+=esc(s.slice(last,m.index))+`<button class="word" data-action="word" data-word="${esc(m[0].toLowerCase())}" aria-label="معنى ${esc(m[0])}">${esc(m[0])}</button>`;last=m.index+m[0].length;}return out+esc(s.slice(last));}
-function readingHTML(c){const pages=chapterPages(chapter),paragraphs=pages[readerPage];return `<article class="reading bookpage"><div class="running-head"><span class="en">A NEW START</span><span>الفصل ${chapter+1}</span></div>${readerPage===0?`<h1 class="page-title en" lang="en">${c.title}</h1>`:''}<div class="story en" lang="en" style="font-size:${fontSize}px">${paragraphs.map(p=>`<p>${highlighted(p)}</p>`).join('')}</div><div class="page-bottom"><div class="font-tools"><button data-action="font-down" aria-label="تصغير الخط">A−</button><button data-action="font-up" aria-label="تكبير الخط">A+</button></div><span dir="ltr">${chapter*3+readerPage+1}</span><button class="page-word-link" data-action="tab" data-tab="words">الكلمات</button></div></article><div class="page-navigation"><button data-action="prev-page" ${chapter===0&&readerPage===0?'disabled':''}>السابق</button><span dir="ltr">${readerPage+1} / ${pages.length}</span><button class="primary" data-action="${readerPage<pages.length-1?'next-page':'start-chapter'}">${readerPage<pages.length-1?'التالي':'أسئلة الفصل'}</button></div>${readerPage===pages.length-1&&chapter<7?'<button class="text-action next-chapter" data-action="chapter" data-i="'+(chapter+1)+'">الفصل التالي</button>':''}`;}
+function highlighted(s,seen=new Set()){const terms=book.chapters[chapter].words.map(w=>w[0]).sort((a,b)=>b.length-a.length);const pattern=new RegExp('\\b('+terms.map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')\\b','gi');let out='',last=0;for(const m of s.matchAll(pattern)){out+=esc(s.slice(last,m.index));const term=m[0].toLowerCase();if(seen.has(term)){out+=esc(m[0]);}else{seen.add(term);out+=`<button class="word" data-action="word" data-word="${esc(term)}" aria-label="معنى ${esc(m[0])}">${esc(m[0])}</button>`;}last=m.index+m[0].length;}return out+esc(s.slice(last));}
+function readingHTML(c){const pages=chapterPages(chapter),paragraphs=pages[readerPage],seen=new Set();return `<article class="reading bookpage"><div class="running-head"><span class="en">A NEW START</span><span>الفصل ${chapter+1}</span></div>${readerPage===0?`<h1 class="page-title en" lang="en">${c.title}</h1>`:''}<div class="story en" lang="en" style="font-size:${fontSize}px">${paragraphs.map(p=>`<p>${highlighted(p,seen)}</p>`).join('')}</div><div class="page-bottom"><div class="font-tools"><button data-action="font-down" aria-label="تصغير الخط">A−</button><button data-action="font-up" aria-label="تكبير الخط">A+</button></div><span dir="ltr">${book.chapters.slice(0,chapter).reduce((n,c)=>n+Math.ceil(c.text.length/2),0)+readerPage+1}</span><button class="page-word-link" data-action="tab" data-tab="words">الكلمات</button></div></article><div class="page-navigation"><button data-action="prev-page" ${chapter===0&&readerPage===0?'disabled':''}>السابق</button><span dir="ltr">${readerPage+1} / ${pages.length}</span><button class="primary" data-action="${readerPage<pages.length-1?'next-page':'start-chapter'}">${readerPage<pages.length-1?'التالي':'أسئلة الفصل'}</button></div>${readerPage===pages.length-1&&chapter<7?'<button class="text-action next-chapter" data-action="chapter" data-i="'+(chapter+1)+'">الفصل التالي</button>':''}`;}
 function wordsHTML(words,global=false){return `<div class="wordgrid">${words.map(w=>{const saved=state.saved.includes(w[0]);return `<article class="wordcard" data-term="${esc(w[0]+' '+w[1])}"><h3 lang="en">${esc(w[0])}</h3><div>${esc(w[1])}</div><p class="example" lang="en">${esc(w[2])}</p><button data-action="save-word" data-word="${esc(w[0])}" aria-pressed="${saved}">${saved?'✓ في كلماتي':'أضف إلى كلماتي'}</button></article>`;}).join('')}</div>`;}
 function grammarHTML(c){return `<article class="panel"><h2>${c.grammar.title}</h2><p>${c.grammar.explain}</p>${c.grammar.examples.map(([e,a])=>`<div class="grammar-example"><p class="en" lang="en">${esc(e)}</p><p>${esc(a)}</p></div>`).join('')}</article><button class="primary" data-action="start-chapter">الأسئلة</button>`;}
 function practiceHTML(){const ids=chapterIDs(chapter),done=ids.filter(id=>state.answers[id]);return `<section class="panel"><div class="sectiontop"><h2>أسئلة الفصل</h2><span class="chip">5 أسئلة</span></div><div class="resultnums"><div class="resultnum"><strong>2</strong><span>فهم</span></div><div class="resultnum"><strong>2</strong><span>كلمات</span></div><div class="resultnum"><strong>1</strong><span>قواعد</span></div></div><div class="actions"><button class="primary" data-action="start-chapter">${done.length?'إعادة':'ابدأ'}</button></div>${done.length?`<p class="small muted" style="margin:15px 0 0">المحاولة الأولى: ${done.filter(id=>state.answers[id].first).length} / ${done.length}</p>`:''}</section>${isComplete(chapter)?`<section class="panel summary"><h3>الملخص</h3><p class="en" lang="en">${cSummary(chapter)}</p><details><summary>العربية</summary><p>${book.chapters[chapter].translation}</p></details></section>`:''}`;}
@@ -185,7 +1223,7 @@ function reviewHTML(){const wrong=wrongIDs(),due=dueIDs(),seen=Object.keys(state
 function resultsHTML(){const ids=Object.keys(state.answers),c=completed(),first=state.finalFirst,latest=state.finalLatest;return `<div class="library-heading"><h1>حصيلتي</h1></div><div class="stats"><div class="stat"><strong dir="ltr">${c}<small> / 8</small></strong><span>الفصول المنجزة</span></div><div class="stat"><strong>${c*4}</strong><span>كلمات الفصول المنجزة</span></div><div class="stat"><strong>${wrongIDs().length}</strong><span>أسئلة للمراجعة</span></div></div><section class="panel"><h2>نتائجي</h2><div class="scoreline tablehead"><span>المهارة</span><span>أول إجابة / آخر إجابة</span></div>${categoryNames.map(cat=>{const a=ids.filter(id=>typeFor(allQuestions[id])===cat).map(id=>state.answers[id]);return `<div class="scoreline"><span>${cat==='فهم'?'الفهم':cat==='مفردات'?'الكلمات':'القواعد'}<br><small class="muted">${a.length} أسئلة</small></span><span dir="ltr">${formatPercent(percent(a,'first'))} / ${formatPercent(percent(a,'latest'))}</span></div>`;}).join('')}</section><section class="panel"><div class="sectiontop"><h2 style="margin:0">التقييم الختامي</h2><span class="chip">16 سؤالًا</span></div>${first?`<div class="scoreline"><span>المحاولة الأولى</span><strong>${formatPercent(percent(first.answers))}</strong></div><div class="scoreline"><span>آخر محاولة</span><strong>${formatPercent(percent(latest.answers))}</strong></div>`:'<p class="muted">لم يُكتمل.</p>'}<button class="primary" data-action="start-final">${first?'إعادة':'ابدأ'}</button></section><section class="panel summaries"><h2>ملخصاتي</h2>${c?book.chapters.map((x,i)=>isComplete(i)?`<details><summary><span class="en">${i+1}. ${x.title}</span></summary><p class="en" lang="en" style="margin-top:15px">${esc(x.summary)}</p><p>${x.translation}</p><h3>${x.grammar.title}</h3><p>${x.grammar.explain}</p><p class="en">${x.words.map(w=>esc(w[0])).join(' · ')}</p></details>`:'').join(''):'<p class="muted">لا توجد ملخصات بعد.</p>'}</section><div class="actions"><button data-action="review">المراجعة</button><button data-action="home">المكتبة</button></div>`;}
 function openChapter(i,keepPage=false){readerPage=keepPage&&i===state.chapter?Math.min(state.page||0,chapterPages(i).length-1):0;chapter=i;state.chapter=i;state.page=readerPage;if(!state.read.includes(i))state.read.push(i);persist();tab='read';setView('reader');}
 function saveWord(word,button){const index=state.saved.indexOf(word);if(index>=0)state.saved.splice(index,1);else state.saved.push(word);persist();if(button){const saved=state.saved.includes(word);button.setAttribute('aria-pressed',String(saved));button.textContent=saved?'✓ في كلماتي':'أضف إلى كلماتي';}toast(index>=0?'أُزيلت من قائمتك':'حُفظت في كلماتي');if(view==='glossary'){filterWords();}}
-function wordDialog(term){const w=book.chapters.flatMap(c=>c.words).find(w=>w[0].toLowerCase()===term);if(!w)return;const d=document.getElementById('wordDialog');d.innerHTML=`<h2 id="wordTitle" lang="en">${esc(w[0])}</h2><p>${esc(w[1])}</p><p class="en" lang="en">${esc(w[2])}</p><button class="primary" data-action="save-word" data-word="${esc(w[0])}" aria-pressed="${state.saved.includes(w[0])}">${state.saved.includes(w[0])?'✓ في كلماتي':'أضف إلى كلماتي'}</button> <button data-action="close-dialog">تابع القراءة</button>`;d.showModal();}
+function wordDialog(term){const w=book.chapters.flatMap(c=>c.words).find(w=>w[0].toLowerCase()===term);if(!w)return;const d=document.getElementById('wordDialog');d.innerHTML=`<h2 id="wordTitle" lang="en">${esc(w[0])}</h2><p>${esc(w[1])}</p><p class="en" lang="en">${esc(w[2])}</p>${w[3]?`<p class="word-context">${esc(w[3])}</p>`:''}<button class="primary" data-action="save-word" data-word="${esc(w[0])}" aria-pressed="${state.saved.includes(w[0])}">${state.saved.includes(w[0])?'✓ في كلماتي':'أضف إلى كلماتي'}</button> <button data-action="close-dialog">تابع القراءة</button>`;d.showModal();}
 function shuffled(a){return a.map(x=>({x,r:Math.random()})).sort((a,b)=>a.r-b.r).map(v=>v.x);}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b||b.disabled)return;const a=b.dataset.action;const i=Number(b.dataset.i);if(['home','glossary','review','results'].includes(a)){setView(a);return;}if(a==='resume'){if(state.session)setView('quiz');else openChapter(state.chapter,true);}if(a==='chapter'){document.getElementById('contentsDialog')?.close();openChapter(i);}if(a==='tab'){tab=b.dataset.tab;render();}if(a==='font-up'||a==='font-down'){fontSize=Math.max(18,Math.min(29,fontSize+(a==='font-up'?2:-2)));const story=document.querySelector('.story');if(story)story.style.fontSize=fontSize+'px';}if(a==='translate'){showTranslation=!showTranslation;const y=window.scrollY;render();window.scrollTo(0,y);}if(a==='word')wordDialog(b.dataset.word);if(a==='close-dialog')document.getElementById('wordDialog').close();if(a==='close-contents')document.getElementById('contentsDialog').close();if(a==='contents')showContents();if(a==='open-book')openChapter(state.chapter,true);if(a==='library-filter'){libraryFilter=b.dataset.filter;render();}if(a==='word-filter'){const value=document.getElementById('wordSearch').value;wordFilter=b.dataset.filter;render();document.getElementById('wordSearch').value=value;filterWords();}if(a==='saved-words'){wordFilter='saved';setView('glossary');}if(a==='next-page')turnPage(1);if(a==='prev-page')turnPage(-1);if(a==='save-word')saveWord(b.dataset.word,b);if(a==='filter-saved'){b.setAttribute('aria-pressed',String(b.getAttribute('aria-pressed')!=='true'));b.textContent=b.getAttribute('aria-pressed')==='true'?'عرض جميع الكلمات':'المحفوظة فقط';filterWords();}if(a==='start-chapter')startSession('chapter',chapterIDs(chapter));if(a==='start-final')startSession('final',finalQuestions.map((_,i)=>`f${i}`));if(a==='answer')answerQuestion(Number(b.dataset.choice));if(a==='next-question')nextQuestion();if(a==='leave-quiz')setView('home');if(a==='continue-session')setView('quiz');if(a==='review-wrong'&&wrongIDs().length)startSession('review',shuffled(wrongIDs()).slice(0,10));if(a==='review-due'&&dueIDs().length)startSession('review',shuffled(dueIDs()).slice(0,10));if(a==='review-mixed'){const ids=[...shuffled(wrongIDs()),...shuffled(Object.keys(state.answers).filter(id=>state.answers[id].latest))].slice(0,10);if(ids.length)startSession('review',ids);}if(a==='after-chapter'){if(i<7)openChapter(i+1);else startSession('final',finalQuestions.map((_,i)=>`f${i}`));}if(a==='chapter-summary'){chapter=i;tab='practice';setView('reader');}});
 document.addEventListener('change',e=>{if(e.target.id==='chapterSelect')openChapter(Number(e.target.value));});
