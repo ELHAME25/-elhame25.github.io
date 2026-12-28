@@ -1,52 +1,59 @@
-# ELHAMI English — إلهامي
+# ELHAMI English — الرياض
 
-A personal, static English reading app by Khalid AlMater. Original story A New Start: eight chapters, 32 vocabulary items, eight grammar notes, 40 chapter questions and 16 final questions.
+Personal, static English learning library by Khalid AlMater.
 
-## Usage
-Open index.html in a browser or serve this directory. No account, server, analytics or API keys. Progress is stored under elhami.reader.riyadh.v2 in the current browser only. Anyone with the published URL can read the content; noindex is a search-engine request, not access control.
+## Current edition — 2026-12-28
 
-## Learning design
-The story targets approximately A2–B1 difficulty. This is a short original reader (about 3,423 story words), not an Oxford title or an officially validated level. It is not claimed to conform to Oxford’s complete proprietary 700-headword inventory.
+The current book is titled Riyadh / الرياض. The ELHAMI logo remains in the site header and is not repeated in the book cover. The original story is set in Riyadh and links navigation, housing, community needs and workplace communication. There are eight chapters, 32 short reading pages and approximately 3,423 story words.
 
-Public Oxford Bookworms Stage 2 guidance informed the language scope: present perfect, past continuous, future with will, obligation, comparisons, basic conditionals and ask/tell + infinitive, alongside earlier-stage structures. The first note revisits have/has as foundational review. All prose, questions and explanations are original.
+The language syllabus now selects 80 distinct words and expressions (10 per chapter), all present in the relevant chapter, including common inflections. Each has an Arabic meaning, an example and a contextual usage note. Optional lookup is available through highlighted words; no fixed translation is placed below the reading text.
 
-References reviewed on 2026-12-28:
-- https://www.oup.es/oxfordbookwormslibrary/
-- https://online.oupe.es/ELT/documents/Shakespearecompetition/bookworms-2-much-ado-about-nothing-sample-act.pdf (contents and level syllabus)
-- https://blog.duolingo.com/duolingo-101-how-to-learn-a-language-on-duolingo/
-- https://blog.duolingo.com/spaced-repetition-for-learning/
+## Language practice
 
-## Scores and review
-First response and latest response are stored separately for each question. Completed final-test first/latest results are separate snapshots. Retakes never erase first results. Wrong answers are immediately due for review; correct answers are due after three days. This is a simple fixed review rule, not Duolingo’s adaptive algorithm. No speech/listening proficiency is evaluated.
+There are 100 original four-option exercises: 10 per chapter plus a 20-item comprehensive practice session. Exercises cover gap filling, sentence correction, prepositions, collocations, meaning in context and an appropriate reply in a practical situation. Story-recall and character-inference quizzes were removed at the owner's request. The user's illustrative car sentence was not copied.
 
-## Brand and assets
-A new English logo rendition was created from the owner’s existing Elhami website identity. The original website was not edited. All assets are local.
+First and latest responses remain distinct. Wrong answers enter review immediately; correct answers become due again after three days. This is a fixed review rule, not a claim to implement Duolingo's adaptive model. Scores describe practice in the selected content, not certified general English proficiency. Chapter word totals describe coverage, not independently proven mastery.
+
+## Study lessons
+
+The owner can start a 30-, 40- or 45-minute lesson, or choose an integer duration from 5 to 180 minutes. A lesson starts only on pressing its start button. It opens the saved reading position and shows a countdown, pause/resume and end controls across site sections.
+
+The countdown uses timestamps to avoid interval drift and restores after a page reload. It continues with elapsed wall time while the browser is closed unless paused. Expiry records a lesson summary and leaves reading/answering available; it does not auto-submit answers or force a page change. Manual ending also records a summary. Summaries show elapsed lesson time, responses made, newly completed chapters and net extra saved words. Up to 30 lesson summaries are stored locally.
+
+No alarms, music, external notifications, accounts, trackers or API keys are used.
+
+## Storage and migration
+
+The current reading/language state uses elhami.reader.riyadh.language.v3. On first opening, the preceding Riyadh edition's reading position, visited chapters, completed chapters and still-relevant saved words are copied from elhami.reader.riyadh.v2. The old key is not modified. Replacement language exercises have separate answer records, so old plot-quiz answers are not treated as answers to new language exercises.
+
+The first edition's elhami.reader.v1 is also left untouched. Lesson state/history uses elhami.lesson.v1. All progress belongs to the current browser and can be lost if browser data is cleared. Anyone with the published URL can open the book. The noindex directive is a search-engine request, not access control.
+
+## Oxford references reviewed
+
+The comparison uses publisher descriptions, public level guidance and an official sample; it does not claim a page-by-page review of complete London or Love Story editions. No protected book text or copied exercises were added.
+
+- [London — Oxford University Press](https://www.oup.es/london/): official listing identifies Stage 1, 4,800 words and an introduction to places and activities in the city.
+- [Love Story — Oxford University Press](https://www.oupjapan.co.jp/en/products/detail/20061?language=en): official listing identifies Stage 3, 1,000 headwords and an 80-page edition.
+- [Oxford Bookworms](https://www.oup.com.au/elt/oxford-bookworms): language control, graded levels, glossary and activities.
+- [Dominoes](https://www.oup.es/dominoes/): integrated language/grammar activity alongside reading.
+- [Official Stage 2 sample and level overview](https://online.oupe.es/ELT/documents/Shakespearecompetition/bookworms-2-much-ado-about-nothing-sample-act.pdf).
+- [Duolingo lesson structure](https://blog.duolingo.com/duolingo-101-how-to-learn-a-language-on-duolingo/).
+- [Duolingo review principles](https://blog.duolingo.com/spaced-repetition-for-learning/).
+
+The original Riyadh reader targets approximately A2–B1 language with selected practical vocabulary. It is not an Oxford title, an endorsed imitation or a validated match to Oxford's complete proprietary word inventory.
+
+## Setting and fiction
+
+Basic setting facts were checked against these sources:
+
+- [Saudi Press Agency: Qasr Al Hokm Blue/Orange interchange](https://www.spa.gov.sa/w2269749).
+- [Saudipedia: King Abdulaziz Historical Center and Al Murabba](https://saudipedia.com/en/king-abdulaziz-historical-center).
+- [Saudipedia: Al-Masmak](https://saudipedia.com/en/what-is-the-reason-for-naming-al-masmak-palace).
+
+People, employers, dialogue, rents, deposits, notice periods, booking rules and agreements are fictional. They do not state real business policies, a general legal rule or market prices. The story's month-one net contributions total 400 + 200 + 400 = 1,000 SAR, matching a 1,200 - 200 = 1,000 SAR fee after the agreed cleaning work.
 
 ## Verification
-Checked syntax, all 56 question records, single submission per question, saving and restoring an in-progress session, first/latest score isolation, completion of eight chapter tests, final-test retakes, and rendering of application sections. Browser-tested word lookup and saving, incorrect-answer feedback, page reload, a complete chapter test and its result/summary. Responsive CSS is included; physical iPhone testing remains pending.
 
-## Riyadh edition — 2026-12-28
+Verified all 80 focal terms in their chapters, unique four-choice options, absence of character-recall prompts, scoring and retry isolation, completed final reports, all application sections, 32-page navigation, fourth-page restoration, one highlight per expression per page, inflection aliases and legacy progress preservation.
 
-The story was rewritten after editorial review. The setting is now Riyadh; Sami, Noura, Murad, Dima, Maha, Hamad and Imad have distinct needs and limits. A route mistake leads to a relationship; the relationship later intersects with an office delivery problem. The paid-trial work and final client opportunity grow from that same sequence. There is no repeated wrong-date plot.
-
-The first book connects city navigation, housing costs, a shared reading room, reliable commitments, evidence, customer needs and a bounded business trial. Its ending opens a second book about a business proposal. It contains eight chapters, 32 short reading pages, 32 focal words/phrases, eight grammar notes, 40 chapter questions and 16 new final questions. Focal terms include platform, within walking distance, deposit, notice period, commitment, supplier, in writing, evidence, follow up, demand, estimate, proposal, negotiate, trial period and refund.
-
-Each focal term appears in its assigned chapter. A small number of terms are highlighted on the page; each is highlighted once per page. Meanings and context notes appear only when the reader selects a word. No fixed translation is placed under the reading text. The main logo is unchanged. The foreign-street cover artwork is no longer used.
-
-### Factual setting and fictional plot
-
-Basic setting details were checked against these sources; timetables, fares and precise walking times are not asserted:
-
-- [Saudi Press Agency: Qasr Al Hokm station and the Blue/Orange interchange](https://www.spa.gov.sa/w2269749)
-- [Saudipedia: King Abdulaziz Historical Center and Al Murabba](https://saudipedia.com/en/king-abdulaziz-historical-center)
-- [Saudipedia: Al-Masmak walls, towers and history](https://saudipedia.com/en/what-is-the-reason-for-naming-al-masmak-palace)
-
-People, employers, the room, the shop, dialogue and commercial arrangements are fictional. The 30-day notice, deposit conditions, booking-refund conditions, rent, work exchange and eight-week trial belong to the plot; they do not describe a general legal rule, real business or market price. The plot's month-one contribution is 400 + 200 + 400 = 1,000 SAR, matching a 1,200 - 200 = 1,000 SAR fee after the agreed cleaning work.
-
-### Edition isolation
-
-The earlier edition's browser key, elhami.reader.v1, is left untouched. The rewritten book uses elhami.reader.riyadh.v2 so that responses to old questions are not reported as progress on different questions. Progress for the new content starts separately; old data is not deleted or overwritten.
-
-### Additional verification
-
-Verified new story/question structure, unique choices, all target terms in their assigned text, context notes, the 32-page navigation, fourth-page persistence, wrong/correct retries and first/latest report isolation, plus preservation of the previous edition's storage. Browser-checked new contents, opening page, selective highlighting and optional contextual meaning.
+Timer checks cover 30/40/45/custom durations, timestamp countdown, pause, resume, reload, natural expiry, early ending, summary deltas and duplicate-expiry protection. Browser checks cover start, countdown, pause/reload/resume, a gap-fill exercise and its feedback, ending a lesson, its summary, and a 390px mobile layout. Physical-device testing remains unverified.
