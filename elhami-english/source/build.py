@@ -28,7 +28,7 @@ for entry in library:
     audits.append({'id':entry['id'],'title':b['title'],'storyWords':b['curriculum']['storyWords'],'chapters':[
         {'chapter':i+1,'title':c['title'],'storyWords':c['wordTotal'],'pages':(len(c['text'])+1)//2,
          'terms':[{'term':w[0],'pattern':w[5]['pattern'],'storyChapters':[n+1 for n in w[5]['encounters']],'assessedBy':[id for id,q in questions if 'word:'+w[0] in q[5].get('targets',[])]} for w in c['words']],
-         'structures':[{'id':g['id'],'title':g['labelEn'],'assessedBy':[id for id,q in questions if q[5].get('rule')==g['id']]} for g in c['grammar']['blocks']]}
+         'structures':[{'id':g['id'],'title':g['labelEn'],'fromStory':g.get('fromStory'),'assessedBy':[id for id,q in questions if q[5].get('rule')==g['id']]} for g in c['grammar']['blocks']]}
         for i,c in enumerate(b['chapters'])],
         'exerciseCount':len(questions),'sentenceBuilders':sum(q[5].get('mode')=='tiles' for _,q in questions),
         'laterRetrievalItems':[id for id,q in questions if isinstance(q[5].get('revisitFrom'),int)],

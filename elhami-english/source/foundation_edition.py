@@ -415,6 +415,9 @@ book['place']='Riyadh'
 book['curriculum']['note']=book['curriculum']['note'].replace('الرياض نص أصلي.', 'A Place to Begin قصة أصلية تدور في الرياض.')
 book['curriculum']['cycle']=['Read','Explore','Build','Practise','Review']
 
+from story_focus import apply_focus
+apply_focus(book,final)
+
 # Carry the earlier focal vocabulary into the reader, not only the earlier chapter tab.
 all_words=[w for c in book['chapters'] for w in c['words']]
 for c in book['chapters']:

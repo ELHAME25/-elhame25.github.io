@@ -20,7 +20,9 @@
                 8
               ],
               "assessedBy": [
-                "c0q4"
+                "c0q2",
+                "c0q4",
+                "c0q9"
               ]
             },
             {
@@ -52,6 +54,7 @@
               ],
               "assessedBy": [
                 "c0q8",
+                "c0q17",
                 "c2q17"
               ]
             },
@@ -63,6 +66,7 @@
                 4
               ],
               "assessedBy": [
+                "c0q3",
                 "c0q5"
               ]
             },
@@ -120,7 +124,6 @@
                 4
               ],
               "assessedBy": [
-                "c0q0",
                 "c0q14"
               ]
             },
@@ -149,25 +152,18 @@
             {
               "id": "have",
               "title": "Have and Has",
-              "assessedBy": [
-                "c0q2",
-                "c0q17",
-                "c0q18"
-              ]
-            },
-            {
-              "id": "can",
-              "title": "Can and Cannot",
+              "fromStory": {
+                "quote": "It has a history",
+                "translation": "له تاريخ.",
+                "paragraph": 10,
+                "page": 5
+              },
               "assessedBy": [
                 "c0q0",
-                "c0q19"
-              ]
-            },
-            {
-              "id": "comparison",
-              "title": "Comparing Options",
-              "assessedBy": [
-                "c0q1"
+                "c0q1",
+                "c0q18",
+                "c0q19",
+                "f0"
               ]
             }
           ]
@@ -206,6 +202,7 @@
                 2
               ],
               "assessedBy": [
+                "c1q3",
                 "c1q5"
               ]
             },
@@ -237,7 +234,6 @@
                 7
               ],
               "assessedBy": [
-                "c1q3",
                 "c1q9"
               ]
             },
@@ -248,7 +244,7 @@
                 2
               ],
               "assessedBy": [
-                "c1q2"
+                "c1q11"
               ]
             },
             {
@@ -258,8 +254,7 @@
                 2
               ],
               "assessedBy": [
-                "c1q7",
-                "f29"
+                "c1q7"
               ]
             },
             {
@@ -271,6 +266,7 @@
                 8
               ],
               "assessedBy": [
+                "c1q2",
                 "c1q12"
               ]
             },
@@ -291,7 +287,8 @@
                 2
               ],
               "assessedBy": [
-                "c1q14"
+                "c1q14",
+                "c1q16"
               ]
             },
             {
@@ -309,28 +306,20 @@
           "structures": [
             {
               "id": "obligation",
-              "title": "Have to and Has to",
+              "title": "Have to: What Is Required",
+              "fromStory": {
+                "quote": "Do I have to pay three months in advance?",
+                "translation": "هل يلزمني دفع ثلاثة أشهر مقدمًا؟",
+                "paragraph": 2,
+                "page": 1
+              },
               "assessedBy": [
                 "c1q0",
                 "c1q1",
                 "c1q18",
+                "c1q19",
+                "f1",
                 "f28"
-              ]
-            },
-            {
-              "id": "permission",
-              "title": "Optional or Not Allowed?",
-              "assessedBy": [
-                "c1q16",
-                "c1q19"
-              ]
-            },
-            {
-              "id": "afford",
-              "title": "Can Afford",
-              "assessedBy": [
-                "c1q2",
-                "c1q11"
               ]
             }
           ]
@@ -360,6 +349,7 @@
                 3
               ],
               "assessedBy": [
+                "c2q2",
                 "c2q9",
                 "c3q16"
               ]
@@ -383,7 +373,6 @@
                 7
               ],
               "assessedBy": [
-                "c2q0",
                 "c2q8"
               ]
             },
@@ -396,7 +385,6 @@
                 8
               ],
               "assessedBy": [
-                "c2q3",
                 "c2q10"
               ]
             },
@@ -407,7 +395,6 @@
                 3
               ],
               "assessedBy": [
-                "c2q1",
                 "c2q11"
               ]
             },
@@ -450,7 +437,6 @@
                 3
               ],
               "assessedBy": [
-                "c2q2",
                 "c2q13"
               ]
             },
@@ -473,6 +459,7 @@
                 3
               ],
               "assessedBy": [
+                "c2q3",
                 "c2q15",
                 "f26"
               ]
@@ -481,26 +468,20 @@
           "structures": [
             {
               "id": "requests",
-              "title": "Ask and Tell Someone to",
+              "title": "Ask Someone to Do Something",
+              "fromStory": {
+                "quote": "Noura asked him to bring ten people.",
+                "translation": "طلبت منه نورة إحضار عشرة أشخاص.",
+                "paragraph": 7,
+                "page": 3
+              },
               "assessedBy": [
+                "c2q0",
                 "c2q1",
-                "c2q18"
-              ]
-            },
-            {
-              "id": "continuous",
-              "title": "Present Continuous",
-              "assessedBy": [
-                "c0q3",
-                "c2q3",
-                "c2q19"
-              ]
-            },
-            {
-              "id": "wordform",
-              "title": "Adjective or Noun?",
-              "assessedBy": [
-                "c2q15"
+                "c2q18",
+                "c2q19",
+                "f4",
+                "f7"
               ]
             }
           ]
@@ -546,7 +527,7 @@
                 5
               ],
               "assessedBy": [
-                "c3q0",
+                "c3q3",
                 "c3q6"
               ]
             },
@@ -559,7 +540,8 @@
               ],
               "assessedBy": [
                 "c3q8",
-                "c4q17"
+                "c4q17",
+                "f3"
               ]
             },
             {
@@ -569,7 +551,6 @@
                 4
               ],
               "assessedBy": [
-                "c3q2",
                 "c3q9"
               ]
             },
@@ -580,6 +561,7 @@
                 4
               ],
               "assessedBy": [
+                "c3q2",
                 "c3q5"
               ]
             },
@@ -604,7 +586,7 @@
                 8
               ],
               "assessedBy": [
-                "c3q1"
+                "c3q12"
               ]
             },
             {
@@ -655,29 +637,20 @@
           "structures": [
             {
               "id": "perfect",
-              "title": "Present Perfect",
+              "title": "Have Checked: Done and Relevant Now",
+              "fromStory": {
+                "quote": "I have checked the stock.",
+                "translation": "تحققت من المخزون.",
+                "paragraph": 5,
+                "page": 2
+              },
               "assessedBy": [
                 "c3q0",
-                "c3q18",
-                "c7q3",
-                "f31"
-              ]
-            },
-            {
-              "id": "past",
-              "title": "Past Simple",
-              "assessedBy": [
-                "c3q3",
-                "c7q2"
-              ]
-            },
-            {
-              "id": "reply",
-              "title": "Verbs and Prepositions",
-              "assessedBy": [
                 "c3q1",
-                "c3q12",
-                "c3q19"
+                "c3q18",
+                "c3q19",
+                "f6",
+                "f31"
               ]
             }
           ]
@@ -738,6 +711,7 @@
                 5
               ],
               "assessedBy": [
+                "c4q2",
                 "c4q4"
               ]
             },
@@ -748,6 +722,7 @@
                 5
               ],
               "assessedBy": [
+                "c4q3",
                 "c4q7"
               ]
             },
@@ -758,7 +733,6 @@
                 5
               ],
               "assessedBy": [
-                "c4q3",
                 "c4q11"
               ]
             },
@@ -779,7 +753,6 @@
                 5
               ],
               "assessedBy": [
-                "c4q2",
                 "c4q12"
               ]
             },
@@ -800,6 +773,7 @@
                 5
               ],
               "assessedBy": [
+                "c4q14",
                 "c5q16",
                 "f20"
               ]
@@ -819,30 +793,20 @@
           "structures": [
             {
               "id": "pastcontinuous",
-              "title": "Past Continuous",
+              "title": "Was and Were + ing",
+              "fromStory": {
+                "quote": "Imad called again while Sami was trying Murad's number.",
+                "translation": "اتصل عماد مرة أخرى بينما كان سامي يحاول الاتصال برقم مراد.",
+                "paragraph": 3,
+                "page": 1
+              },
               "assessedBy": [
                 "c4q0",
                 "c4q1",
                 "c4q18",
+                "c4q19",
+                "f9",
                 "f30"
-              ]
-            },
-            {
-              "id": "prepositions",
-              "title": "Useful Prepositions",
-              "assessedBy": [
-                "c1q3",
-                "c2q2",
-                "c4q2",
-                "c4q3"
-              ]
-            },
-            {
-              "id": "reschedule",
-              "title": "Rescheduling",
-              "assessedBy": [
-                "c4q14",
-                "c4q19"
               ]
             }
           ]
@@ -860,6 +824,7 @@
                 6
               ],
               "assessedBy": [
+                "c5q2",
                 "c5q8"
               ]
             },
@@ -912,7 +877,6 @@
                 6
               ],
               "assessedBy": [
-                "c5q2",
                 "c5q11"
               ]
             },
@@ -940,6 +904,7 @@
                 8
               ],
               "assessedBy": [
+                "c5q3",
                 "c5q9"
               ]
             },
@@ -960,8 +925,6 @@
                 6
               ],
               "assessedBy": [
-                "c5q1",
-                "c5q3",
                 "c5q13"
               ]
             },
@@ -991,27 +954,21 @@
           ],
           "structures": [
             {
-              "id": "condition",
-              "title": "If and Will",
+              "id": "could",
+              "title": "Could + Verb: A Possible Option",
+              "fromStory": {
+                "quote": "Noura could also teach a paid workshop on repairing books.",
+                "translation": "كان بإمكان نورة أيضًا تقديم ورشة مدفوعة لترميم الكتب.",
+                "paragraph": 6,
+                "page": 3
+              },
               "assessedBy": [
                 "c5q0",
                 "c5q1",
-                "c5q18"
-              ]
-            },
-            {
-              "id": "nounadjective",
-              "title": "Adjectives Before Nouns",
-              "assessedBy": [
-                "c5q2",
-                "c5q19"
-              ]
-            },
-            {
-              "id": "finance",
-              "title": "Income, Costs and Contribution",
-              "assessedBy": [
-                "c5q15"
+                "c5q18",
+                "c5q19",
+                "f12",
+                "f29"
               ]
             }
           ]
@@ -1030,6 +987,7 @@
                 8
               ],
               "assessedBy": [
+                "c6q3",
                 "c6q4",
                 "c7q17"
               ]
@@ -1082,8 +1040,6 @@
                 7
               ],
               "assessedBy": [
-                "c6q2",
-                "c6q3",
                 "c6q9",
                 "f25"
               ]
@@ -1108,7 +1064,6 @@
                 7
               ],
               "assessedBy": [
-                "c6q1",
                 "c6q11"
               ]
             },
@@ -1119,7 +1074,6 @@
                 7
               ],
               "assessedBy": [
-                "c6q0",
                 "c6q12"
               ]
             },
@@ -1141,6 +1095,7 @@
                 7
               ],
               "assessedBy": [
+                "c6q2",
                 "c6q14",
                 "c7q16",
                 "f24"
@@ -1153,40 +1108,27 @@
                 7
               ],
               "assessedBy": [
-                "c6q15"
+                "c6q15",
+                "c6q17"
               ]
             }
           ],
           "structures": [
             {
-              "id": "could",
-              "title": "Requests with Could",
+              "id": "byto",
+              "title": "Reduced By or Reduced To?",
+              "fromStory": {
+                "quote": "reduced by two hundred, to one thousand",
+                "translation": "خُفّض بمقدار مئتين، ليصبح ألفًا.",
+                "paragraph": 9,
+                "page": 4
+              },
               "assessedBy": [
                 "c6q0",
-                "c6q18"
-              ]
-            },
-            {
-              "id": "infinitive",
-              "title": "Persuade and Offer",
-              "assessedBy": [
                 "c6q1",
-                "c6q2"
-              ]
-            },
-            {
-              "id": "byto",
-              "title": "Reduce By or Reduce To?",
-              "assessedBy": [
-                "c6q3",
-                "c6q19"
-              ]
-            },
-            {
-              "id": "tags",
-              "title": "Checking with Tag Questions",
-              "assessedBy": [
-                "c6q17"
+                "c6q18",
+                "c6q19",
+                "f15"
               ]
             }
           ]
@@ -1244,7 +1186,6 @@
                 8
               ],
               "assessedBy": [
-                "c7q3",
                 "c7q10"
               ]
             },
@@ -1255,7 +1196,6 @@
                 8
               ],
               "assessedBy": [
-                "c7q1",
                 "c7q11"
               ]
             },
@@ -1277,7 +1217,7 @@
                 8
               ],
               "assessedBy": [
-                "c7q0",
+                "c7q2",
                 "c7q5"
               ]
             },
@@ -1300,9 +1240,8 @@
                 8
               ],
               "assessedBy": [
-                "c5q0",
-                "c7q2",
-                "c7q13"
+                "c7q13",
+                "f19"
               ]
             },
             {
@@ -1323,6 +1262,7 @@
                 8
               ],
               "assessedBy": [
+                "c7q3",
                 "c7q15",
                 "f22"
               ]
@@ -1330,26 +1270,20 @@
           ],
           "structures": [
             {
-              "id": "will",
-              "title": "Will and Will Not",
+              "id": "entitlement",
+              "title": "Be Entitled to: Have a Right",
+              "fromStory": {
+                "quote": "they were entitled to a refund",
+                "translation": "كان يحق لهم استرداد المبلغ.",
+                "paragraph": 0,
+                "page": 0
+              },
               "assessedBy": [
                 "c7q0",
-                "c7q18"
-              ]
-            },
-            {
-              "id": "entitlement",
-              "title": "Be Entitled To",
-              "assessedBy": [
                 "c7q1",
-                "c7q19"
-              ]
-            },
-            {
-              "id": "documents",
-              "title": "Invoice, Receipt and Balance",
-              "assessedBy": [
-                "c7q14"
+                "c7q18",
+                "c7q19",
+                "f18"
               ]
             }
           ]

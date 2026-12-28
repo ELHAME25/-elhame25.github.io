@@ -226,78 +226,36 @@
           ]
         ],
         "grammar": {
-          "title": "المقارنة في الاختيار",
-          "explain": "نستخدم صفة المقارنة ثم than لمقارنة خيارين. مع صفات قصيرة مثل cheap نستخدم cheaper، ومع كثير من الصفات الأطول نستخدم more. والمقارنة قد تتناول التكلفة أو الوقت أو الملاءمة.",
+          "title": "Have and Has",
+          "explain": "في الجملة، has تعني «له»: للكتاب تاريخ. اختيار have أو has يعتمد على الضمير.",
           "examples": [
             [
-              "A second question is cheaper than a second journey.",
-              "السؤال مرة ثانية أقل كلفة من رحلة ثانية."
-            ],
-            [
-              "This route is more convenient than the other one.",
-              "هذا المسار أنسب من الآخر."
+              "It has a history",
+              "له تاريخ."
             ]
           ],
           "blocks": [
             {
               "id": "have",
-              "title": "Have / Has: لديه",
-              "form": "I / you / we / they + have · he / she / it + has",
-              "meaning": "للتعبير عن امتلاك شيء أو وجوده لدى شخص أو مكان.",
+              "form": "I / you / we / they + have\nhe / she / it + has",
+              "meaning": "في الجملة، has تعني «له»: للكتاب تاريخ. اختيار have أو has يعتمد على الضمير.",
+              "error": "She have an address.",
+              "fix": "She has an address.",
+              "why": "has مع he وshe وit؛ وhave مع I وyou وwe وthey.",
+              "title": "Have and Has",
+              "labelEn": "Have and Has",
               "examples": [
                 [
-                  "The station has two entrances.",
-                  "للمحطة مدخلان."
-                ],
-                [
-                  "We have an address.",
-                  "لدينا عنوان."
+                  "It has a history",
+                  "له تاريخ."
                 ]
               ],
-              "error": "The station have two entrances.",
-              "fix": "The station has two entrances.",
-              "why": "The station مفرد ويقابله it، لذلك has.",
-              "labelEn": "Have and Has"
-            },
-            {
-              "id": "can",
-              "title": "Can: القدرة والإمكان",
-              "form": "فاعل + can / cannot + فعل أساسي",
-              "meaning": "تأتي صيغة الفعل نفسها مع جميع الضمائر بعد can.",
-              "examples": [
-                [
-                  "You can reach the office on foot.",
-                  "يمكنك الوصول إلى المكتب مشيًا."
-                ],
-                [
-                  "She cannot follow this route.",
-                  "لا تستطيع اتباع هذا المسار."
-                ]
-              ],
-              "error": "She can reaches the office.",
-              "fix": "She can reach the office.",
-              "why": "لا نضيف s أو to بعد can.",
-              "labelEn": "Can and Cannot"
-            },
-            {
-              "id": "comparison",
-              "title": "المقارنة بين خيارين",
-              "form": "صفة قصيرة + er + than · more / less + صفة أطول + than",
-              "meaning": "نقارن بُعدًا معينًا، مثل السعر أو الوقت؛ الأقل سعرًا ليس دائمًا الأنسب.",
-              "examples": [
-                [
-                  "This route is shorter than the other one.",
-                  "هذا المسار أقصر من الآخر."
-                ],
-                [
-                  "This room is less expensive than that one.",
-                  "هذه الغرفة أقل تكلفة من تلك."
-                ]
-              ],
-              "error": "This route is more shorter.",
-              "fix": "This route is shorter.",
-              "why": "لا نجمع more و-er في هذه المقارنة.",
-              "labelEn": "Comparing Options"
+              "fromStory": {
+                "quote": "It has a history",
+                "translation": "له تاريخ.",
+                "paragraph": 10,
+                "page": 5
+              }
             }
           ]
         },
@@ -305,72 +263,74 @@
         "questions": [
           [
             "قواعد",
-            "You can ___ the office on foot.",
+            "The office ___ two entrances.",
             [
-              "reach",
-              "reaches",
-              "to reach",
-              "reaching"
-            ],
-            0,
-            "بعد can يأتي الفعل الأساسي: reach.",
-            {
-              "targets": [
-                "word:reach"
-              ],
-              "rule": "can",
-              "origin": 0
-            }
-          ],
-          [
-            "قواعد",
-            "This route is ___ than the other one.",
-            [
-              "shortest",
-              "shorter",
-              "short",
-              "more shorter"
-            ],
-            1,
-            "للمقارنة بين مسارين نستخدم shorter than.",
-            {
-              "targets": [],
-              "rule": "comparison",
-              "origin": 0
-            }
-          ],
-          [
-            "قواعد",
-            "The station ___ two main entrances.",
-            [
+              "has",
               "have",
               "are",
-              "has",
               "having"
             ],
-            2,
-            "The station مفرد، لذلك has عند التعبير عن امتلاك أو وجود شيء فيه.",
+            0,
+            "has مع he وshe وit؛ وhave مع I وyou وwe وthey.",
             {
               "targets": [],
               "rule": "have",
-              "origin": 0
+              "revision": "story-focus-v1"
             }
           ],
           [
             "قواعد",
-            "I am ___ for the correct platform.",
+            "We ___ a clear address.",
             [
-              "look",
-              "looks",
-              "looked",
-              "looking"
+              "has",
+              "have",
+              "is",
+              "having"
             ],
-            3,
-            "am + فعل ينتهي بـ ing: am looking.",
+            1,
+            "has مع he وshe وit؛ وhave مع I وyou وwe وthey.",
             {
               "targets": [],
-              "rule": "continuous",
-              "origin": 0
+              "rule": "have",
+              "revision": "story-focus-v1"
+            }
+          ],
+          [
+            "مفردات",
+            "'We are going to Al Murabba.' Al Murabba is our ___.",
+            [
+              "deposit",
+              "commitment",
+              "destination",
+              "receipt"
+            ],
+            2,
+            "المكان الذي تتجه إليه الرحلة؛ السياق يحدد الوجهة المقصودة.",
+            {
+              "targets": [
+                "word:destination"
+              ],
+              "rule": null,
+              "revision": "story-focus-v1"
+            }
+          ],
+          [
+            "مفردات",
+            "Please send a map showing the ___ from the station to the office.",
+            [
+              "fee",
+              "balance",
+              "rota",
+              "route"
+            ],
+            3,
+            "المسار الذي تتبعه للوصول، وليس الوجهة نفسها.",
+            {
+              "targets": [
+                "word:route"
+              ],
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -469,20 +429,22 @@
             }
           ],
           [
-            "تعبيرات",
-            "Correct the sentence: “We can reaches the station.”",
+            "مفردات",
+            "Before boarding, check that the train is going to your ___.",
             [
-              "We can reaching the station.",
-              "We can reach the station.",
-              "We can to reach the station.",
-              "We can reached the station."
+              "deposit",
+              "destination",
+              "commitment",
+              "receipt"
             ],
             1,
-            "لا نضيف s أو to إلى الفعل بعد can.",
+            "المكان الذي تتجه إليه الرحلة؛ السياق يحدد الوجهة المقصودة.",
             {
-              "targets": [],
+              "targets": [
+                "word:destination"
+              ],
               "rule": null,
-              "origin": 0
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -612,32 +574,59 @@
             }
           ],
           [
-            "قواعد",
-            "Choose the correct question.",
+            "مفردات",
+            "I can walk there in ten minutes. The office is ___.",
             [
-              "Does the office has two entrances?",
-              "Do the office has two entrances?",
-              "Does the office having two entrances?",
-              "Does the office have two entrances?"
+              "out of order",
+              "in advance",
+              "in stock",
+              "within walking distance"
             ],
             3,
-            "The station مفرد ويقابله it، لذلك has.",
+            "التعبير يصف قربًا عمليًا للمشي، ولا يحدد عدد دقائق ثابتًا.",
             {
-              "targets": [],
-              "rule": "have"
+              "targets": [
+                "word:within walking distance"
+              ],
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
             "تركيب",
-            "رتّب جملة: للمكتب مدخلان.",
+            "رتّب: لدينا عنوان.",
             [
-              "The office has two entrances.",
-              "صياغة غير صحيحة",
-              "ترتيب يحتاج تصحيحًا",
-              "تركيب آخر"
+              "We have an address.",
+              "Incorrect order",
+              "Another order",
+              "Incomplete sentence"
             ],
             0,
-            "التركيب: I / you / we / they + have · he / she / it + has — للتعبير عن امتلاك شيء أو وجوده لدى شخص أو مكان.",
+            "has مع he وshe وit؛ وhave مع I وyou وwe وthey.",
+            {
+              "targets": [],
+              "rule": "have",
+              "mode": "tiles",
+              "tiles": [
+                "an",
+                "We",
+                "have",
+                "address."
+              ],
+              "revision": "story-focus-v1"
+            }
+          ],
+          [
+            "تركيب",
+            "رتّب: للمكتب مدخلان.",
+            [
+              "Incorrect order",
+              "The office has two entrances.",
+              "Another order",
+              "Incomplete sentence"
+            ],
+            1,
+            "has مع he وshe وit؛ وhave مع I وyou وwe وthey.",
             {
               "targets": [],
               "rule": "have",
@@ -648,39 +637,13 @@
                 "The",
                 "office",
                 "two"
-              ]
-            }
-          ],
-          [
-            "تركيب",
-            "رتّب جملة: يمكنك الوصول إلى المحطة مشيًا.",
-            [
-              "صياغة غير صحيحة",
-              "You can reach the station on foot.",
-              "ترتيب يحتاج تصحيحًا",
-              "تركيب آخر"
-            ],
-            1,
-            "التركيب: فاعل + can / cannot + فعل أساسي — تأتي صيغة الفعل نفسها مع جميع الضمائر بعد can.",
-            {
-              "targets": [],
-              "rule": "can",
-              "mode": "tiles",
-              "tiles": [
-                "foot.",
-                "station",
-                "reach",
-                "You",
-                "can",
-                "the",
-                "on"
-              ]
+              ],
+              "revision": "story-focus-v1"
             }
           ]
         ],
         "outcomes": [
-          "تطلب اتجاهًا وتحدد وجهة ومسارًا.",
-          "تستخدم have وhas وcan، وتقارن خيارين."
+          "في الجملة، has تعني «له»: للكتاب تاريخ. اختيار have أو has يعتمد على الضمير."
         ],
         "wordTotal": 783
       },
@@ -892,82 +855,36 @@
           ]
         ],
         "grammar": {
-          "title": "Have to: التزام، وDon’t have to: عدم إلزام",
-          "explain": "have to تعبّر عن التزام. don’t have to تعني أن الفعل ليس ضروريًا، أما must not فتعني المنع. مع he وshe وit نستخدم has to، ويصبح السؤال: Does he have to…?",
+          "title": "Have to: What Is Required",
+          "explain": "have to تعني «يلزم أن». يسأل سامي عمّا يلزمه دفعه قبل السكن. بعد Do أو Does نستخدم have.",
           "examples": [
             [
               "Do I have to pay three months in advance?",
               "هل يلزمني دفع ثلاثة أشهر مقدمًا؟"
-            ],
-            [
-              "You don't have to pay three months.",
-              "لا يلزمك دفع ثلاثة أشهر."
-            ],
-            [
-              "You must not change the agreement without consent.",
-              "يجب ألا تغيّر الاتفاق دون موافقة."
             ]
           ],
           "blocks": [
             {
               "id": "obligation",
-              "title": "Have to / Has to: يلزمه",
-              "form": "I / you / we / they have to · he / she / it has to + فعل",
-              "meaning": "التزام أو ضرورة في الموقف. يعود has إلى have بعد does.",
+              "form": "I / you / we / they + have to + verb\nhe / she / it + has to + verb",
+              "meaning": "have to تعني «يلزم أن». يسأل سامي عمّا يلزمه دفعه قبل السكن. بعد Do أو Does نستخدم have.",
+              "error": "Does she has to pay today?",
+              "fix": "Does she have to pay today?",
+              "why": "بعد Do أو Does نستخدم have to؛ وفي الجملة المثبتة نستخدم has to مع he وshe وit.",
+              "title": "Have to: What Is Required",
+              "labelEn": "Have to: What Is Required",
               "examples": [
                 [
-                  "The tenant has to give notice.",
-                  "يلزم المستأجر تقديم إشعار."
-                ],
-                [
-                  "Does she have to pay today?",
-                  "هل يلزمها الدفع اليوم؟"
+                  "Do I have to pay three months in advance?",
+                  "هل يلزمني دفع ثلاثة أشهر مقدمًا؟"
                 ]
               ],
-              "error": "Does she has to pay?",
-              "fix": "Does she have to pay?",
-              "why": "does تحمل علامة المفرد، لذلك نستخدم have بعدها.",
-              "labelEn": "Have to and Has to"
-            },
-            {
-              "id": "permission",
-              "title": "عدم الإلزام والمنع",
-              "form": "do not have to = ليس ضروريًا · must not = ممنوع",
-              "meaning": "الفارق يغيّر المعنى: الفعل الاختياري يختلف عن الفعل الممنوع.",
-              "examples": [
-                [
-                  "You don't have to pay three months.",
-                  "لا يلزمك دفع ثلاثة أشهر."
-                ],
-                [
-                  "You must not block the entrance.",
-                  "يجب ألا تسد المدخل."
-                ]
-              ],
-              "error": "You must not pay today. (والمقصود: الدفع اختياري)",
-              "fix": "You don't have to pay today.",
-              "why": "must not تفيد المنع، لا مجرد عدم الضرورة.",
-              "labelEn": "Optional or Not Allowed?"
-            },
-            {
-              "id": "afford",
-              "title": "تحمّل التكلفة",
-              "form": "can / cannot afford + اسم · can afford to + فعل",
-              "meaning": "afford ترتبط بما تسمح به الموارد؛ لا تعني فقط إعجابك بالخيار.",
-              "examples": [
-                [
-                  "I can afford the deposit.",
-                  "أستطيع تحمّل التأمين."
-                ],
-                [
-                  "I cannot afford to pay three months.",
-                  "لا أستطيع تحمّل دفع ثلاثة أشهر."
-                ]
-              ],
-              "error": "I cannot to afford this room.",
-              "fix": "I cannot afford this room.",
-              "why": "بعد cannot يأتي afford مباشرة؛ to قد تأتي بعدها إذا تبعها فعل آخر.",
-              "labelEn": "Can Afford"
+              "fromStory": {
+                "quote": "Do I have to pay three months in advance?",
+                "translation": "هل يلزمني دفع ثلاثة أشهر مقدمًا؟",
+                "paragraph": 2,
+                "page": 1
+              }
             }
           ]
         },
@@ -975,7 +892,7 @@
         "questions": [
           [
             "قواعد",
-            "Do I ___ to pay the whole amount today?",
+            "Do I ___ to pay before moving in?",
             [
               "has",
               "having",
@@ -983,16 +900,16 @@
               "had"
             ],
             2,
-            "السؤال: Do I have to…?",
+            "بعد Do أو Does نستخدم have to؛ وفي الجملة المثبتة نستخدم has to مع he وshe وit.",
             {
               "targets": [],
               "rule": "obligation",
-              "origin": 1
+              "revision": "story-focus-v1"
             }
           ],
           [
             "قواعد",
-            "The tenant ___ to give notice before leaving.",
+            "The tenant ___ to give notice.",
             [
               "have",
               "having",
@@ -1000,49 +917,49 @@
               "has"
             ],
             3,
-            "مع المفرد The tenant نستخدم has to.",
+            "بعد Do أو Does نستخدم have to؛ وفي الجملة المثبتة نستخدم has to مع he وshe وit.",
             {
               "targets": [],
               "rule": "obligation",
-              "origin": 1
+              "revision": "story-focus-v1"
             }
           ],
           [
-            "قواعد",
-            "I cannot ___ this room at that price.",
+            "مفردات",
+            "Paying several months at once increases the first ___.",
             [
-              "afford",
-              "affords",
-              "affording",
-              "to afford"
+              "payment",
+              "notice period",
+              "route",
+              "income"
             ],
             0,
-            "بعد cannot يأتي afford دون to.",
+            "المبلغ أو عملية السداد بحسب السياق.",
             {
               "targets": [
-                "word:afford"
+                "word:payment"
               ],
-              "rule": "afford",
-              "origin": 1
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
-            "قواعد",
-            "Choose the correct phrase.",
+            "مفردات",
+            "Add rent and transport to compare the ___.",
             [
-              "a copy for the agreement",
-              "a copy of the agreement",
-              "a copy to the agreement",
-              "a copy at the agreement"
+              "destination",
+              "total cost",
+              "contact name",
+              "delivery slot"
             ],
             1,
-            "نقول a copy of something.",
+            "في القصة تجمع المقارنة السكن والتنقل، مع الانتباه للوقت والسيولة اللازمة.",
             {
               "targets": [
-                "word:agreement"
+                "word:total cost"
               ],
-              "rule": "prepositions",
-              "origin": 1
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -1141,22 +1058,22 @@
             }
           ],
           [
-            "تعبيرات",
-            "Choose the correct request.",
+            "مفردات",
+            "The document recording the agreed rental terms is the ___.",
             [
-              "Could I has a copy of the agreement?",
-              "Could I having a copy of the agreement?",
-              "Could I had a copy of the agreement?",
-              "Could I have a copy of the agreement?"
+              "receipt",
+              "route",
+              "appointment",
+              "agreement"
             ],
             3,
-            "بعد could يأتي have بصيغته الأساسية.",
+            "agreement هو الاتفاق الذي يوضح ما اتفق عليه الطرفان.",
             {
               "targets": [
                 "word:agreement"
               ],
               "rule": null,
-              "origin": 1
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -1178,19 +1095,22 @@
             }
           ],
           [
-            "قواعد",
-            "We cannot ___ to pay the full amount today.",
+            "مفردات",
+            "The room costs more than I can ___.",
             [
               "confirm",
               "reach",
-              "follow",
+              "reduce",
               "afford"
             ],
             3,
-            "بعد cannot يأتي afford مباشرة؛ to قد تأتي بعدها إذا تبعها فعل آخر.",
+            "afford تعني القدرة على تحمل التكلفة.",
             {
-              "targets": [],
-              "rule": "afford"
+              "targets": [
+                "word:afford"
+              ],
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -1266,19 +1186,22 @@
             }
           ],
           [
-            "قواعد",
-            "Paying today is optional. Choose the accurate sentence.",
+            "مفردات",
+            "Under the agreement, the deposit can be returned after the room check. It is ___.",
             [
-              "You don't have to pay today.",
-              "You must not pay today.",
-              "You have to pay today.",
-              "You cannot pay today."
+              "refundable",
+              "outstanding",
+              "monthly",
+              "limited"
             ],
             0,
-            "must not تفيد المنع، لا مجرد عدم الضرورة.",
+            "لا تعني استردادًا بلا شروط؛ اقرأ ما يجعل المبلغ قابلًا للاسترداد.",
             {
-              "targets": [],
-              "rule": "permission"
+              "targets": [
+                "word:refundable"
+              ],
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -1304,13 +1227,13 @@
             "تركيب",
             "رتّب سؤالًا: هل يلزمها الدفع اليوم؟",
             [
-              "صياغة غير صحيحة",
-              "ترتيب يحتاج تصحيحًا",
+              "Incorrect order",
+              "Another order",
               "Does she have to pay today?",
-              "تركيب آخر"
+              "Incomplete sentence"
             ],
             2,
-            "التركيب: I / you / we / they have to · he / she / it has to + فعل — التزام أو ضرورة في الموقف. يعود has إلى have بعد does.",
+            "بعد Do أو Does نستخدم have to؛ وفي الجملة المثبتة نستخدم has to مع he وshe وit.",
             {
               "targets": [],
               "rule": "obligation",
@@ -1322,40 +1245,39 @@
                 "she",
                 "to",
                 "today?"
-              ]
+              ],
+              "revision": "story-focus-v1"
             }
           ],
           [
             "تركيب",
-            "رتّب جملة: لا يلزمنا الدفع مقدمًا.",
+            "رتّب: يلزمنا مراجعة الاتفاق.",
             [
-              "صياغة غير صحيحة",
-              "ترتيب يحتاج تصحيحًا",
-              "تركيب آخر",
-              "We do not have to pay in advance."
+              "Incorrect order",
+              "Another order",
+              "Incomplete sentence",
+              "We have to check the agreement."
             ],
             3,
-            "التركيب: do not have to = ليس ضروريًا · must not = ممنوع — الفارق يغيّر المعنى: الفعل الاختياري يختلف عن الفعل الممنوع.",
+            "بعد Do أو Does نستخدم have to؛ وفي الجملة المثبتة نستخدم has to مع he وshe وit.",
             {
               "targets": [],
-              "rule": "permission",
+              "rule": "obligation",
               "mode": "tiles",
               "tiles": [
-                "in",
+                "the",
                 "to",
-                "not",
                 "We",
-                "do",
                 "have",
-                "pay",
-                "advance."
-              ]
+                "check",
+                "agreement."
+              ],
+              "revision": "story-focus-v1"
             }
           ]
         ],
         "outcomes": [
-          "تقارن التكلفة الكلية والدفعة الأولى.",
-          "تميّز بين الالتزام وعدم الضرورة والمنع."
+          "have to تعني «يلزم أن». يسأل سامي عمّا يلزمه دفعه قبل السكن. بعد Do أو Does نستخدم have."
         ],
         "wordTotal": 804
       },
@@ -1570,78 +1492,36 @@
           ]
         ],
         "grammar": {
-          "title": "Ask / Tell + شخص + To",
-          "explain": "ask + شخص + to + فعل تُستخدم لطلب فعل من شخص. tell تأتي بالطريقة نفسها عند توجيه الشخص إلى فعل شيء. للنفي نضع not قبل to.",
+          "title": "Ask Someone to Do Something",
+          "explain": "لتقول إن شخصًا طلب من آخر فعل شيء: ask ثم الشخص ثم to والفعل. في القصة، him هو الشخص المطلوب منه الفعل.",
           "examples": [
             [
-              "Noura asked Sami to bring ten people.",
-              "طلبت نورة من سامي إحضار عشرة أشخاص."
-            ],
-            [
-              "He told her not to promise a number.",
-              "طلب منها ألا تعد بعدد."
+              "Noura asked him to bring ten people.",
+              "طلبت منه نورة إحضار عشرة أشخاص."
             ]
           ],
           "blocks": [
             {
               "id": "requests",
-              "title": "Ask / Tell + شخص + To",
-              "form": "ask / tell + شخص + to + فعل · not to + فعل للنفي",
-              "meaning": "ask لطلب فعل، وtell لتوجيه الشخص إليه.",
-              "examples": [
-                [
-                  "She asked me to prepare the invitation.",
-                  "طلبت مني تجهيز الدعوة."
-                ],
-                [
-                  "He told us not to promise a number.",
-                  "طلب منا ألا نعد بعدد."
-                ]
-              ],
+              "form": "ask + someone + to + verb",
+              "meaning": "لتقول إن شخصًا طلب من آخر فعل شيء: ask ثم الشخص ثم to والفعل. في القصة، him هو الشخص المطلوب منه الفعل.",
               "error": "She asked me prepare it.",
               "fix": "She asked me to prepare it.",
-              "why": "نحتاج to قبل الفعل المطلوب.",
-              "labelEn": "Ask and Tell Someone to"
-            },
-            {
-              "id": "continuous",
-              "title": "المضارع المستمر",
-              "form": "am / is / are + فعل-ing",
-              "meaning": "ما يجري الآن أو في فترة مؤقتة حول الحاضر.",
+              "why": "التركيب هو ask ثم الشخص ثم to والفعل المطلوب.",
+              "title": "Ask Someone to Do Something",
+              "labelEn": "Ask Someone to Do Something",
               "examples": [
                 [
-                  "He is working an evening shift this week.",
-                  "يعمل هذا الأسبوع في وردية مسائية."
-                ],
-                [
-                  "They are preparing for a meeting.",
-                  "يستعدون لاجتماع."
+                  "Noura asked him to bring ten people.",
+                  "طلبت منه نورة إحضار عشرة أشخاص."
                 ]
               ],
-              "error": "He working this week.",
-              "fix": "He is working this week.",
-              "why": "تحتاج الصيغة إلى فعل be المناسب، لا ing وحدها.",
-              "labelEn": "Present Continuous"
-            },
-            {
-              "id": "wordform",
-              "title": "الصفة والاسم",
-              "form": "available: صفة · availability: اسم",
-              "meaning": "نغيّر تركيب الجملة بحسب الوظيفة التي تؤديها الكلمة.",
-              "examples": [
-                [
-                  "I am available on Thursday.",
-                  "أنا متاح يوم الخميس."
-                ],
-                [
-                  "Please confirm your availability.",
-                  "يرجى تأكيد أوقات توافرك."
-                ]
-              ],
-              "error": "Please send your available.",
-              "fix": "Please send your availability.",
-              "why": "بعد your هنا نحتاج اسمًا، وليس الصفة available.",
-              "labelEn": "Adjective or Noun?"
+              "fromStory": {
+                "quote": "Noura asked him to bring ten people.",
+                "translation": "طلبت منه نورة إحضار عشرة أشخاص.",
+                "paragraph": 7,
+                "page": 3
+              }
             }
           ]
         },
@@ -1649,78 +1529,74 @@
         "questions": [
           [
             "قواعد",
-            "They agreed ___ turns.",
+            "The manager asked me ___ the details.",
             [
-              "to take",
-              "take",
-              "taking to",
-              "taken"
+              "to confirm",
+              "confirm",
+              "confirming",
+              "confirmed"
             ],
             0,
-            "agree to + الفعل الأساسي.",
+            "التركيب هو ask ثم الشخص ثم to والفعل المطلوب.",
             {
-              "targets": [
-                "word:take turns"
-              ],
-              "rule": null,
-              "origin": 2
+              "targets": [],
+              "rule": "requests",
+              "revision": "story-focus-v1"
             }
           ],
           [
             "قواعد",
-            "She asked me ___ the meeting.",
+            "She asked us ___ the invitation.",
             [
-              "prepare for",
-              "to prepare for",
-              "preparing to",
-              "prepared for"
+              "prepare",
+              "to prepare",
+              "preparing",
+              "prepared"
             ],
             1,
-            "ask + شخص + to + فعل، وprepare for تعني يستعد لحدث.",
+            "التركيب هو ask ثم الشخص ثم to والفعل المطلوب.",
             {
-              "targets": [
-                "word:prepare"
-              ],
+              "targets": [],
               "rule": "requests",
-              "origin": 2
+              "revision": "story-focus-v1"
             }
           ],
           [
-            "قواعد",
-            "Do not rely ___ a promise without a date.",
+            "مفردات",
+            "Helping on Thursday is a ___ I can keep.",
             [
-              "at",
-              "to",
-              "on",
-              "by"
+              "receipt",
+              "income",
+              "commitment",
+              "landmark"
             ],
             2,
-            "التركيب الصحيح rely on.",
+            "شيء تتعهد به وتتحمل مسؤولية الوفاء به.",
             {
               "targets": [
-                "word:rely on"
+                "word:commitment"
               ],
-              "rule": "prepositions",
-              "origin": 2
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
-            "قواعد",
-            "He ___ on the evening shift this week.",
+            "مفردات",
+            "Our working hours change. Please confirm your ___ before we set the rota.",
             [
-              "working",
-              "work",
-              "are working",
-              "is working"
+              "income",
+              "approval",
+              "storage",
+              "availability"
             ],
             3,
-            "He is working: ترتيب صحيح للمضارع المستمر.",
+            "available صفة؛ availability اسم. في المواعيد: الأوقات المناسبة لك.",
             {
               "targets": [
-                "word:shift"
+                "word:availability"
               ],
-              "rule": "continuous",
-              "origin": 2
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -1942,7 +1818,7 @@
               "targets": [
                 "word:availability"
               ],
-              "rule": "wordform"
+              "rule": null
             }
           ],
           [
@@ -1985,15 +1861,15 @@
           ],
           [
             "تركيب",
-            "رتّب جملة: طلبت مني تأكيد أوقات توافري.",
+            "رتّب: طلبت مني تأكيد أوقات توافري.",
             [
               "She asked me to confirm my availability.",
-              "صياغة غير صحيحة",
-              "ترتيب يحتاج تصحيحًا",
-              "تركيب آخر"
+              "Incorrect order",
+              "Another order",
+              "Incomplete sentence"
             ],
             0,
-            "التركيب: ask / tell + شخص + to + فعل · not to + فعل للنفي — ask لطلب فعل، وtell لتوجيه الشخص إليه.",
+            "التركيب هو ask ثم الشخص ثم to والفعل المطلوب.",
             {
               "targets": [],
               "rule": "requests",
@@ -2006,40 +1882,41 @@
                 "asked",
                 "to",
                 "my"
-              ]
+              ],
+              "revision": "story-focus-v1"
             }
           ],
           [
             "تركيب",
-            "رتّب جملة: يعمل هذا الأسبوع في وردية مسائية.",
+            "رتّب: طلبت المديرة منا مراجعة التفاصيل.",
             [
-              "صياغة غير صحيحة",
-              "He is working an evening shift this week.",
-              "ترتيب يحتاج تصحيحًا",
-              "تركيب آخر"
+              "Incorrect order",
+              "The manager asked us to check the details.",
+              "Another order",
+              "Incomplete sentence"
             ],
             1,
-            "التركيب: am / is / are + فعل-ing — ما يجري الآن أو في فترة مؤقتة حول الحاضر.",
+            "التركيب هو ask ثم الشخص ثم to والفعل المطلوب.",
             {
               "targets": [],
-              "rule": "continuous",
+              "rule": "requests",
               "mode": "tiles",
               "tiles": [
-                "this",
-                "evening",
-                "working",
-                "He",
-                "is",
-                "an",
-                "shift",
-                "week."
-              ]
+                "the",
+                "to",
+                "asked",
+                "The",
+                "manager",
+                "us",
+                "check",
+                "details."
+              ],
+              "revision": "story-focus-v1"
             }
           ]
         ],
         "outcomes": [
-          "تحدد أوقات توافرك وتطلب مهمة من شخص.",
-          "تحوّل available إلى availability داخل جملة صحيحة."
+          "لتقول إن شخصًا طلب من آخر فعل شيء: ask ثم الشخص ثم to والفعل. في القصة، him هو الشخص المطلوب منه الفعل."
         ],
         "wordTotal": 797
       },
@@ -2259,78 +2136,36 @@
           ]
         ],
         "grammar": {
-          "title": "المضارع التام ونتيجته الحالية",
-          "explain": "have/has + التصريف الثالث يربط حدثًا سابقًا بحالته أو أثره الآن. في هذا السياق: I have checked the stock تعني أن التحقق تم ونتيجته متاحة الآن. أما وقت ماضٍ محدد مثل yesterday فيناسبه الماضي البسيط.",
+          "title": "Have Checked: Done and Relevant Now",
+          "explain": "في هذا الموقف، التحقق انتهى ونتيجته متاحة الآن. have هنا فعل مساعد، وليست بمعنى «لدي». checked هو التصريف الثالث من check.",
           "examples": [
             [
               "I have checked the stock.",
-              "تحققت من المخزون؛ هذه هي الحالة الآن."
-            ],
-            [
-              "I checked it yesterday.",
-              "تحققت منه أمس."
+              "تحققت من المخزون."
             ]
           ],
           "blocks": [
             {
               "id": "perfect",
-              "title": "المضارع التام",
-              "form": "I / you / we / they have + التصريف الثالث · he / she / it has + التصريف الثالث",
-              "meaning": "حدث تم وله صلة بالحالة الآن. have/has هنا فعل مساعد، لا تعني لديه.",
+              "form": "I / you / we / they + have + past participle\nhe / she / it + has + past participle",
+              "meaning": "في هذا الموقف، التحقق انتهى ونتيجته متاحة الآن. have هنا فعل مساعد، وليست بمعنى «لدي». checked هو التصريف الثالث من check.",
+              "error": "She have confirmed the date.",
+              "fix": "She has confirmed the date.",
+              "why": "نستخدم have أو has ثم التصريف الثالث؛ has مع he وshe وit، وhave مع بقية الضمائر.",
+              "title": "Have Checked: Done and Relevant Now",
+              "labelEn": "Have Checked: Done and Relevant Now",
               "examples": [
                 [
                   "I have checked the stock.",
-                  "تحققت من المخزون؛ النتيجة متاحة الآن."
-                ],
-                [
-                  "She hasn't confirmed the time yet.",
-                  "لم تؤكد الوقت حتى الآن."
+                  "تحققت من المخزون."
                 ]
               ],
-              "error": "She have confirmed the date.",
-              "fix": "She has confirmed the date.",
-              "why": "She تأخذ has. والتصريف الثالث من confirm هو confirmed.",
-              "labelEn": "Present Perfect"
-            },
-            {
-              "id": "past",
-              "title": "الماضي البسيط مع وقت منتهٍ",
-              "form": "فعل ماضٍ + yesterday / last week / وقت محدد منتهٍ",
-              "meaning": "عند تحديد زمن منتهٍ مثل yesterday نستخدم الماضي البسيط في هذه الأمثلة.",
-              "examples": [
-                [
-                  "I checked the order yesterday.",
-                  "راجعت الطلب أمس."
-                ],
-                [
-                  "We sent the details last week.",
-                  "أرسلنا التفاصيل الأسبوع الماضي."
-                ]
-              ],
-              "error": "I have checked it yesterday.",
-              "fix": "I checked it yesterday.",
-              "why": "yesterday وقت منتهٍ محدد، لذلك checked هنا.",
-              "labelEn": "Past Simple"
-            },
-            {
-              "id": "reply",
-              "title": "الفعل وحرف الجر",
-              "form": "reply to a message · confirm a date · contact someone",
-              "meaning": "كل فعل له تركيب؛ لا نضيف حرف جر واحدًا لجميع الأفعال.",
-              "examples": [
-                [
-                  "Please reply to my email.",
-                  "يرجى الرد على بريدي."
-                ],
-                [
-                  "Please contact the supplier.",
-                  "يرجى التواصل مع المورد."
-                ]
-              ],
-              "error": "Please reply my email.",
-              "fix": "Please reply to my email.",
-              "why": "reply تحتاج to قبل الرسالة؛ contact شخصًا مباشرة.",
-              "labelEn": "Verbs and Prepositions"
+              "fromStory": {
+                "quote": "I have checked the stock.",
+                "translation": "تحققت من المخزون.",
+                "paragraph": 5,
+                "page": 2
+              }
             }
           ]
         },
@@ -2338,7 +2173,7 @@
         "questions": [
           [
             "قواعد",
-            "The supplier ___ confirmed the delivery time.",
+            "The supplier ___ confirmed the time.",
             [
               "have",
               "is",
@@ -2346,68 +2181,66 @@
               "does"
             ],
             2,
-            "The supplier مفرد، والمضارع التام هنا has confirmed.",
+            "نستخدم have أو has ثم التصريف الثالث؛ has مع he وshe وit، وhave مع بقية الضمائر.",
+            {
+              "targets": [],
+              "rule": "perfect",
+              "revision": "story-focus-v1"
+            }
+          ],
+          [
+            "قواعد",
+            "I ___ checked the stock.",
+            [
+              "has",
+              "am",
+              "do",
+              "have"
+            ],
+            3,
+            "نستخدم have أو has ثم التصريف الثالث؛ has مع he وshe وit، وhave مع بقية الضمائر.",
+            {
+              "targets": [],
+              "rule": "perfect",
+              "revision": "story-focus-v1"
+            }
+          ],
+          [
+            "مفردات",
+            "The chairs are ready, but the van is busy. We still need a delivery ___.",
+            [
+              "slot",
+              "deposit",
+              "balance",
+              "fee"
+            ],
+            0,
+            "وقت أو نطاق زمني مخصص للتوصيل.",
+            {
+              "targets": [
+                "word:delivery slot"
+              ],
+              "rule": null,
+              "revision": "story-focus-v1"
+            }
+          ],
+          [
+            "مفردات",
+            "After checking the supplier's reply, please ___ the delivery time.",
+            [
+              "afford",
+              "confirm",
+              "blame",
+              "store"
+            ],
+            1,
+            "تثبيت المعلومة بعد التحقق، لا مجرد تكرار توقع.",
             {
               "targets": [
                 "word:confirm"
               ],
-              "rule": "perfect",
-              "origin": 3
-            }
-          ],
-          [
-            "قواعد",
-            "Please reply ___ my email before noon.",
-            [
-              "at",
-              "on",
-              "from",
-              "to"
-            ],
-            3,
-            "reply to a message/email.",
-            {
-              "targets": [
-                "word:reply"
-              ],
-              "rule": "reply",
-              "origin": 3
-            }
-          ],
-          [
-            "قواعد",
-            "The items ___ in stock today.",
-            [
-              "are",
-              "is",
-              "has",
-              "be"
-            ],
-            0,
-            "The items جمع، فنستخدم are.",
-            {
-              "targets": [
-                "word:in stock"
-              ],
               "rule": null,
-              "origin": 3
-            }
-          ],
-          [
-            "قواعد",
-            "Choose the correct sentence.",
-            [
-              "I have checked the details yesterday.",
-              "I checked the details yesterday.",
-              "I has checked the details yesterday.",
-              "I checking the details yesterday."
-            ],
-            1,
-            "مع وقت ماضٍ محدد مثل yesterday نستخدم الماضي البسيط.",
-            {
-              "targets": [],
-              "rule": "past",
-              "origin": 3
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -2562,8 +2395,8 @@
             }
           ],
           [
-            "قواعد",
-            "I will ___ to your message before noon.",
+            "مفردات",
+            "Please ___ to the customer's message before noon.",
             [
               "reply",
               "reach",
@@ -2571,10 +2404,13 @@
               "reduce"
             ],
             0,
-            "reply تحتاج to قبل الرسالة؛ contact شخصًا مباشرة.",
+            "reply to a message تعني يرد على رسالة.",
             {
-              "targets": [],
-              "rule": "reply"
+              "targets": [
+                "word:reply"
+              ],
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -2671,15 +2507,15 @@
           ],
           [
             "تركيب",
-            "رتّب جملة: أكدت المورّدة موعد التوصيل.",
+            "رتّب: أكدت المورّدة موعد التوصيل.",
             [
-              "صياغة غير صحيحة",
-              "ترتيب يحتاج تصحيحًا",
+              "Incorrect order",
+              "Another order",
               "The supplier has confirmed the delivery slot.",
-              "تركيب آخر"
+              "Incomplete sentence"
             ],
             2,
-            "التركيب: I / you / we / they have + التصريف الثالث · he / she / it has + التصريف الثالث — حدث تم وله صلة بالحالة الآن. have/has هنا فعل مساعد، لا تعني لديه.",
+            "نستخدم have أو has ثم التصريف الثالث؛ has مع he وshe وit، وhave مع بقية الضمائر.",
             {
               "targets": [],
               "rule": "perfect",
@@ -2692,37 +2528,38 @@
                 "supplier",
                 "confirmed",
                 "delivery"
-              ]
+              ],
+              "revision": "story-focus-v1"
             }
           ],
           [
             "تركيب",
-            "رتّب طلبًا: يرجى الرد على بريدي.",
+            "رتّب: تحققت من المخزون.",
             [
-              "صياغة غير صحيحة",
-              "ترتيب يحتاج تصحيحًا",
-              "تركيب آخر",
-              "Please reply to my email."
+              "Incorrect order",
+              "Another order",
+              "Incomplete sentence",
+              "I have checked the stock."
             ],
             3,
-            "التركيب: reply to a message · confirm a date · contact someone — كل فعل له تركيب؛ لا نضيف حرف جر واحدًا لجميع الأفعال.",
+            "نستخدم have أو has ثم التصريف الثالث؛ has مع he وshe وit، وhave مع بقية الضمائر.",
             {
               "targets": [],
-              "rule": "reply",
+              "rule": "perfect",
               "mode": "tiles",
               "tiles": [
-                "email.",
-                "to",
-                "Please",
-                "reply",
-                "my"
-              ]
+                "stock.",
+                "checked",
+                "I",
+                "have",
+                "the"
+              ],
+              "revision": "story-focus-v1"
             }
           ]
         ],
         "outcomes": [
-          "تصف حالة طلب وتطلب تأكيدًا مكتوبًا.",
-          "تميّز have/has المساعدة من معنى الامتلاك."
+          "في هذا الموقف، التحقق انتهى ونتيجته متاحة الآن. have هنا فعل مساعد، وليست بمعنى «لدي». checked هو التصريف الثالث من check."
         ],
         "wordTotal": 857
       },
@@ -2931,78 +2768,36 @@
           ]
         ],
         "grammar": {
-          "title": "الماضي المستمر: ما كان جاريًا وقت الحدث",
-          "explain": "was/were + فعل ينتهي بـ ing تصف نشاطًا كان جاريًا في وقت ماضٍ. يأتي معها الماضي البسيط للحدث الذي وقع خلاله. نستخدم was مع I/he/she/it وwere مع you/we/they.",
+          "title": "Was and Were + ing",
+          "explain": "نصف فعلًا كان جاريًا عندما وقع حدث آخر: محاولة الاتصال كانت جارية حين اتصل عماد.",
           "examples": [
             [
-              "He called while Imad was speaking to a colleague.",
-              "اتصل بينما كان عماد يتحدث مع زميل."
-            ],
-            [
-              "They were waiting when the message arrived.",
-              "كانوا ينتظرون عندما وصلت الرسالة."
+              "Imad called again while Sami was trying Murad's number.",
+              "اتصل عماد مرة أخرى بينما كان سامي يحاول الاتصال برقم مراد."
             ]
           ],
           "blocks": [
             {
               "id": "pastcontinuous",
-              "title": "الماضي المستمر",
-              "form": "I / he / she / it was + ing · you / we / they were + ing",
-              "meaning": "نشاط كان جاريًا عندما وقع حدث آخر.",
-              "examples": [
-                [
-                  "The driver was waiting when I called.",
-                  "كان السائق ينتظر عندما اتصلت."
-                ],
-                [
-                  "They were working while I checked the notes.",
-                  "كانوا يعملون بينما كنت أراجع الملاحظات."
-                ]
-              ],
+              "form": "I / he / she / it + was + verb-ing\nyou / we / they + were + verb-ing",
+              "meaning": "نصف فعلًا كان جاريًا عندما وقع حدث آخر: محاولة الاتصال كانت جارية حين اتصل عماد.",
               "error": "They was waiting.",
               "fix": "They were waiting.",
-              "why": "مع They نستخدم were.",
-              "labelEn": "Past Continuous"
-            },
-            {
-              "id": "prepositions",
-              "title": "تراكيب المتابعة والمكان",
-              "form": "check with someone · on the ground floor · at an entrance",
-              "meaning": "نثبت حرف الجر مع العبارة في سياق استعمالها.",
+              "why": "نستخدم was مع I وhe وshe وit، وwere مع you وwe وthey، ثم الفعل المنتهي بـ ing.",
+              "title": "Was and Were + ing",
+              "labelEn": "Was and Were + ing",
               "examples": [
                 [
-                  "I checked with my colleague.",
-                  "تحققت بالسؤال لدى زميلي."
-                ],
-                [
-                  "The room is on the ground floor.",
-                  "الغرفة في الطابق الأرضي."
+                  "Imad called again while Sami was trying Murad's number.",
+                  "اتصل عماد مرة أخرى بينما كان سامي يحاول الاتصال برقم مراد."
                 ]
               ],
-              "error": "The room is in the ground floor.",
-              "fix": "The room is on the ground floor.",
-              "why": "في هذا الاستعمال نقول on مع الطابق.",
-              "labelEn": "Useful Prepositions"
-            },
-            {
-              "id": "reschedule",
-              "title": "تغيير الموعد",
-              "form": "reschedule + حدث + for + الموعد الجديد",
-              "meaning": "تغيير الموعد مع بقاء الحدث؛ cancel تعني إلغاءه.",
-              "examples": [
-                [
-                  "Could we reschedule the meeting for Thursday?",
-                  "هل يمكن نقل الاجتماع إلى الخميس؟"
-                ],
-                [
-                  "Please give me an update on the delivery.",
-                  "يرجى إبلاغي بمستجدات التوصيل."
-                ]
-              ],
-              "error": "reschedule the meeting at Thursday",
-              "fix": "reschedule the meeting for Thursday",
-              "why": "نستخدم for قبل الموعد الجديد في هذا التركيب.",
-              "labelEn": "Rescheduling"
+              "fromStory": {
+                "quote": "Imad called again while Sami was trying Murad's number.",
+                "translation": "اتصل عماد مرة أخرى بينما كان سامي يحاول الاتصال برقم مراد.",
+                "paragraph": 3,
+                "page": 1
+              }
             }
           ]
         },
@@ -3010,19 +2805,19 @@
         "questions": [
           [
             "قواعد",
-            "While the driver ___, the customer called.",
+            "The driver ___ waiting when I called.",
             [
-              "was waiting",
-              "were waiting",
-              "is waited",
-              "has waiting"
+              "was",
+              "were",
+              "has",
+              "does"
             ],
             0,
-            "The driver مفرد: was waiting.",
+            "نستخدم was مع I وhe وshe وit، وwere مع you وwe وthey، ثم الفعل المنتهي بـ ing.",
             {
               "targets": [],
               "rule": "pastcontinuous",
-              "origin": 4
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -3035,49 +2830,49 @@
               "is"
             ],
             1,
-            "مع They في الماضي المستمر نستخدم were.",
+            "نستخدم was مع I وhe وshe وit، وwere مع you وwe وthey، ثم الفعل المنتهي بـ ing.",
             {
               "targets": [],
               "rule": "pastcontinuous",
-              "origin": 4
+              "revision": "story-focus-v1"
             }
           ],
           [
-            "قواعد",
-            "I will check ___ my colleague.",
+            "مفردات",
+            "The notice on the broken lift says ___.",
             [
-              "to",
-              "at",
-              "with",
-              "for"
+              "in stock",
+              "in advance",
+              "out of order",
+              "in return"
             ],
             2,
-            "check with someone: يتحقق بالسؤال لدى شخص.",
+            "تعبير عن جهاز أو مرفق لا يعمل، لا عن طلب شراء.",
             {
               "targets": [
-                "word:check with"
+                "word:out of order"
               ],
-              "rule": "prepositions",
-              "origin": 4
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
-            "قواعد",
-            "The course is ___ the ground floor.",
+            "مفردات",
+            "The driver is at the back, not reception. Meet him at the ___.",
             [
-              "in",
-              "at",
-              "by",
-              "on"
+              "notice period",
+              "bank balance",
+              "trial period",
+              "loading entrance"
             ],
             3,
-            "مع الطابق نستخدم on the ground floor.",
+            "المدخل المخصص لتحميل البضائع أو تنزيلها.",
             {
               "targets": [
-                "word:ground floor"
+                "word:loading entrance"
               ],
-              "rule": "prepositions",
-              "origin": 4
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -3267,19 +3062,22 @@
             }
           ],
           [
-            "قواعد",
-            "Tuesday no longer works. Could we ___ the meeting for Thursday?",
+            "مفردات",
+            "Monday no longer works, but both sides want to keep the meeting. We need to ___ it.",
             [
               "reschedule",
               "refund",
-              "store",
-              "reduce"
+              "afford",
+              "blame"
             ],
             0,
-            "نستخدم for قبل الموعد الجديد في هذا التركيب.",
+            "يغيّر الموعد؛ لا يعني إلغاء الحدث نهائيًا.",
             {
-              "targets": [],
-              "rule": "reschedule"
+              "targets": [
+                "word:reschedule"
+              ],
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -3339,15 +3137,15 @@
           ],
           [
             "تركيب",
-            "رتّب جملة: كانوا ينتظرون عندما اتصلت.",
+            "رتّب: كانوا ينتظرون عندما اتصلت.",
             [
               "They were waiting when I called.",
-              "صياغة غير صحيحة",
-              "ترتيب يحتاج تصحيحًا",
-              "تركيب آخر"
+              "Incorrect order",
+              "Another order",
+              "Incomplete sentence"
             ],
             0,
-            "التركيب: I / he / she / it was + ing · you / we / they were + ing — نشاط كان جاريًا عندما وقع حدث آخر.",
+            "نستخدم was مع I وhe وshe وit، وwere مع you وwe وthey، ثم الفعل المنتهي بـ ing.",
             {
               "targets": [],
               "rule": "pastcontinuous",
@@ -3359,39 +3157,40 @@
                 "were",
                 "when",
                 "called."
-              ]
+              ],
+              "revision": "story-focus-v1"
             }
           ],
           [
             "تركيب",
-            "رتّب طلبًا: هل يمكن نقل الاجتماع إلى الخميس؟",
+            "رتّب: كانت المديرة تتحدث عندما وصلت.",
             [
-              "صياغة غير صحيحة",
-              "Could we reschedule the meeting for Thursday?",
-              "ترتيب يحتاج تصحيحًا",
-              "تركيب آخر"
+              "Incorrect order",
+              "The manager was speaking when I arrived.",
+              "Another order",
+              "Incomplete sentence"
             ],
             1,
-            "التركيب: reschedule + حدث + for + الموعد الجديد — تغيير الموعد مع بقاء الحدث؛ cancel تعني إلغاءه.",
+            "نستخدم was مع I وhe وshe وit، وwere مع you وwe وthey، ثم الفعل المنتهي بـ ing.",
             {
               "targets": [],
-              "rule": "reschedule",
+              "rule": "pastcontinuous",
               "mode": "tiles",
               "tiles": [
-                "Thursday?",
-                "meeting",
-                "reschedule",
-                "Could",
-                "we",
-                "the",
-                "for"
-              ]
+                "arrived.",
+                "when",
+                "was",
+                "The",
+                "manager",
+                "speaking",
+                "I"
+              ],
+              "revision": "story-focus-v1"
             }
           ]
         ],
         "outcomes": [
-          "تصوغ تحديثًا وتطلب تغيير موعد.",
-          "تصف ما كان جاريًا حين وقع حدث آخر."
+          "نصف فعلًا كان جاريًا عندما وقع حدث آخر: محاولة الاتصال كانت جارية حين اتصل عماد."
         ],
         "wordTotal": 776
       },
@@ -3608,78 +3407,36 @@
           ]
         ],
         "grammar": {
-          "title": "If: احتمال ونتيجة مستقبلية",
-          "explain": "في هذا النمط نستخدم If + المضارع البسيط، ثم will + الفعل الأساسي. صياغة الشرط لا تثبت أن النتيجة ستتحقق؛ إنها تربطها بتحقق الشرط.",
+          "title": "Could + Verb: A Possible Option",
+          "explain": "في الخطة، could تعرض خيارًا ممكنًا. يأتي بعدها الفعل الأساسي دون to أو s؛ والخيار الممكن ليس وعدًا مؤكدًا.",
           "examples": [
             [
-              "If enough people book, the workshop will help pay the rent.",
-              "إذا حجز عدد كافٍ، ستساعد الورشة في دفع الإيجار."
-            ],
-            [
-              "If the times clash, we won't offer both activities.",
-              "إذا تعارضت الأوقات، فلن نقدم النشاطين معًا."
+              "Noura could also teach a paid workshop on repairing books.",
+              "كان بإمكان نورة أيضًا تقديم ورشة مدفوعة لترميم الكتب."
             ]
           ],
           "blocks": [
             {
-              "id": "condition",
-              "title": "الشرط والنتيجة",
-              "form": "If + مضارع بسيط, will / will not + فعل أساسي",
-              "meaning": "احتمال مستقبلي ترتبط نتيجته بتحقق الشرط.",
+              "id": "could",
+              "form": "could + base verb",
+              "meaning": "في الخطة، could تعرض خيارًا ممكنًا. يأتي بعدها الفعل الأساسي دون to أو s؛ والخيار الممكن ليس وعدًا مؤكدًا.",
+              "error": "We could to offer a workshop.",
+              "fix": "We could offer a workshop.",
+              "why": "بعد could يأتي الفعل الأساسي مباشرة: could offer.",
+              "title": "Could + Verb: A Possible Option",
+              "labelEn": "Could + Verb: A Possible Option",
               "examples": [
                 [
-                  "If enough people book, we will run the workshop.",
-                  "إذا حجز عدد كافٍ فسنقيم الورشة."
-                ],
-                [
-                  "If the times clash, we won't offer both sessions.",
-                  "إذا تعارض الموعدان فلن نقدم الجلستين معًا."
+                  "Noura could also teach a paid workshop on repairing books.",
+                  "كان بإمكان نورة أيضًا تقديم ورشة مدفوعة لترميم الكتب."
                 ]
               ],
-              "error": "If people will book, we will run it.",
-              "fix": "If people book, we will run it.",
-              "why": "في هذا النمط نضع المضارع البسيط بعد if.",
-              "labelEn": "If and Will"
-            },
-            {
-              "id": "nounadjective",
-              "title": "الصفة قبل الاسم",
-              "form": "limited hours · regular users · direct costs",
-              "meaning": "الصفة تصف الاسم. لا نستبدلها بالظرف المنتهي بـ ly في هذه المواضع.",
-              "examples": [
-                [
-                  "We have limited opening hours.",
-                  "لدينا ساعات فتح محدودة."
-                ],
-                [
-                  "We asked regular users for feedback.",
-                  "طلبنا ملاحظات المستخدمين المنتظمين."
-                ]
-              ],
-              "error": "We need regularly users.",
-              "fix": "We need regular users.",
-              "why": "نحتاج صفة تصف users، وهي regular.",
-              "labelEn": "Adjectives Before Nouns"
-            },
-            {
-              "id": "finance",
-              "title": "تركيب المقارنة المالية",
-              "form": "income − direct costs = contribution · income = all costs → break even",
-              "meaning": "حساب مبسّط في القصة: المساهمة بعد المواد ليست بالضرورة ربحًا؛ قد تبقى تكلفة المكان.",
-              "examples": [
-                [
-                  "The contribution helps cover the room fee.",
-                  "تساعد المساهمة في تغطية مقابل المكان."
-                ],
-                [
-                  "We break even when income covers all costs exactly.",
-                  "نتعادل عندما يغطي الدخل جميع التكاليف تمامًا."
-                ]
-              ],
-              "error": "Income minus materials is always profit.",
-              "fix": "Income minus materials may still have to cover other costs.",
-              "why": "لا نسمي المبلغ ربحًا قبل احتساب كل التكاليف المعنية.",
-              "labelEn": "Income, Costs and Contribution"
+              "fromStory": {
+                "quote": "Noura could also teach a paid workshop on repairing books.",
+                "translation": "كان بإمكان نورة أيضًا تقديم ورشة مدفوعة لترميم الكتب.",
+                "paragraph": 6,
+                "page": 3
+              }
             }
           ]
         },
@@ -3687,78 +3444,74 @@
         "questions": [
           [
             "قواعد",
-            "If enough people book, the workshop ___ ahead.",
+            "We could ___ an evening workshop.",
             [
-              "went",
-              "going",
-              "will go",
-              "has go"
+              "to offer",
+              "offers",
+              "offer",
+              "offering"
             ],
             2,
-            "If + مضارع، ثم will + الفعل الأساسي في النتيجة المستقبلية.",
+            "بعد could يأتي الفعل الأساسي مباشرة: could offer.",
             {
-              "targets": [
-                "word:go ahead"
-              ],
-              "rule": "condition",
-              "origin": 5
+              "targets": [],
+              "rule": "could",
+              "revision": "story-focus-v1"
             }
           ],
           [
             "قواعد",
-            "If the times clash, we ___ change the schedule.",
+            "The extra session ___ help cover the costs.",
             [
-              "are",
-              "were",
-              "have",
-              "will"
+              "is",
+              "has",
+              "does to",
+              "could"
             ],
             3,
-            "نتيجة مستقبلية: will change.",
+            "بعد could يأتي الفعل الأساسي مباشرة: could offer.",
             {
-              "targets": [
-                "word:clash"
-              ],
-              "rule": "condition",
-              "origin": 5
+              "targets": [],
+              "rule": "could",
+              "revision": "story-focus-v1"
             }
           ],
           [
-            "قواعد",
-            "We have ___ hours this week.",
+            "مفردات",
+            "Ten people booked evening places. These bookings are evidence of ___.",
             [
-              "limited",
-              "limit",
-              "limitation",
-              "limiting"
+              "demand",
+              "storage",
+              "refunds",
+              "expenses"
             ],
             0,
-            "limited صفة تصف hours.",
+            "هنا رغبة فعلية في استخدام الخدمة في وقت محدد، وليس إعجابًا عامًا بالفكرة.",
             {
               "targets": [
-                "word:limited"
+                "word:demand"
               ],
-              "rule": "nounadjective",
-              "origin": 5
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
-            "قواعد",
-            "Choose the correct sentence.",
+            "مفردات",
+            "Paper bought for the workshop is one of its ___.",
             [
-              "These two sessions clashes.",
-              "These two sessions clash.",
-              "These two sessions is clash.",
-              "These two sessions has clash."
+              "bookings",
+              "direct costs",
+              "delivery slots",
+              "notice periods"
             ],
             1,
-            "مع الجمع These sessions نستخدم clash دون s.",
+            "تكاليف ترتبط بالنشاط نفسه، كمواد الورشة.",
             {
               "targets": [
-                "word:clash"
+                "word:direct costs"
               ],
               "rule": null,
-              "origin": 5
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -3980,7 +3733,7 @@
               "targets": [
                 "word:break even"
               ],
-              "rule": "finance"
+              "rule": null
             }
           ],
           [
@@ -4023,60 +3776,58 @@
           ],
           [
             "تركيب",
-            "رتّب جملة: إذا حجز الناس فسنقيم الورشة.",
+            "رتّب: يمكننا تقديم ورشة.",
             [
-              "صياغة غير صحيحة",
-              "ترتيب يحتاج تصحيحًا",
-              "If people book, we will run the workshop.",
-              "تركيب آخر"
+              "Incorrect order",
+              "Another order",
+              "We could offer a workshop.",
+              "Incomplete sentence"
             ],
             2,
-            "التركيب: If + مضارع بسيط, will / will not + فعل أساسي — احتمال مستقبلي ترتبط نتيجته بتحقق الشرط.",
+            "بعد could يأتي الفعل الأساسي مباشرة: could offer.",
             {
               "targets": [],
-              "rule": "condition",
+              "rule": "could",
               "mode": "tiles",
               "tiles": [
-                "the",
-                "will",
-                "book,",
-                "If",
-                "people",
-                "we",
-                "run",
-                "workshop."
-              ]
+                "workshop.",
+                "offer",
+                "We",
+                "could",
+                "a"
+              ],
+              "revision": "story-focus-v1"
             }
           ],
           [
             "تركيب",
-            "رتّب جملة: طلبنا ملاحظات المستخدمين المنتظمين.",
+            "رتّب: يمكن للحجوزات الإضافية تغطية التكاليف.",
             [
-              "صياغة غير صحيحة",
-              "ترتيب يحتاج تصحيحًا",
-              "تركيب آخر",
-              "We asked regular users for feedback."
+              "Incorrect order",
+              "Another order",
+              "Incomplete sentence",
+              "Extra bookings could cover the costs."
             ],
             3,
-            "التركيب: limited hours · regular users · direct costs — الصفة تصف الاسم. لا نستبدلها بالظرف المنتهي بـ ly في هذه المواضع.",
+            "بعد could يأتي الفعل الأساسي مباشرة: could offer.",
             {
               "targets": [],
-              "rule": "nounadjective",
+              "rule": "could",
               "mode": "tiles",
               "tiles": [
-                "for",
-                "regular",
-                "We",
-                "asked",
-                "users",
-                "feedback."
-              ]
+                "the",
+                "could",
+                "Extra",
+                "bookings",
+                "cover",
+                "costs."
+              ],
+              "revision": "story-focus-v1"
             }
           ]
         ],
         "outcomes": [
-          "تطلب ملاحظات وتقرأ ميزانية مبسّطة.",
-          "تربط شرطًا بنتيجة، وتميّز المساهمة من الربح."
+          "في الخطة، could تعرض خيارًا ممكنًا. يأتي بعدها الفعل الأساسي دون to أو s؛ والخيار الممكن ليس وعدًا مؤكدًا."
         ],
         "wordTotal": 793
       },
@@ -4286,98 +4037,36 @@
           ]
         ],
         "grammar": {
-          "title": "Could: اقتراح أو إمكانية",
-          "explain": "could تُستخدم هنا لطرح إمكانية أو اقتراح بلغة مرنة. بعدها يأتي الفعل الأساسي. لا تعني أن الطرف الآخر وافق، ولذلك يحتاج المقترح إلى رد واضح.",
+          "title": "Reduced By or Reduced To?",
+          "explain": "في اتفاق القصة: by 200 تحدد مقدار التخفيض، وto 1,000 تحدد المقابل الجديد. القيمة السابقة كانت 1,200.",
           "examples": [
             [
-              "We could share the cleaning tasks.",
-              "يمكننا اقتسام مهام التنظيف."
-            ],
-            [
-              "Could we review the agreement after eight weeks?",
-              "هل يمكننا مراجعة الاتفاق بعد ثمانية أسابيع؟"
+              "reduced by two hundred, to one thousand",
+              "خُفّض بمقدار مئتين، ليصبح ألفًا."
             ]
           ],
           "blocks": [
             {
-              "id": "could",
-              "title": "الاقتراح والطلب بـ Could",
-              "form": "could + فعل أساسي",
-              "meaning": "صياغة مرنة لطلب أو اقتراح؛ تحتاج إلى جواب حتى تصبح اتفاقًا.",
-              "examples": [
-                [
-                  "Could we review the terms?",
-                  "هل يمكن مراجعة الشروط؟"
-                ],
-                [
-                  "We could share the cleaning tasks.",
-                  "يمكننا اقتسام مهام التنظيف."
-                ]
-              ],
-              "error": "We could to reduce the fee.",
-              "fix": "We could reduce the fee.",
-              "why": "بعد could يأتي الفعل الأساسي دون to.",
-              "labelEn": "Requests with Could"
-            },
-            {
-              "id": "infinitive",
-              "title": "Persuade / Offer",
-              "form": "persuade + شخص + to + فعل · offer to + فعل",
-              "meaning": "إقناع شخص بفعل شيء، أو عرض القيام بفعل.",
-              "examples": [
-                [
-                  "She persuaded him to read the proposal.",
-                  "أقنعته بقراءة المقترح."
-                ],
-                [
-                  "They offered to reduce the fee.",
-                  "عرضوا تخفيض المقابل."
-                ]
-              ],
-              "error": "She persuaded him read it.",
-              "fix": "She persuaded him to read it.",
-              "why": "نحتاج to بين الشخص والفعل.",
-              "labelEn": "Persuade and Offer"
-            },
-            {
               "id": "byto",
-              "title": "By / To في الأرقام",
-              "form": "reduce by = مقدار التخفيض · reduce to = القيمة النهائية",
-              "meaning": "من 1,200 إلى 1,000: التخفيض by 200، والقيمة الجديدة to 1,000.",
+              "form": "reduce by + the change\nreduce to + the new total",
+              "meaning": "في اتفاق القصة: by 200 تحدد مقدار التخفيض، وto 1,000 تحدد المقابل الجديد. القيمة السابقة كانت 1,200.",
+              "error": "From 1,200 to 1,000: reduced by 1,000.",
+              "fix": "Reduced by 200, to 1,000.",
+              "why": "by للمقدار الذي تغيّر؛ to للقيمة النهائية.",
+              "title": "Reduced By or Reduced To?",
+              "labelEn": "Reduced By or Reduced To?",
               "examples": [
                 [
-                  "They reduced the fee by 200.",
-                  "خفضوا المقابل بمقدار 200."
-                ],
-                [
-                  "They reduced the fee to 1,000.",
-                  "خفضوا المقابل إلى 1,000."
+                  "reduced by two hundred, to one thousand",
+                  "خُفّض بمقدار مئتين، ليصبح ألفًا."
                 ]
               ],
-              "error": "The fee fell by 1,000. (من 1,200 إلى 1,000)",
-              "fix": "The fee fell by 200, to 1,000.",
-              "why": "by تحدد الفرق، وto تحدد الناتج.",
-              "labelEn": "Reduce By or Reduce To?"
-            },
-            {
-              "id": "tags",
-              "title": "سؤال التأكيد",
-              "form": "We are…, aren’t we? · You have…, don’t you?",
-              "meaning": "عبارة قصيرة تطلب التأكيد. يتغير فعلها بحسب تركيب الجملة.",
-              "examples": [
-                [
-                  "We are doing the cleaning, aren't we?",
-                  "نحن نتولى التنظيف، أليس كذلك؟"
-                ],
-                [
-                  "You have an address, don't you?",
-                  "لديك عنوان، أليس كذلك؟"
-                ]
-              ],
-              "error": "We are doing the cleaning, don’t we?",
-              "fix": "We are doing the cleaning, aren't we?",
-              "why": "مع are نستخدم aren’t في سؤال التأكيد؛ المثال هنا موجب ثم سؤال منفي.",
-              "labelEn": "Checking with Tag Questions"
+              "fromStory": {
+                "quote": "reduced by two hundred, to one thousand",
+                "translation": "خُفّض بمقدار مئتين، ليصبح ألفًا.",
+                "paragraph": 9,
+                "page": 4
+              }
             }
           ]
         },
@@ -4385,78 +4074,74 @@
         "questions": [
           [
             "قواعد",
-            "We could ___ the opening hours.",
-            [
-              "review",
-              "to review",
-              "reviews",
-              "reviewing"
-            ],
-            0,
-            "بعد could يأتي الفعل الأساسي.",
-            {
-              "targets": [
-                "word:review"
-              ],
-              "rule": "could",
-              "origin": 6
-            }
-          ],
-          [
-            "قواعد",
-            "She persuaded him ___ the proposal.",
-            [
-              "read",
-              "to read",
-              "reading to",
-              "reads"
-            ],
-            1,
-            "persuade + شخص + to + فعل.",
-            {
-              "targets": [
-                "word:persuade"
-              ],
-              "rule": "infinitive",
-              "origin": 6
-            }
-          ],
-          [
-            "قواعد",
-            "They offered ___ reduce the fee.",
-            [
-              "for",
-              "at",
-              "to",
-              "by"
-            ],
-            2,
-            "offer to do something.",
-            {
-              "targets": [
-                "word:reduce"
-              ],
-              "rule": "infinitive",
-              "origin": 6
-            }
-          ],
-          [
-            "قواعد",
             "The fee fell from 1,200 to 1,000. It fell ___ 200.",
             [
+              "by",
               "to",
-              "on",
-              "with",
-              "by"
+              "at",
+              "with"
             ],
-            3,
-            "reduce/fall by يحدد مقدار الانخفاض، لا الرقم النهائي.",
+            0,
+            "by للمقدار الذي تغيّر؛ to للقيمة النهائية.",
+            {
+              "targets": [],
+              "rule": "byto",
+              "revision": "story-focus-v1"
+            }
+          ],
+          [
+            "قواعد",
+            "The fee fell from 1,200 to 1,000. It fell ___ 1,000.",
+            [
+              "by",
+              "to",
+              "at",
+              "with"
+            ],
+            1,
+            "by للمقدار الذي تغيّر؛ to للقيمة النهائية.",
+            {
+              "targets": [],
+              "rule": "byto",
+              "revision": "story-focus-v1"
+            }
+          ],
+          [
+            "مفردات",
+            "Before promising the team's help, get their ___.",
+            [
+              "receipt",
+              "advertisement",
+              "approval",
+              "balance"
+            ],
+            2,
+            "approve فعل، وapproval اسم؛ المقترح لا يصبح موافقًا عليه بمجرد إرساله.",
             {
               "targets": [
-                "word:reduce"
+                "word:approval"
               ],
-              "rule": "byto",
-              "origin": 6
+              "rule": null,
+              "revision": "story-focus-v1"
+            }
+          ],
+          [
+            "مفردات",
+            "A written plan with costs and dates is a ___.",
+            [
+              "refund",
+              "receipt",
+              "deadline",
+              "proposal"
+            ],
+            3,
+            "عرض منظم لما يُراد فعله، وكيف، وبأي مسؤوليات وموارد.",
+            {
+              "targets": [
+                "word:proposal"
+              ],
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -4703,57 +4388,61 @@
             }
           ],
           [
-            "قواعد",
-            "Complete: We are sharing the work, ___?",
+            "مفردات",
+            "Lower bookings could harm the plan. This is a ___ to prepare for.",
             [
-              "don't we",
-              "isn't it",
-              "hasn't she",
-              "aren't we"
+              "receipt",
+              "route",
+              "shift",
+              "risk"
             ],
             3,
-            "مع are نستخدم aren’t في سؤال التأكيد؛ المثال هنا موجب ثم سؤال منفي.",
+            "احتمال يؤثر سلبًا في الهدف؛ لا يعني أن الضرر وقع بالفعل.",
             {
-              "targets": [],
-              "rule": "tags"
+              "targets": [
+                "word:risk"
+              ],
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
             "تركيب",
-            "رتّب اقتراحًا: يمكننا مراجعة شروط الدفع.",
+            "رتّب: خفضوا المقابل بمقدار 200.",
             [
-              "We could review the payment terms.",
-              "صياغة غير صحيحة",
-              "ترتيب يحتاج تصحيحًا",
-              "تركيب آخر"
+              "They reduced the fee by 200.",
+              "Incorrect order",
+              "Another order",
+              "Incomplete sentence"
             ],
             0,
-            "التركيب: could + فعل أساسي — صياغة مرنة لطلب أو اقتراح؛ تحتاج إلى جواب حتى تصبح اتفاقًا.",
+            "by للمقدار الذي تغيّر؛ to للقيمة النهائية.",
             {
               "targets": [],
-              "rule": "could",
+              "rule": "byto",
               "mode": "tiles",
               "tiles": [
-                "payment",
-                "review",
-                "We",
-                "could",
+                "by",
                 "the",
-                "terms."
-              ]
+                "They",
+                "reduced",
+                "fee",
+                "200."
+              ],
+              "revision": "story-focus-v1"
             }
           ],
           [
             "تركيب",
-            "رتّب جملة: خفضوا المقابل إلى 1,000.",
+            "رتّب: خفضوا المقابل إلى 1,000.",
             [
-              "صياغة غير صحيحة",
+              "Incorrect order",
               "They reduced the fee to 1,000.",
-              "ترتيب يحتاج تصحيحًا",
-              "تركيب آخر"
+              "Another order",
+              "Incomplete sentence"
             ],
             1,
-            "التركيب: reduce by = مقدار التخفيض · reduce to = القيمة النهائية — من 1,200 إلى 1,000: التخفيض by 200، والقيمة الجديدة to 1,000.",
+            "by للمقدار الذي تغيّر؛ to للقيمة النهائية.",
             {
               "targets": [],
               "rule": "byto",
@@ -4765,13 +4454,13 @@
                 "reduced",
                 "fee",
                 "1,000."
-              ]
+              ],
+              "revision": "story-focus-v1"
             }
           ]
         ],
         "outcomes": [
-          "تقترح وتتفاوض وتطلب موافقة.",
-          "تفرق بين مقدار التخفيض والقيمة النهائية."
+          "في اتفاق القصة: by 200 تحدد مقدار التخفيض، وto 1,000 تحدد المقابل الجديد. القيمة السابقة كانت 1,200."
         ],
         "wordTotal": 776
       },
@@ -4983,82 +4672,36 @@
           ]
         ],
         "grammar": {
-          "title": "Will: وعد أو قرار يحتاج إلى حدود واضحة",
-          "explain": "will + الفعل الأساسي تستخدم للمستقبل وللوعد أو القرار في السياق. نستخدمها مع جميع الضمائر دون إضافة s. won’t هي صيغة النفي المختصرة لـ will not.",
+          "title": "Be Entitled to: Have a Right",
+          "explain": "التعبير يعني «يحق له». في القصة كان الاستحقاق بموجب شروط الإلغاء؛ to تأتي قبل الشيء المستحق، مثل a refund.",
           "examples": [
             [
-              "I will take this week’s task.",
-              "سأتولى مهمة هذا الأسبوع."
-            ],
-            [
-              "We will send a proposal, not a confirmed delivery promise.",
-              "سنرسل مقترحًا، وليس وعد توصيل مؤكدًا."
-            ],
-            [
-              "She won't confirm the date before checking.",
-              "لن تؤكد الموعد قبل التحقق."
+              "they were entitled to a refund",
+              "كان يحق لهم استرداد المبلغ."
             ]
           ],
           "blocks": [
             {
-              "id": "will",
-              "title": "Will / Won’t",
-              "form": "كل الضمائر + will / will not + فعل أساسي",
-              "meaning": "قرار أو وعد أو نتيجة مستقبلية بحسب السياق. نحدد المهمة والموعد.",
-              "examples": [
-                [
-                  "I will send the proposal by Friday.",
-                  "سأرسل المقترح بحلول الجمعة."
-                ],
-                [
-                  "She won't confirm before checking.",
-                  "لن تؤكد قبل التحقق."
-                ]
-              ],
-              "error": "She will sends the invoice.",
-              "fix": "She will send the invoice.",
-              "why": "لا نضيف s بعد will حتى مع she.",
-              "labelEn": "Will and Will Not"
-            },
-            {
               "id": "entitlement",
-              "title": "Be entitled to",
-              "form": "am / is / are entitled to + اسم",
-              "meaning": "التعبير عن الاستحقاق. في القصة يستند إلى شروط الحجز المحددة.",
-              "examples": [
-                [
-                  "They are entitled to a refund under these terms.",
-                  "يحق لهم استرداد المبلغ بموجب هذه الشروط."
-                ],
-                [
-                  "She is entitled to a refund.",
-                  "يحق لها استرداد المبلغ."
-                ]
-              ],
+              "form": "is / are entitled to + noun\nwas / were entitled to + noun",
+              "meaning": "التعبير يعني «يحق له». في القصة كان الاستحقاق بموجب شروط الإلغاء؛ to تأتي قبل الشيء المستحق، مثل a refund.",
               "error": "They entitled for a refund.",
               "fix": "They are entitled to a refund.",
-              "why": "نحتاج فعل be وحرف الجر to.",
-              "labelEn": "Be Entitled To"
-            },
-            {
-              "id": "documents",
-              "title": "Invoice / Receipt / Outstanding",
-              "form": "invoice → amount due · receipt → payment recorded · outstanding balance → unpaid amount",
-              "meaning": "نقرأ نوع المستند وحالة المبلغ بدل افتراض أن كل ورقة تعني السداد.",
+              "why": "نحتاج فعل be وحرف الجر to: are entitled to.",
+              "title": "Be Entitled to: Have a Right",
+              "labelEn": "Be Entitled to: Have a Right",
               "examples": [
                 [
-                  "The invoice shows 1,000 due.",
-                  "توضح الفاتورة مبلغًا مستحقًا قدره 1,000."
-                ],
-                [
-                  "After payment, the outstanding balance is zero.",
-                  "بعد السداد يصبح المتبقي غير المسدد صفرًا."
+                  "they were entitled to a refund",
+                  "كان يحق لهم استرداد المبلغ."
                 ]
               ],
-              "error": "An invoice always proves payment.",
-              "fix": "A receipt records payment.",
-              "why": "الفاتورة قد تصدر قبل الدفع؛ الإيصال هو إثبات الدفع هنا.",
-              "labelEn": "Invoice, Receipt and Balance"
+              "fromStory": {
+                "quote": "they were entitled to a refund",
+                "translation": "كان يحق لهم استرداد المبلغ.",
+                "paragraph": 0,
+                "page": 0
+              }
             }
           ]
         },
@@ -5066,78 +4709,74 @@
         "questions": [
           [
             "قواعد",
-            "She will ___ the receipt.",
+            "They are entitled ___ a refund under these terms.",
             [
-              "keeps",
-              "to keep",
-              "keep",
-              "keeping"
+              "for",
+              "at",
+              "to",
+              "on"
             ],
             2,
-            "بعد will يأتي keep بصيغته الأساسية.",
+            "نحتاج فعل be وحرف الجر to: are entitled to.",
+            {
+              "targets": [],
+              "rule": "entitlement",
+              "revision": "story-focus-v1"
+            }
+          ],
+          [
+            "قواعد",
+            "She ___ entitled to a refund under these terms.",
+            [
+              "are",
+              "have",
+              "do",
+              "is"
+            ],
+            3,
+            "نحتاج فعل be وحرف الجر to: are entitled to.",
+            {
+              "targets": [],
+              "rule": "entitlement",
+              "revision": "story-focus-v1"
+            }
+          ],
+          [
+            "مفردات",
+            "Payment has been made. Keep the ___.",
+            [
+              "receipt",
+              "unpaid invoice",
+              "proposal",
+              "rota"
+            ],
+            0,
+            "مستند يثبت الدفع؛ يختلف عن طلب الدفع.",
             {
               "targets": [
                 "word:receipt"
               ],
-              "rule": "will",
-              "origin": 7
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
-            "قواعد",
-            "They are entitled ___ a refund under these terms.",
+            "مفردات",
+            "Some money is still unpaid. It is the ___ balance.",
             [
-              "on",
-              "at",
-              "by",
-              "to"
-            ],
-            3,
-            "entitled to + اسم: له حق في شيء.",
-            {
-              "targets": [
-                "word:entitled to"
-              ],
-              "rule": "entitlement",
-              "origin": 7
-            }
-          ],
-          [
-            "قواعد",
-            "The workshop ___ ahead yesterday.",
-            [
-              "went",
-              "go",
-              "has go",
-              "going"
-            ],
-            0,
-            "yesterday وقت ماضٍ محدد، وماضي go هو went.",
-            {
-              "targets": [
-                "word:go ahead"
-              ],
-              "rule": "past",
-              "origin": 7
-            }
-          ],
-          [
-            "قواعد",
-            "We have ___ the booking.",
-            [
-              "cancel",
-              "cancelled",
-              "cancelling",
-              "cancels"
+              "refundable",
+              "outstanding",
+              "regular",
+              "available"
             ],
             1,
-            "المضارع التام: have + التصريف الثالث.",
+            "في outstanding balance: المتبقي للسداد؛ وللكلمة معنى آخر في سياقات أخرى هو ممتاز.",
             {
               "targets": [
-                "word:cancel"
+                "word:outstanding"
               ],
-              "rule": "perfect",
-              "origin": 7
+              "rule": null,
+              "revision": "story-focus-v1"
             }
           ],
           [
@@ -5341,7 +4980,7 @@
               "targets": [
                 "word:invoice"
               ],
-              "rule": "documents"
+              "rule": null
             }
           ],
           [
@@ -5402,41 +5041,15 @@
           ],
           [
             "تركيب",
-            "رتّب وعدًا محددًا: سأرسل الفاتورة بحلول الجمعة.",
+            "رتّب: يحق لهم استرداد المبلغ.",
             [
-              "صياغة غير صحيحة",
-              "ترتيب يحتاج تصحيحًا",
-              "I will send the invoice by Friday.",
-              "تركيب آخر"
+              "Incorrect order",
+              "Another order",
+              "They are entitled to a refund.",
+              "Incomplete sentence"
             ],
             2,
-            "التركيب: كل الضمائر + will / will not + فعل أساسي — قرار أو وعد أو نتيجة مستقبلية بحسب السياق. نحدد المهمة والموعد.",
-            {
-              "targets": [],
-              "rule": "will",
-              "mode": "tiles",
-              "tiles": [
-                "Friday.",
-                "invoice",
-                "send",
-                "I",
-                "will",
-                "the",
-                "by"
-              ]
-            }
-          ],
-          [
-            "تركيب",
-            "رتّب جملة: يحق لهم استرداد المبلغ.",
-            [
-              "صياغة غير صحيحة",
-              "ترتيب يحتاج تصحيحًا",
-              "تركيب آخر",
-              "They are entitled to a refund."
-            ],
-            3,
-            "التركيب: am / is / are entitled to + اسم — التعبير عن الاستحقاق. في القصة يستند إلى شروط الحجز المحددة.",
+            "نحتاج فعل be وحرف الجر to: are entitled to.",
             {
               "targets": [],
               "rule": "entitlement",
@@ -5448,13 +5061,39 @@
                 "are",
                 "to",
                 "refund."
-              ]
+              ],
+              "revision": "story-focus-v1"
+            }
+          ],
+          [
+            "تركيب",
+            "رتّب: يحق لها استرداد المبلغ.",
+            [
+              "Incorrect order",
+              "Another order",
+              "Incomplete sentence",
+              "She is entitled to a refund."
+            ],
+            3,
+            "نحتاج فعل be وحرف الجر to: are entitled to.",
+            {
+              "targets": [],
+              "rule": "entitlement",
+              "mode": "tiles",
+              "tiles": [
+                "a",
+                "entitled",
+                "She",
+                "is",
+                "to",
+                "refund."
+              ],
+              "revision": "story-focus-v1"
             }
           ]
         ],
         "outcomes": [
-          "تحدد التزامًا وموعدًا واستحقاقًا.",
-          "تفرق بين الفاتورة والإيصال والمبلغ غير المسدد."
+          "التعبير يعني «يحق له». في القصة كان الاستحقاق بموجب شروط الإلغاء؛ to تأتي قبل الشيء المستحق، مثل a refund."
         ],
         "wordTotal": 810
       }
@@ -5484,43 +5123,1451 @@
         ]
       ],
       "note": "A Place to Begin قصة أصلية تدور في الرياض. المستوى الثاني مرجع للتدرّج، وليس اعتمادًا من أكسفورد أو مطابقة مدققة لقائمتها المعجمية. London وLove Story غير مضافين.",
+      "assessmentRevision": "story-focus-v1",
+      "grammarFocusCount": 8,
       "storyWords": 6396,
       "focalTerms": 96,
       "exercises": 192
     },
-    "place": "Riyadh"
+    "place": "Riyadh",
+    "previousQuestions": {
+      "c0q0": [
+        "قواعد",
+        "You can ___ the office on foot.",
+        [
+          "reach",
+          "reaches",
+          "to reach",
+          "reaching"
+        ],
+        0,
+        "بعد can يأتي الفعل الأساسي: reach.",
+        {
+          "targets": [
+            "word:reach"
+          ],
+          "rule": "can",
+          "origin": 0
+        }
+      ],
+      "c0q1": [
+        "قواعد",
+        "This route is ___ than the other one.",
+        [
+          "shortest",
+          "shorter",
+          "short",
+          "more shorter"
+        ],
+        1,
+        "للمقارنة بين مسارين نستخدم shorter than.",
+        {
+          "targets": [],
+          "rule": "comparison",
+          "origin": 0
+        }
+      ],
+      "c0q2": [
+        "قواعد",
+        "The station ___ two main entrances.",
+        [
+          "have",
+          "are",
+          "has",
+          "having"
+        ],
+        2,
+        "The station مفرد، لذلك has عند التعبير عن امتلاك أو وجود شيء فيه.",
+        {
+          "targets": [],
+          "rule": "have",
+          "origin": 0
+        }
+      ],
+      "c0q3": [
+        "قواعد",
+        "I am ___ for the correct platform.",
+        [
+          "look",
+          "looks",
+          "looked",
+          "looking"
+        ],
+        3,
+        "am + فعل ينتهي بـ ing: am looking.",
+        {
+          "targets": [],
+          "rule": "continuous",
+          "origin": 0
+        }
+      ],
+      "c0q18": [
+        "تركيب",
+        "رتّب جملة: للمكتب مدخلان.",
+        [
+          "The office has two entrances.",
+          "صياغة غير صحيحة",
+          "ترتيب يحتاج تصحيحًا",
+          "تركيب آخر"
+        ],
+        0,
+        "التركيب: I / you / we / they + have · he / she / it + has — للتعبير عن امتلاك شيء أو وجوده لدى شخص أو مكان.",
+        {
+          "targets": [],
+          "rule": "have",
+          "mode": "tiles",
+          "tiles": [
+            "entrances.",
+            "has",
+            "The",
+            "office",
+            "two"
+          ]
+        }
+      ],
+      "c0q19": [
+        "تركيب",
+        "رتّب جملة: يمكنك الوصول إلى المحطة مشيًا.",
+        [
+          "صياغة غير صحيحة",
+          "You can reach the station on foot.",
+          "ترتيب يحتاج تصحيحًا",
+          "تركيب آخر"
+        ],
+        1,
+        "التركيب: فاعل + can / cannot + فعل أساسي — تأتي صيغة الفعل نفسها مع جميع الضمائر بعد can.",
+        {
+          "targets": [],
+          "rule": "can",
+          "mode": "tiles",
+          "tiles": [
+            "foot.",
+            "station",
+            "reach",
+            "You",
+            "can",
+            "the",
+            "on"
+          ]
+        }
+      ],
+      "c0q9": [
+        "تعبيرات",
+        "Correct the sentence: “We can reaches the station.”",
+        [
+          "We can reaching the station.",
+          "We can reach the station.",
+          "We can to reach the station.",
+          "We can reached the station."
+        ],
+        1,
+        "لا نضيف s أو to إلى الفعل بعد can.",
+        {
+          "targets": [],
+          "rule": null,
+          "origin": 0
+        }
+      ],
+      "c0q17": [
+        "قواعد",
+        "Choose the correct question.",
+        [
+          "Does the office has two entrances?",
+          "Do the office has two entrances?",
+          "Does the office having two entrances?",
+          "Does the office have two entrances?"
+        ],
+        3,
+        "The station مفرد ويقابله it، لذلك has.",
+        {
+          "targets": [],
+          "rule": "have"
+        }
+      ],
+      "c1q0": [
+        "قواعد",
+        "Do I ___ to pay the whole amount today?",
+        [
+          "has",
+          "having",
+          "have",
+          "had"
+        ],
+        2,
+        "السؤال: Do I have to…?",
+        {
+          "targets": [],
+          "rule": "obligation",
+          "origin": 1
+        }
+      ],
+      "c1q1": [
+        "قواعد",
+        "The tenant ___ to give notice before leaving.",
+        [
+          "have",
+          "having",
+          "are",
+          "has"
+        ],
+        3,
+        "مع المفرد The tenant نستخدم has to.",
+        {
+          "targets": [],
+          "rule": "obligation",
+          "origin": 1
+        }
+      ],
+      "c1q2": [
+        "قواعد",
+        "I cannot ___ this room at that price.",
+        [
+          "afford",
+          "affords",
+          "affording",
+          "to afford"
+        ],
+        0,
+        "بعد cannot يأتي afford دون to.",
+        {
+          "targets": [
+            "word:afford"
+          ],
+          "rule": "afford",
+          "origin": 1
+        }
+      ],
+      "c1q3": [
+        "قواعد",
+        "Choose the correct phrase.",
+        [
+          "a copy for the agreement",
+          "a copy of the agreement",
+          "a copy to the agreement",
+          "a copy at the agreement"
+        ],
+        1,
+        "نقول a copy of something.",
+        {
+          "targets": [
+            "word:agreement"
+          ],
+          "rule": "prepositions",
+          "origin": 1
+        }
+      ],
+      "c1q18": [
+        "تركيب",
+        "رتّب سؤالًا: هل يلزمها الدفع اليوم؟",
+        [
+          "صياغة غير صحيحة",
+          "ترتيب يحتاج تصحيحًا",
+          "Does she have to pay today?",
+          "تركيب آخر"
+        ],
+        2,
+        "التركيب: I / you / we / they have to · he / she / it has to + فعل — التزام أو ضرورة في الموقف. يعود has إلى have بعد does.",
+        {
+          "targets": [],
+          "rule": "obligation",
+          "mode": "tiles",
+          "tiles": [
+            "pay",
+            "have",
+            "Does",
+            "she",
+            "to",
+            "today?"
+          ]
+        }
+      ],
+      "c1q19": [
+        "تركيب",
+        "رتّب جملة: لا يلزمنا الدفع مقدمًا.",
+        [
+          "صياغة غير صحيحة",
+          "ترتيب يحتاج تصحيحًا",
+          "تركيب آخر",
+          "We do not have to pay in advance."
+        ],
+        3,
+        "التركيب: do not have to = ليس ضروريًا · must not = ممنوع — الفارق يغيّر المعنى: الفعل الاختياري يختلف عن الفعل الممنوع.",
+        {
+          "targets": [],
+          "rule": "permission",
+          "mode": "tiles",
+          "tiles": [
+            "in",
+            "to",
+            "not",
+            "We",
+            "do",
+            "have",
+            "pay",
+            "advance."
+          ]
+        }
+      ],
+      "c1q11": [
+        "قواعد",
+        "We cannot ___ to pay the full amount today.",
+        [
+          "confirm",
+          "reach",
+          "follow",
+          "afford"
+        ],
+        3,
+        "بعد cannot يأتي afford مباشرة؛ to قد تأتي بعدها إذا تبعها فعل آخر.",
+        {
+          "targets": [],
+          "rule": "afford"
+        }
+      ],
+      "c1q16": [
+        "قواعد",
+        "Paying today is optional. Choose the accurate sentence.",
+        [
+          "You don't have to pay today.",
+          "You must not pay today.",
+          "You have to pay today.",
+          "You cannot pay today."
+        ],
+        0,
+        "must not تفيد المنع، لا مجرد عدم الضرورة.",
+        {
+          "targets": [],
+          "rule": "permission"
+        }
+      ],
+      "c1q9": [
+        "تعبيرات",
+        "Choose the correct request.",
+        [
+          "Could I has a copy of the agreement?",
+          "Could I having a copy of the agreement?",
+          "Could I had a copy of the agreement?",
+          "Could I have a copy of the agreement?"
+        ],
+        3,
+        "بعد could يأتي have بصيغته الأساسية.",
+        {
+          "targets": [
+            "word:agreement"
+          ],
+          "rule": null,
+          "origin": 1
+        }
+      ],
+      "c2q0": [
+        "قواعد",
+        "They agreed ___ turns.",
+        [
+          "to take",
+          "take",
+          "taking to",
+          "taken"
+        ],
+        0,
+        "agree to + الفعل الأساسي.",
+        {
+          "targets": [
+            "word:take turns"
+          ],
+          "rule": null,
+          "origin": 2
+        }
+      ],
+      "c2q1": [
+        "قواعد",
+        "She asked me ___ the meeting.",
+        [
+          "prepare for",
+          "to prepare for",
+          "preparing to",
+          "prepared for"
+        ],
+        1,
+        "ask + شخص + to + فعل، وprepare for تعني يستعد لحدث.",
+        {
+          "targets": [
+            "word:prepare"
+          ],
+          "rule": "requests",
+          "origin": 2
+        }
+      ],
+      "c2q2": [
+        "قواعد",
+        "Do not rely ___ a promise without a date.",
+        [
+          "at",
+          "to",
+          "on",
+          "by"
+        ],
+        2,
+        "التركيب الصحيح rely on.",
+        {
+          "targets": [
+            "word:rely on"
+          ],
+          "rule": "prepositions",
+          "origin": 2
+        }
+      ],
+      "c2q3": [
+        "قواعد",
+        "He ___ on the evening shift this week.",
+        [
+          "working",
+          "work",
+          "are working",
+          "is working"
+        ],
+        3,
+        "He is working: ترتيب صحيح للمضارع المستمر.",
+        {
+          "targets": [
+            "word:shift"
+          ],
+          "rule": "continuous",
+          "origin": 2
+        }
+      ],
+      "c2q18": [
+        "تركيب",
+        "رتّب جملة: طلبت مني تأكيد أوقات توافري.",
+        [
+          "She asked me to confirm my availability.",
+          "صياغة غير صحيحة",
+          "ترتيب يحتاج تصحيحًا",
+          "تركيب آخر"
+        ],
+        0,
+        "التركيب: ask / tell + شخص + to + فعل · not to + فعل للنفي — ask لطلب فعل، وtell لتوجيه الشخص إليه.",
+        {
+          "targets": [],
+          "rule": "requests",
+          "mode": "tiles",
+          "tiles": [
+            "availability.",
+            "confirm",
+            "me",
+            "She",
+            "asked",
+            "to",
+            "my"
+          ]
+        }
+      ],
+      "c2q19": [
+        "تركيب",
+        "رتّب جملة: يعمل هذا الأسبوع في وردية مسائية.",
+        [
+          "صياغة غير صحيحة",
+          "He is working an evening shift this week.",
+          "ترتيب يحتاج تصحيحًا",
+          "تركيب آخر"
+        ],
+        1,
+        "التركيب: am / is / are + فعل-ing — ما يجري الآن أو في فترة مؤقتة حول الحاضر.",
+        {
+          "targets": [],
+          "rule": "continuous",
+          "mode": "tiles",
+          "tiles": [
+            "this",
+            "evening",
+            "working",
+            "He",
+            "is",
+            "an",
+            "shift",
+            "week."
+          ]
+        }
+      ],
+      "c3q0": [
+        "قواعد",
+        "The supplier ___ confirmed the delivery time.",
+        [
+          "have",
+          "is",
+          "has",
+          "does"
+        ],
+        2,
+        "The supplier مفرد، والمضارع التام هنا has confirmed.",
+        {
+          "targets": [
+            "word:confirm"
+          ],
+          "rule": "perfect",
+          "origin": 3
+        }
+      ],
+      "c3q1": [
+        "قواعد",
+        "Please reply ___ my email before noon.",
+        [
+          "at",
+          "on",
+          "from",
+          "to"
+        ],
+        3,
+        "reply to a message/email.",
+        {
+          "targets": [
+            "word:reply"
+          ],
+          "rule": "reply",
+          "origin": 3
+        }
+      ],
+      "c3q2": [
+        "قواعد",
+        "The items ___ in stock today.",
+        [
+          "are",
+          "is",
+          "has",
+          "be"
+        ],
+        0,
+        "The items جمع، فنستخدم are.",
+        {
+          "targets": [
+            "word:in stock"
+          ],
+          "rule": null,
+          "origin": 3
+        }
+      ],
+      "c3q3": [
+        "قواعد",
+        "Choose the correct sentence.",
+        [
+          "I have checked the details yesterday.",
+          "I checked the details yesterday.",
+          "I has checked the details yesterday.",
+          "I checking the details yesterday."
+        ],
+        1,
+        "مع وقت ماضٍ محدد مثل yesterday نستخدم الماضي البسيط.",
+        {
+          "targets": [],
+          "rule": "past",
+          "origin": 3
+        }
+      ],
+      "c3q18": [
+        "تركيب",
+        "رتّب جملة: أكدت المورّدة موعد التوصيل.",
+        [
+          "صياغة غير صحيحة",
+          "ترتيب يحتاج تصحيحًا",
+          "The supplier has confirmed the delivery slot.",
+          "تركيب آخر"
+        ],
+        2,
+        "التركيب: I / you / we / they have + التصريف الثالث · he / she / it has + التصريف الثالث — حدث تم وله صلة بالحالة الآن. have/has هنا فعل مساعد، لا تعني لديه.",
+        {
+          "targets": [],
+          "rule": "perfect",
+          "mode": "tiles",
+          "tiles": [
+            "slot.",
+            "the",
+            "has",
+            "The",
+            "supplier",
+            "confirmed",
+            "delivery"
+          ]
+        }
+      ],
+      "c3q19": [
+        "تركيب",
+        "رتّب طلبًا: يرجى الرد على بريدي.",
+        [
+          "صياغة غير صحيحة",
+          "ترتيب يحتاج تصحيحًا",
+          "تركيب آخر",
+          "Please reply to my email."
+        ],
+        3,
+        "التركيب: reply to a message · confirm a date · contact someone — كل فعل له تركيب؛ لا نضيف حرف جر واحدًا لجميع الأفعال.",
+        {
+          "targets": [],
+          "rule": "reply",
+          "mode": "tiles",
+          "tiles": [
+            "email.",
+            "to",
+            "Please",
+            "reply",
+            "my"
+          ]
+        }
+      ],
+      "c3q12": [
+        "قواعد",
+        "I will ___ to your message before noon.",
+        [
+          "reply",
+          "reach",
+          "afford",
+          "reduce"
+        ],
+        0,
+        "reply تحتاج to قبل الرسالة؛ contact شخصًا مباشرة.",
+        {
+          "targets": [],
+          "rule": "reply"
+        }
+      ],
+      "c4q0": [
+        "قواعد",
+        "While the driver ___, the customer called.",
+        [
+          "was waiting",
+          "were waiting",
+          "is waited",
+          "has waiting"
+        ],
+        0,
+        "The driver مفرد: was waiting.",
+        {
+          "targets": [],
+          "rule": "pastcontinuous",
+          "origin": 4
+        }
+      ],
+      "c4q1": [
+        "قواعد",
+        "They ___ waiting when the message arrived.",
+        [
+          "was",
+          "were",
+          "have",
+          "is"
+        ],
+        1,
+        "مع They في الماضي المستمر نستخدم were.",
+        {
+          "targets": [],
+          "rule": "pastcontinuous",
+          "origin": 4
+        }
+      ],
+      "c4q2": [
+        "قواعد",
+        "I will check ___ my colleague.",
+        [
+          "to",
+          "at",
+          "with",
+          "for"
+        ],
+        2,
+        "check with someone: يتحقق بالسؤال لدى شخص.",
+        {
+          "targets": [
+            "word:check with"
+          ],
+          "rule": "prepositions",
+          "origin": 4
+        }
+      ],
+      "c4q3": [
+        "قواعد",
+        "The course is ___ the ground floor.",
+        [
+          "in",
+          "at",
+          "by",
+          "on"
+        ],
+        3,
+        "مع الطابق نستخدم on the ground floor.",
+        {
+          "targets": [
+            "word:ground floor"
+          ],
+          "rule": "prepositions",
+          "origin": 4
+        }
+      ],
+      "c4q18": [
+        "تركيب",
+        "رتّب جملة: كانوا ينتظرون عندما اتصلت.",
+        [
+          "They were waiting when I called.",
+          "صياغة غير صحيحة",
+          "ترتيب يحتاج تصحيحًا",
+          "تركيب آخر"
+        ],
+        0,
+        "التركيب: I / he / she / it was + ing · you / we / they were + ing — نشاط كان جاريًا عندما وقع حدث آخر.",
+        {
+          "targets": [],
+          "rule": "pastcontinuous",
+          "mode": "tiles",
+          "tiles": [
+            "I",
+            "waiting",
+            "They",
+            "were",
+            "when",
+            "called."
+          ]
+        }
+      ],
+      "c4q19": [
+        "تركيب",
+        "رتّب طلبًا: هل يمكن نقل الاجتماع إلى الخميس؟",
+        [
+          "صياغة غير صحيحة",
+          "Could we reschedule the meeting for Thursday?",
+          "ترتيب يحتاج تصحيحًا",
+          "تركيب آخر"
+        ],
+        1,
+        "التركيب: reschedule + حدث + for + الموعد الجديد — تغيير الموعد مع بقاء الحدث؛ cancel تعني إلغاءه.",
+        {
+          "targets": [],
+          "rule": "reschedule",
+          "mode": "tiles",
+          "tiles": [
+            "Thursday?",
+            "meeting",
+            "reschedule",
+            "Could",
+            "we",
+            "the",
+            "for"
+          ]
+        }
+      ],
+      "c4q14": [
+        "قواعد",
+        "Tuesday no longer works. Could we ___ the meeting for Thursday?",
+        [
+          "reschedule",
+          "refund",
+          "store",
+          "reduce"
+        ],
+        0,
+        "نستخدم for قبل الموعد الجديد في هذا التركيب.",
+        {
+          "targets": [],
+          "rule": "reschedule"
+        }
+      ],
+      "c5q0": [
+        "قواعد",
+        "If enough people book, the workshop ___ ahead.",
+        [
+          "went",
+          "going",
+          "will go",
+          "has go"
+        ],
+        2,
+        "If + مضارع، ثم will + الفعل الأساسي في النتيجة المستقبلية.",
+        {
+          "targets": [
+            "word:go ahead"
+          ],
+          "rule": "condition",
+          "origin": 5
+        }
+      ],
+      "c5q1": [
+        "قواعد",
+        "If the times clash, we ___ change the schedule.",
+        [
+          "are",
+          "were",
+          "have",
+          "will"
+        ],
+        3,
+        "نتيجة مستقبلية: will change.",
+        {
+          "targets": [
+            "word:clash"
+          ],
+          "rule": "condition",
+          "origin": 5
+        }
+      ],
+      "c5q2": [
+        "قواعد",
+        "We have ___ hours this week.",
+        [
+          "limited",
+          "limit",
+          "limitation",
+          "limiting"
+        ],
+        0,
+        "limited صفة تصف hours.",
+        {
+          "targets": [
+            "word:limited"
+          ],
+          "rule": "nounadjective",
+          "origin": 5
+        }
+      ],
+      "c5q3": [
+        "قواعد",
+        "Choose the correct sentence.",
+        [
+          "These two sessions clashes.",
+          "These two sessions clash.",
+          "These two sessions is clash.",
+          "These two sessions has clash."
+        ],
+        1,
+        "مع الجمع These sessions نستخدم clash دون s.",
+        {
+          "targets": [
+            "word:clash"
+          ],
+          "rule": null,
+          "origin": 5
+        }
+      ],
+      "c5q18": [
+        "تركيب",
+        "رتّب جملة: إذا حجز الناس فسنقيم الورشة.",
+        [
+          "صياغة غير صحيحة",
+          "ترتيب يحتاج تصحيحًا",
+          "If people book, we will run the workshop.",
+          "تركيب آخر"
+        ],
+        2,
+        "التركيب: If + مضارع بسيط, will / will not + فعل أساسي — احتمال مستقبلي ترتبط نتيجته بتحقق الشرط.",
+        {
+          "targets": [],
+          "rule": "condition",
+          "mode": "tiles",
+          "tiles": [
+            "the",
+            "will",
+            "book,",
+            "If",
+            "people",
+            "we",
+            "run",
+            "workshop."
+          ]
+        }
+      ],
+      "c5q19": [
+        "تركيب",
+        "رتّب جملة: طلبنا ملاحظات المستخدمين المنتظمين.",
+        [
+          "صياغة غير صحيحة",
+          "ترتيب يحتاج تصحيحًا",
+          "تركيب آخر",
+          "We asked regular users for feedback."
+        ],
+        3,
+        "التركيب: limited hours · regular users · direct costs — الصفة تصف الاسم. لا نستبدلها بالظرف المنتهي بـ ly في هذه المواضع.",
+        {
+          "targets": [],
+          "rule": "nounadjective",
+          "mode": "tiles",
+          "tiles": [
+            "for",
+            "regular",
+            "We",
+            "asked",
+            "users",
+            "feedback."
+          ]
+        }
+      ],
+      "c6q0": [
+        "قواعد",
+        "We could ___ the opening hours.",
+        [
+          "review",
+          "to review",
+          "reviews",
+          "reviewing"
+        ],
+        0,
+        "بعد could يأتي الفعل الأساسي.",
+        {
+          "targets": [
+            "word:review"
+          ],
+          "rule": "could",
+          "origin": 6
+        }
+      ],
+      "c6q1": [
+        "قواعد",
+        "She persuaded him ___ the proposal.",
+        [
+          "read",
+          "to read",
+          "reading to",
+          "reads"
+        ],
+        1,
+        "persuade + شخص + to + فعل.",
+        {
+          "targets": [
+            "word:persuade"
+          ],
+          "rule": "infinitive",
+          "origin": 6
+        }
+      ],
+      "c6q2": [
+        "قواعد",
+        "They offered ___ reduce the fee.",
+        [
+          "for",
+          "at",
+          "to",
+          "by"
+        ],
+        2,
+        "offer to do something.",
+        {
+          "targets": [
+            "word:reduce"
+          ],
+          "rule": "infinitive",
+          "origin": 6
+        }
+      ],
+      "c6q3": [
+        "قواعد",
+        "The fee fell from 1,200 to 1,000. It fell ___ 200.",
+        [
+          "to",
+          "on",
+          "with",
+          "by"
+        ],
+        3,
+        "reduce/fall by يحدد مقدار الانخفاض، لا الرقم النهائي.",
+        {
+          "targets": [
+            "word:reduce"
+          ],
+          "rule": "byto",
+          "origin": 6
+        }
+      ],
+      "c6q18": [
+        "تركيب",
+        "رتّب اقتراحًا: يمكننا مراجعة شروط الدفع.",
+        [
+          "We could review the payment terms.",
+          "صياغة غير صحيحة",
+          "ترتيب يحتاج تصحيحًا",
+          "تركيب آخر"
+        ],
+        0,
+        "التركيب: could + فعل أساسي — صياغة مرنة لطلب أو اقتراح؛ تحتاج إلى جواب حتى تصبح اتفاقًا.",
+        {
+          "targets": [],
+          "rule": "could",
+          "mode": "tiles",
+          "tiles": [
+            "payment",
+            "review",
+            "We",
+            "could",
+            "the",
+            "terms."
+          ]
+        }
+      ],
+      "c6q19": [
+        "تركيب",
+        "رتّب جملة: خفضوا المقابل إلى 1,000.",
+        [
+          "صياغة غير صحيحة",
+          "They reduced the fee to 1,000.",
+          "ترتيب يحتاج تصحيحًا",
+          "تركيب آخر"
+        ],
+        1,
+        "التركيب: reduce by = مقدار التخفيض · reduce to = القيمة النهائية — من 1,200 إلى 1,000: التخفيض by 200، والقيمة الجديدة to 1,000.",
+        {
+          "targets": [],
+          "rule": "byto",
+          "mode": "tiles",
+          "tiles": [
+            "to",
+            "the",
+            "They",
+            "reduced",
+            "fee",
+            "1,000."
+          ]
+        }
+      ],
+      "c6q17": [
+        "قواعد",
+        "Complete: We are sharing the work, ___?",
+        [
+          "don't we",
+          "isn't it",
+          "hasn't she",
+          "aren't we"
+        ],
+        3,
+        "مع are نستخدم aren’t في سؤال التأكيد؛ المثال هنا موجب ثم سؤال منفي.",
+        {
+          "targets": [],
+          "rule": "tags"
+        }
+      ],
+      "c7q0": [
+        "قواعد",
+        "She will ___ the receipt.",
+        [
+          "keeps",
+          "to keep",
+          "keep",
+          "keeping"
+        ],
+        2,
+        "بعد will يأتي keep بصيغته الأساسية.",
+        {
+          "targets": [
+            "word:receipt"
+          ],
+          "rule": "will",
+          "origin": 7
+        }
+      ],
+      "c7q1": [
+        "قواعد",
+        "They are entitled ___ a refund under these terms.",
+        [
+          "on",
+          "at",
+          "by",
+          "to"
+        ],
+        3,
+        "entitled to + اسم: له حق في شيء.",
+        {
+          "targets": [
+            "word:entitled to"
+          ],
+          "rule": "entitlement",
+          "origin": 7
+        }
+      ],
+      "c7q2": [
+        "قواعد",
+        "The workshop ___ ahead yesterday.",
+        [
+          "went",
+          "go",
+          "has go",
+          "going"
+        ],
+        0,
+        "yesterday وقت ماضٍ محدد، وماضي go هو went.",
+        {
+          "targets": [
+            "word:go ahead"
+          ],
+          "rule": "past",
+          "origin": 7
+        }
+      ],
+      "c7q3": [
+        "قواعد",
+        "We have ___ the booking.",
+        [
+          "cancel",
+          "cancelled",
+          "cancelling",
+          "cancels"
+        ],
+        1,
+        "المضارع التام: have + التصريف الثالث.",
+        {
+          "targets": [
+            "word:cancel"
+          ],
+          "rule": "perfect",
+          "origin": 7
+        }
+      ],
+      "c7q18": [
+        "تركيب",
+        "رتّب وعدًا محددًا: سأرسل الفاتورة بحلول الجمعة.",
+        [
+          "صياغة غير صحيحة",
+          "ترتيب يحتاج تصحيحًا",
+          "I will send the invoice by Friday.",
+          "تركيب آخر"
+        ],
+        2,
+        "التركيب: كل الضمائر + will / will not + فعل أساسي — قرار أو وعد أو نتيجة مستقبلية بحسب السياق. نحدد المهمة والموعد.",
+        {
+          "targets": [],
+          "rule": "will",
+          "mode": "tiles",
+          "tiles": [
+            "Friday.",
+            "invoice",
+            "send",
+            "I",
+            "will",
+            "the",
+            "by"
+          ]
+        }
+      ],
+      "c7q19": [
+        "تركيب",
+        "رتّب جملة: يحق لهم استرداد المبلغ.",
+        [
+          "صياغة غير صحيحة",
+          "ترتيب يحتاج تصحيحًا",
+          "تركيب آخر",
+          "They are entitled to a refund."
+        ],
+        3,
+        "التركيب: am / is / are entitled to + اسم — التعبير عن الاستحقاق. في القصة يستند إلى شروط الحجز المحددة.",
+        {
+          "targets": [],
+          "rule": "entitlement",
+          "mode": "tiles",
+          "tiles": [
+            "a",
+            "entitled",
+            "They",
+            "are",
+            "to",
+            "refund."
+          ]
+        }
+      ],
+      "f0": [
+        "قواعد",
+        "The office ___ a quiet meeting room.",
+        [
+          "has",
+          "have",
+          "are",
+          "having"
+        ],
+        0,
+        "The office مفرد، لذلك has.",
+        {
+          "targets": [],
+          "rule": null
+        }
+      ],
+      "f1": [
+        "قواعد",
+        "We could ___ the meeting until Thursday.",
+        [
+          "moves",
+          "move",
+          "moving",
+          "to move"
+        ],
+        1,
+        "بعد could يأتي الفعل الأساسي.",
+        {
+          "targets": [],
+          "rule": null
+        }
+      ],
+      "f4": [
+        "قواعد",
+        "I will reply ___ your request today.",
+        [
+          "to",
+          "at",
+          "on",
+          "by"
+        ],
+        0,
+        "reply to a request.",
+        {
+          "targets": [],
+          "rule": null
+        }
+      ],
+      "f6": [
+        "قواعد",
+        "If the supplier confirms, we ___ book the delivery.",
+        [
+          "were",
+          "has",
+          "will",
+          "being"
+        ],
+        2,
+        "نتيجة مستقبلية بعد شرط: will book.",
+        {
+          "targets": [],
+          "rule": null
+        }
+      ],
+      "f9": [
+        "قواعد",
+        "They ___ discussing the terms when I arrived.",
+        [
+          "was",
+          "were",
+          "has",
+          "is"
+        ],
+        1,
+        "They were discussing صيغة الماضي المستمر.",
+        {
+          "targets": [],
+          "rule": null
+        }
+      ],
+      "f12": [
+        "قواعد",
+        "She ___ the supplier yesterday.",
+        [
+          "contacted",
+          "has contacted",
+          "contacting",
+          "contacts to"
+        ],
+        0,
+        "مع yesterday نستخدم الماضي البسيط contacted.",
+        {
+          "targets": [],
+          "rule": null
+        }
+      ],
+      "f15": [
+        "قواعد",
+        "We do not have ___ accept the first offer.",
+        [
+          "for",
+          "on",
+          "by",
+          "to"
+        ],
+        3,
+        "have to؛ ونفي الإلزام do not have to.",
+        {
+          "targets": [],
+          "rule": null
+        }
+      ],
+      "f18": [
+        "قواعد",
+        "This option is ___ expensive than the other one.",
+        [
+          "least",
+          "little of",
+          "less",
+          "few"
+        ],
+        2,
+        "less expensive than: أقل تكلفة من الآخر.",
+        {
+          "targets": [],
+          "rule": null
+        }
+      ],
+      "f28": [
+        "تركيب",
+        "رتّب سؤالًا: هل يلزم الفريق تأكيد الموعد؟",
+        [
+          "Does the team have to confirm the date?",
+          "غير صحيح",
+          "ترتيب آخر",
+          "غير مكتمل"
+        ],
+        0,
+        "التركيب: I / you / we / they have to · he / she / it has to + فعل — التزام أو ضرورة في الموقف. يعود has إلى have بعد does.",
+        {
+          "targets": [],
+          "rule": "obligation",
+          "mode": "tiles",
+          "tiles": [
+            "the",
+            "to",
+            "team",
+            "Does",
+            "the",
+            "have",
+            "confirm",
+            "date?"
+          ]
+        }
+      ],
+      "f29": [
+        "تركيب",
+        "رتّب جملة: إذا تعارض الموعدان فسنغير الخطة.",
+        [
+          "غير صحيح",
+          "If the times clash, we will change the plan.",
+          "ترتيب آخر",
+          "غير مكتمل"
+        ],
+        1,
+        "في هذا المثال حالة الغرفة؛ وقد تعني شرطًا في اتفاق.",
+        {
+          "targets": [
+            "word:condition"
+          ],
+          "rule": null,
+          "mode": "tiles",
+          "tiles": [
+            "plan.",
+            "change",
+            "we",
+            "times",
+            "If",
+            "the",
+            "clash,",
+            "will",
+            "the"
+          ]
+        }
+      ],
+      "f30": [
+        "تركيب",
+        "رتّب جملة: كانت المديرة تتحدث عندما وصلت.",
+        [
+          "غير صحيح",
+          "ترتيب آخر",
+          "The manager was speaking when I arrived.",
+          "غير مكتمل"
+        ],
+        2,
+        "التركيب: I / he / she / it was + ing · you / we / they were + ing — نشاط كان جاريًا عندما وقع حدث آخر.",
+        {
+          "targets": [],
+          "rule": "pastcontinuous",
+          "mode": "tiles",
+          "tiles": [
+            "arrived.",
+            "when",
+            "was",
+            "The",
+            "manager",
+            "speaking",
+            "I"
+          ]
+        }
+      ],
+      "f31": [
+        "تركيب",
+        "رتّب جملة: أكدت المديرة شروط الدفع.",
+        [
+          "غير صحيح",
+          "ترتيب آخر",
+          "غير مكتمل",
+          "The manager has confirmed the payment terms."
+        ],
+        3,
+        "التركيب: I / you / we / they have + التصريف الثالث · he / she / it has + التصريف الثالث — حدث تم وله صلة بالحالة الآن. have/has هنا فعل مساعد، لا تعني لديه.",
+        {
+          "targets": [],
+          "rule": "perfect",
+          "mode": "tiles",
+          "tiles": [
+            "terms.",
+            "the",
+            "has",
+            "The",
+            "manager",
+            "confirmed",
+            "payment"
+          ]
+        }
+      ],
+      "f3": [
+        "تعبيرات",
+        "Choose the correct request.",
+        [
+          "Could you confirms the time in writing?",
+          "Could you confirming the time on writing?",
+          "Could you confirmed the time at writing?",
+          "Could you confirm the time in writing?"
+        ],
+        3,
+        "could + الفعل الأساسي، وin writing تعني كتابةً.",
+        {
+          "targets": [],
+          "rule": null
+        }
+      ],
+      "f19": [
+        "تعبيرات",
+        "Choose the correct sentence.",
+        [
+          "The workshop can goes ahead.",
+          "The workshop can going ahead.",
+          "The workshop can to go ahead.",
+          "The workshop can go ahead."
+        ],
+        3,
+        "بعد can يأتي go؛ وgo ahead تعني يمضي التنفيذ.",
+        {
+          "targets": [],
+          "rule": null
+        }
+      ]
+    }
   },
   "finalQuestions": [
     [
       "قواعد",
-      "The office ___ a quiet meeting room.",
+      "Choose the correct sentence.",
       [
-        "has",
-        "have",
-        "are",
-        "having"
+        "She has the details.",
+        "She have the details.",
+        "She having the details.",
+        "She are the details."
       ],
       0,
-      "The office مفرد، لذلك has.",
+      "has مع he وshe وit؛ وhave مع I وyou وwe وthey.",
       {
         "targets": [],
-        "rule": null
+        "rule": "have",
+        "revision": "story-focus-v1"
       }
     ],
     [
       "قواعد",
-      "We could ___ the meeting until Thursday.",
+      "Does she ___ to sign today?",
       [
-        "moves",
-        "move",
-        "moving",
-        "to move"
+        "has",
+        "have",
+        "having",
+        "had"
       ],
       1,
-      "بعد could يأتي الفعل الأساسي.",
+      "بعد Do أو Does نستخدم have to؛ وفي الجملة المثبتة نستخدم has to مع he وshe وit.",
       {
         "targets": [],
-        "rule": null
+        "rule": "obligation",
+        "revision": "story-focus-v1"
       }
     ],
     [
@@ -5541,34 +6588,38 @@
     ],
     [
       "تعبيرات",
-      "Choose the correct request.",
+      "The customer needs a saved record of the details. Choose the suitable reply.",
       [
-        "Could you confirms the time in writing?",
-        "Could you confirming the time on writing?",
-        "Could you confirmed the time at writing?",
-        "Could you confirm the time in writing?"
+        "I will only explain them verbally.",
+        "I will not record the details.",
+        "I will leave the date unconfirmed.",
+        "I will send the details in writing."
       ],
       3,
-      "could + الفعل الأساسي، وin writing تعني كتابةً.",
+      "in writing تعني كتابيًا، بحيث يمكن الرجوع إلى التفاصيل.",
       {
-        "targets": [],
-        "rule": null
+        "targets": [
+          "word:in writing"
+        ],
+        "rule": null,
+        "revision": "story-focus-v1"
       }
     ],
     [
       "قواعد",
-      "I will reply ___ your request today.",
+      "Choose the correct sentence.",
       [
-        "to",
-        "at",
-        "on",
-        "by"
+        "They asked him to help.",
+        "They asked him help.",
+        "They asked to him help.",
+        "They asked him helping."
       ],
       0,
-      "reply to a request.",
+      "التركيب هو ask ثم الشخص ثم to والفعل المطلوب.",
       {
         "targets": [],
-        "rule": null
+        "rule": "requests",
+        "revision": "story-focus-v1"
       }
     ],
     [
@@ -5589,18 +6640,19 @@
     ],
     [
       "قواعد",
-      "If the supplier confirms, we ___ book the delivery.",
+      "We have ___ the details.",
       [
-        "were",
-        "has",
-        "will",
-        "being"
+        "check",
+        "checking",
+        "checked",
+        "checks"
       ],
       2,
-      "نتيجة مستقبلية بعد شرط: will book.",
+      "نستخدم have أو has ثم التصريف الثالث؛ has مع he وshe وit، وhave مع بقية الضمائر.",
       {
         "targets": [],
-        "rule": null
+        "rule": "perfect",
+        "revision": "story-focus-v1"
       }
     ],
     [
@@ -5616,7 +6668,7 @@
       "ask + شخص + to + فعل.",
       {
         "targets": [],
-        "rule": null
+        "rule": "requests"
       }
     ],
     [
@@ -5637,18 +6689,19 @@
     ],
     [
       "قواعد",
-      "They ___ discussing the terms when I arrived.",
+      "She was ___ when the phone rang.",
       [
-        "was",
-        "were",
-        "has",
-        "is"
+        "speak",
+        "speaking",
+        "speaks",
+        "spoken"
       ],
       1,
-      "They were discussing صيغة الماضي المستمر.",
+      "نستخدم was مع I وhe وshe وit، وwere مع you وwe وthey، ثم الفعل المنتهي بـ ing.",
       {
         "targets": [],
-        "rule": null
+        "rule": "pastcontinuous",
+        "revision": "story-focus-v1"
       }
     ],
     [
@@ -5685,18 +6738,19 @@
     ],
     [
       "قواعد",
-      "She ___ the supplier yesterday.",
+      "Choose the correct sentence.",
       [
-        "contacted",
-        "has contacted",
-        "contacting",
-        "contacts to"
+        "She could teach the workshop.",
+        "She could teaches the workshop.",
+        "She could to teach the workshop.",
+        "She could teaching the workshop."
       ],
       0,
-      "مع yesterday نستخدم الماضي البسيط contacted.",
+      "بعد could يأتي الفعل الأساسي مباشرة: could offer.",
       {
         "targets": [],
-        "rule": null
+        "rule": "could",
+        "revision": "story-focus-v1"
       }
     ],
     [
@@ -5733,18 +6787,19 @@
     ],
     [
       "قواعد",
-      "We do not have ___ accept the first offer.",
+      "The price fell from 700 to 600. Choose the accurate phrase.",
       [
-        "for",
-        "on",
-        "by",
-        "to"
+        "reduced by 600",
+        "reduced to 100",
+        "reduced by 700",
+        "reduced by 100"
       ],
       3,
-      "have to؛ ونفي الإلزام do not have to.",
+      "by للمقدار الذي تغيّر؛ to للقيمة النهائية.",
       {
         "targets": [],
-        "rule": null
+        "rule": "byto",
+        "revision": "story-focus-v1"
       }
     ],
     [
@@ -5781,34 +6836,38 @@
     ],
     [
       "قواعد",
-      "This option is ___ expensive than the other one.",
+      "After the cancellation, they ___ entitled to a refund.",
       [
-        "least",
-        "little of",
-        "less",
-        "few"
+        "was",
+        "has",
+        "were",
+        "does"
       ],
       2,
-      "less expensive than: أقل تكلفة من الآخر.",
+      "نحتاج فعل be وحرف الجر to: are entitled to.",
       {
         "targets": [],
-        "rule": null
+        "rule": "entitlement",
+        "revision": "story-focus-v1"
       }
     ],
     [
       "تعبيرات",
-      "Choose the correct sentence.",
+      "Despite four cancellations, the workshop can still ___.",
       [
-        "The workshop can goes ahead.",
-        "The workshop can going ahead.",
-        "The workshop can to go ahead.",
-        "The workshop can go ahead."
+        "get lost",
+        "take turns",
+        "pay in advance",
+        "go ahead"
       ],
       3,
-      "بعد can يأتي go؛ وgo ahead تعني يمضي التنفيذ.",
+      "go ahead هنا تعني أن الورشة ستقام رغم الإلغاءات.",
       {
-        "targets": [],
-        "rule": null
+        "targets": [
+          "word:go ahead"
+        ],
+        "rule": null,
+        "revision": "story-focus-v1"
       }
     ],
     [
@@ -5957,15 +7016,15 @@
     ],
     [
       "تركيب",
-      "رتّب سؤالًا: هل يلزم الفريق تأكيد الموعد؟",
+      "رتّب: يلزمنا مراجعة الاتفاق.",
       [
-        "Does the team have to confirm the date?",
-        "غير صحيح",
-        "ترتيب آخر",
-        "غير مكتمل"
+        "We have to check the agreement.",
+        "Incorrect order",
+        "Another order",
+        "Incomplete sentence"
       ],
       0,
-      "التركيب: I / you / we / they have to · he / she / it has to + فعل — التزام أو ضرورة في الموقف. يعود has إلى have بعد does.",
+      "بعد Do أو Does نستخدم have to؛ وفي الجملة المثبتة نستخدم has to مع he وshe وit.",
       {
         "targets": [],
         "rule": "obligation",
@@ -5973,56 +7032,51 @@
         "tiles": [
           "the",
           "to",
-          "team",
-          "Does",
-          "the",
+          "We",
           "have",
-          "confirm",
-          "date?"
-        ]
+          "check",
+          "agreement."
+        ],
+        "revision": "story-focus-v1"
       }
     ],
     [
       "تركيب",
-      "رتّب جملة: إذا تعارض الموعدان فسنغير الخطة.",
+      "رتّب: يمكن للحجوزات الإضافية تغطية التكاليف.",
       [
-        "غير صحيح",
-        "If the times clash, we will change the plan.",
-        "ترتيب آخر",
-        "غير مكتمل"
+        "Incorrect order",
+        "Extra bookings could cover the costs.",
+        "Another order",
+        "Incomplete sentence"
       ],
       1,
-      "في هذا المثال حالة الغرفة؛ وقد تعني شرطًا في اتفاق.",
+      "بعد could يأتي الفعل الأساسي مباشرة: could offer.",
       {
-        "targets": [
-          "word:condition"
-        ],
-        "rule": null,
+        "targets": [],
+        "rule": "could",
         "mode": "tiles",
         "tiles": [
-          "plan.",
-          "change",
-          "we",
-          "times",
-          "If",
           "the",
-          "clash,",
-          "will",
-          "the"
-        ]
+          "could",
+          "Extra",
+          "bookings",
+          "cover",
+          "costs."
+        ],
+        "revision": "story-focus-v1"
       }
     ],
     [
       "تركيب",
-      "رتّب جملة: كانت المديرة تتحدث عندما وصلت.",
+      "رتّب: كانت المديرة تتحدث عندما وصلت.",
       [
-        "غير صحيح",
-        "ترتيب آخر",
+        "Incorrect order",
+        "Another order",
         "The manager was speaking when I arrived.",
-        "غير مكتمل"
+        "Incomplete sentence"
       ],
       2,
-      "التركيب: I / he / she / it was + ing · you / we / they were + ing — نشاط كان جاريًا عندما وقع حدث آخر.",
+      "نستخدم was مع I وhe وshe وit، وwere مع you وwe وthey، ثم الفعل المنتهي بـ ing.",
       {
         "targets": [],
         "rule": "pastcontinuous",
@@ -6035,33 +7089,33 @@
           "manager",
           "speaking",
           "I"
-        ]
+        ],
+        "revision": "story-focus-v1"
       }
     ],
     [
       "تركيب",
-      "رتّب جملة: أكدت المديرة شروط الدفع.",
+      "رتّب: تحققت من المخزون.",
       [
-        "غير صحيح",
-        "ترتيب آخر",
-        "غير مكتمل",
-        "The manager has confirmed the payment terms."
+        "Incorrect order",
+        "Another order",
+        "Incomplete sentence",
+        "I have checked the stock."
       ],
       3,
-      "التركيب: I / you / we / they have + التصريف الثالث · he / she / it has + التصريف الثالث — حدث تم وله صلة بالحالة الآن. have/has هنا فعل مساعد، لا تعني لديه.",
+      "نستخدم have أو has ثم التصريف الثالث؛ has مع he وshe وit، وhave مع بقية الضمائر.",
       {
         "targets": [],
         "rule": "perfect",
         "mode": "tiles",
         "tiles": [
-          "terms.",
-          "the",
-          "has",
-          "The",
-          "manager",
-          "confirmed",
-          "payment"
-        ]
+          "stock.",
+          "checked",
+          "I",
+          "have",
+          "the"
+        ],
+        "revision": "story-focus-v1"
       }
     ]
   ]
