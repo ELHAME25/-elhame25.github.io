@@ -1,0 +1,10 @@
+// Each real book owns a data file, progress key, assessments and lesson history.
+const ACTIVE_BOOK_KEY='elhami.library.active.v1';
+const requestedBook=new URLSearchParams(window.location?.search||'').get('book');
+let rememberedBook=null;
+try{rememberedBook=localStorage.getItem(ACTIVE_BOOK_KEY);}catch(e){}
+const activeBook=libraryBooks.find(b=>b.id===requestedBook)||libraryBooks.find(b=>b.id===rememberedBook)||libraryBooks[0];
+const book=activeBook.book,finalQuestions=activeBook.finalQuestions;
+try{localStorage.setItem(ACTIVE_BOOK_KEY,activeBook.id);}catch(e){}
+function readBookProgress(entry){let raw={};try{raw=entry.id===activeBook.id?state:JSON.parse(localStorage.getItem(entry.storageKey)||'{}');}catch(e){}raw=raw||{};const answers=raw.answers||{},chapters=entry.book.chapters,words=chapters.flatMap(c=>c.words),done=chapters.filter((c,i)=>raw.completedChapters?.includes(i)||c.questions.every((_,j)=>!!answers['c'+i+'q'+j])).length;const total=chapters.reduce((n,c)=>n+c.questions.length,0)+entry.finalQuestions.length;const answerIDs=new Set([...chapters.flatMap((c,i)=>c.questions.map((_,j)=>'c'+i+'q'+j)),...entry.finalQuestions.map((_,i)=>'f'+i)]);return {chapters:done,chapterTotal:chapters.length,exercises:Object.keys(answers).filter(id=>answerIDs.has(id)).length,exerciseTotal:total,words:chapters.flatMap((c,i)=>raw.completedChapters?.includes(i)||c.questions.every((_,j)=>!!answers['c'+i+'q'+j])?c.words:[]).length,wordTotal:words.length,started:!!raw.read?.length||Object.keys(answers).length>0,session:raw.session};}
+function selectBook(id,destination='reader'){const entry=libraryBooks.find(b=>b.id===id);if(!entry)return;if(entry.id===activeBook.id){if(destination==='contents')showContents();else if(destination==='reader')openChapter(state.chapter,true);else setView(destination);return;}persist();saveLesson();try{localStorage.setItem(ACTIVE_BOOK_KEY,id);}catch(e){}const query=new URLSearchParams();query.set('book',id);query.set('open',destination);window.location.assign('?'+query.toString());}

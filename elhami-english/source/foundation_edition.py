@@ -370,6 +370,51 @@ for (i,j),wrong in fixes.items():
     q[2]=wrong.copy();q[2].insert(q[3],correct)
 book['chapters'][4]['questions'][5][1]='Information that supports a conclusion is called ___.'
 
+# Editorial pass: keep the scene ahead of its lesson and leave Sami's origin unspecified.
+edits = {
+ (0, 0): ("Outside the station, he discovered that a line on a small screen could be a very long road.", "Outside the station, he walked to the first corner, stopped, and turned his phone the other way up. On the train, the blue line on the screen looked much shorter."),
+ (0, 5): ("He was collecting pictures when he needed an address.", "His sister sent a second message: 'The tower doesn't have a spare bed, does it?' He laughed and opened the room advertisements again."),
+ (1, 4): ("He could understand a friendly smile, but he could not keep one as a record.", "Noura signed beside the mark on the wall. 'Now neither of us has to remember whose crack it was,' she said. Sami laughed and saved a photograph of the page."),
+ (1, 9): ("He wondered how many people arrived in the city believing that speed was the same as progress.", "A family walked past him. A child ran ahead, then came back for her grandfather's hand. Sami stayed on the bench until the shadow reached his shoes."),
+ (3, 10): ("The city had begun to join people together in ways his map could not show.", "Sami opened the message again to check the surname. Then he sent Murad a photograph of the order. 'I think we are working together tomorrow.' The reply came at once: 'You found another route to my chair.'"),
+ (4, 7): ("An order marked complete was not yet a customer he understood.", "He typed 'Call Imad after the first session' in his calendar, then added a question: 'Did the smaller room work for you?'"),
+ (6, 10): ("For once, she did not argue.", "She picked up the pen. 'Then you can help me check the next week's rota.' She moved the folder away from his elbow and made space for the page."),
+}
+for (ci,pi),(old,new) in edits.items():
+    # Paragraph positions can change during editorial work; match the actual sentence.
+    matches=[j for j,t in enumerate(book['chapters'][ci]['text']) if old in t]
+    assert len(matches)==1,old
+    j=matches[0]
+    book['chapters'][ci]['text'][j]=book['chapters'][ci]['text'][j].replace(old,new)
+
+# A small disagreement has a cost before it is resolved; nobody is an effortless helper.
+c=book['chapters'][3]
+for j,t in enumerate(c['text']):
+    if 'she replied with a photograph of the first poster' in t:
+        c['text'][j]=t.replace('She had started without waiting for him.', "Across the top it said: OPEN EVERY EVENING. Sami called her. 'We only agreed to three.' 'You said you would help.' 'On Thursday. I said Thursday.' Neither spoke for a moment. Then Dima opened the file again. 'I wanted it to look like a real place,' she said. 'It is a real place,' Sami replied. 'It just closes sometimes.' She changed the line while he stayed on the call.")
+
+english_rules={
+ 'have':'Have and Has','can':'Can and Cannot','comparison':'Comparing Options',
+ 'obligation':'Have to and Has to','permission':'Optional or Not Allowed?',
+ 'afford':'Can Afford','requests':'Ask and Tell Someone to',
+ 'continuous':'Present Continuous','wordform':'Adjective or Noun?',
+ 'perfect':'Present Perfect','past':'Past Simple','reply':'Verbs and Prepositions',
+ 'pastcontinuous':'Past Continuous','prepositions':'Useful Prepositions',
+ 'reschedule':'Rescheduling','condition':'If and Will','nounadjective':'Adjectives Before Nouns',
+ 'finance':'Income, Costs and Contribution','could':'Requests with Could',
+ 'infinitive':'Persuade and Offer','byto':'Reduce By or Reduce To?',
+ 'tags':'Checking with Tag Questions','will':'Will and Will Not',
+ 'entitlement':'Be Entitled To','documents':'Invoice, Receipt and Balance'
+}
+for c in book['chapters']:
+    for g in c['grammar']['blocks']:g['labelEn']=english_rules[g['id']]
+book['title']='A Place to Begin'
+book['ar']='مكان للبداية'
+book['id']='a-place-to-begin'
+book['place']='Riyadh'
+book['curriculum']['note']=book['curriculum']['note'].replace('الرياض نص أصلي.', 'A Place to Begin قصة أصلية تدور في الرياض.')
+book['curriculum']['cycle']=['Read','Explore','Build','Practise','Review']
+
 # Carry the earlier focal vocabulary into the reader, not only the earlier chapter tab.
 all_words=[w for c in book['chapters'] for w in c['words']]
 for c in book['chapters']:
@@ -380,5 +425,8 @@ for c in book['chapters']:
 book['curriculum']['storyWords']=sum(c['wordTotal'] for c in book['chapters'])
 book['curriculum']['focalTerms']=len(all_words)
 book['curriculum']['exercises']=sum(len(c['questions']) for c in book['chapters'])+len(final)
-(p/'content.js').write_text('const book='+json.dumps(book,ensure_ascii=False,indent=2)+';\nconst finalQuestions='+json.dumps(final,ensure_ascii=False,indent=2)+';\n')
+folder=p/'books'/'a-place-to-begin'
+folder.mkdir(parents=True,exist_ok=True)
+edition={'id':'a-place-to-begin','number':1,'level':2,'place':'Riyadh','cover':None,'book':book,'finalQuestions':final}
+(folder/'book.json').write_text(json.dumps(edition,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps(book['curriculum'],ensure_ascii=False,indent=2))

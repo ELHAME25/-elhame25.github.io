@@ -1,16 +1,16 @@
-# ELHAMI English — الرياض
+# ELHAMI English — A Place to Begin
 
 Personal static English reader by Khalid AlMater. No account, subscription, tracker or remote data collection. The existing header logo is unchanged. Published at https://elhame25.github.io/-elhame25.github.io/elhami-english/ .
 
 ## Foundation edition — 2026-12-28
 
-Riyadh is an original eight-chapter story. The text has 6,227 words using the reproducible Unicode word-token count in `foundation_edition.py`, including repeated words. Eleven paragraphs per chapter are presented two per page, giving 48 short reading pages. Word totals exclude chapter titles, glossary, grammar and exercises.
+A Place to Begin is an original eight-chapter story set in Riyadh. The text has 6,396 words using the reproducible Unicode word-token count in `foundation_edition.py`, including repeated words. Eleven paragraphs per chapter are presented two per page, giving 48 short reading pages. Word totals exclude chapter titles, glossary, grammar and exercises.
 
 The reader connects finding a room and navigating Riyadh with practical commitments, customer requirements, delivery problems, budgeting and negotiating a trial for a reading space. Noura and her colleagues have competing needs and limits. New scenes develop those conflicts, including the cost of her own time and savings; customers and the building owner have their own reasons. The conclusion opens a later business-English book without treating a potential client as an already confirmed sale.
 
 ## Learning sequence
 
-`منهجي` presents all eight chapters with their actual outcomes, grammar and completion counts. The chapter sequence is reading, vocabulary, grammar, practice, recap and review. Detailed support lives in the relevant tabs rather than the library cover.
+`Learning Path` presents all eight chapters with their actual outcomes, grammar and completion counts. The chapter sequence is reading, vocabulary, grammar, practice, recap and review. Detailed support lives in the relevant tabs rather than the library cover.
 
 - **96 distinct focal words/expressions**, 12 per chapter. Each occurs in its introducing chapter and has a contextual Arabic meaning, new usage example, reusable collocation/pattern and an optional word-family/contrast note. All 96 have linked assessed items. Earlier focal expressions remain clickable when they recur in later chapters. Lookup is optional; no translation appears automatically under the prose.
 - **25 grammar/usage blocks**. Each has a form, meaning, bilingual examples and a common error with correction. All 25 have linked practice. They cover have/has, can, comparison, obligation versus prohibition, ask/tell + to, ongoing actions, word forms, present perfect versus past simple, prepositions, past continuous, conditionals, noun phrases, financial meanings, could, infinitives, reduction by/to, confirmation tags, will, entitlement and payment documents.
@@ -44,7 +44,19 @@ The example full workshop has 900 income minus 300 material costs = 600 contribu
 
 ## Source and checks
 
-The root `index.html` is the built self-contained app. Maintainable files are in `source/`. Rebuild from a source checkout with:
+The root `index.html` is the built self-contained app. Maintainable files are in `source/`.
+
+## Independent books and English navigation
+
+The book is now titled **A Place to Begin**. Riyadh remains the setting, and Sami's place of origin is unspecified. The current cover is typographic. The proposed illustrated cover was not approved and is not embedded or deployed. The main ELHAMI logo is unchanged.
+
+All navigation buttons, filters, study controls, word-saving controls, accordions and the footer are English. The footer reads `Prepared by Khalid AlMater`. Arabic remains available inside word meanings, grammar explanations, feedback and translation prompts. The redundant progress shortcut above the library was removed. No descriptive marketing text was added to the book cover or library card.
+
+Each actual book lives in its own `books/<book-id>/book.json`. `books/catalog.json` registers real books only. The build validates unique book IDs, progress keys and lesson keys. `catalog.js` selects the active book by its stable ID. Exercise IDs, bookmarks, saved vocabulary, first/latest answers, final reports and study sessions are scoped to that book. The existing first-book storage keys are retained so changing its title does not reset progress. Migration from the earlier Riyadh reader is restricted to this first book.
+
+To add a book, create a separate book JSON file and register it in the catalog with new unique state/history keys. `build.py` embeds the catalog and its contents in the static app. No second book or placeholder course has been published. A test-only second book checks isolation, including identical exercise IDs across books.
+
+The editorial pass adds a disagreement about the reading room's opening hours, gives Sami's sister a distinct voice, and replaces several stated lessons with actions and dialogue. The story is approximately 6,400 words, with the same chapter structure and linked vocabulary practice. Rebuild from a source checkout with:
 
 ```sh
 python foundation_edition.py
@@ -52,6 +64,6 @@ python build.py
 node verify.cjs
 ```
 
-`base-language.json` is the previous language edition used by the deterministic content generator. `shell.html`, `lesson.js` and `app.js` are the current UI sources. The old one-time patch scripts are not part of this build.
+`base-language.json` is the previous language edition used by the deterministic first-book content generator. It writes only `books/a-place-to-begin/book.json`; the manifest controls the independent books. `shell.html`, `catalog.js`, `lesson.js` and `app.js` are the current UI sources. The old one-time patch scripts are not part of this build.
 
-`verify.cjs` exercises every learning view, complete assessment sessions and retries, answer preservation, all focal expressions and grammar links, all word-tile inventories, valid/invalid constructions, incomplete/duplicate submission protection, draft restore, older reports and reading progress, plus timer start/pause/resume/reload/expiry/end behavior. `learning-audit.json` records reproducible coverage and story encounters. Browser interaction also checked the pathway, grammar tab, optional highlights, saved earlier progress, correct and incorrect word-tile sequences, reload restoration and results.
+`verify.cjs` exercises every learning view, complete assessment sessions and retries, answer preservation, all focal expressions and grammar links, all word-tile inventories, valid/invalid constructions, incomplete/duplicate submission protection, draft restore, older reports and reading progress, plus timer start/pause/resume/reload/expiry/end behavior. `learning-audit.json` records reproducible coverage and story encounters for each book and is regenerated by the build. Browser interaction also checked the pathway, grammar tab, optional highlights, saved earlier progress, correct and incorrect word-tile sequences, reload restoration and results.

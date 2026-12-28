@@ -1,0 +1,10 @@
+{
+  "books": [
+    {
+      "id": "a-place-to-begin",
+      "file": "a-place-to-begin/book.json",
+      "storageKey": "elhami.reader.riyadh.language.v3",
+      "lessonKey": "elhami.lesson.v1"
+    }
+  ]
+}
