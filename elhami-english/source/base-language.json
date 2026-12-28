@@ -1,0 +1,2009 @@
+{
+  "book": {
+    "id": "riyadh-language-v3",
+    "title": "Riyadh",
+    "ar": "الرياض",
+    "description": "",
+    "intro": "",
+    "introAr": "",
+    "chapters": [
+      {
+        "title": "The Wrong Platform",
+        "ar": "الرصيف الخطأ",
+        "text": [
+          "Sami reached Qasr Al Hokm station with a bag, two room advertisements and an interview email. Above him, Riyadh moved in many directions. On his phone, every street looked easy. Outside the station, he discovered that a line on a small screen could be a very long road.",
+          "He wanted to see a room in Al Murabba before his interview on Sunday. He followed a group towards a platform, then stopped. The sign showed a destination he did not expect. At Qasr Al Hokm, the Blue and Orange Lines met. He was standing beside the wrong line.",
+          "'First visit?' a man asked. He held a bicycle helmet and a small bag of bread. 'First day,' Sami said. 'I'm Murad. I deliver things around the city. I still get lost sometimes.' Sami showed him the address. Murad pointed to the line on the map, then to the sign above them.",
+          "'Before you follow people, check where they're going.' Sami smiled, but stayed still until he understood the route. He disliked asking twice. Murad seemed to notice. 'A second question is cheaper than a second journey,' he said. Then his phone rang, and he hurried away.",
+          "Later, Sami walked through the old centre. Near Al Masmak, heavy walls and four corner towers rose above the streets. A display told the story of Abdulaziz returning to Riyadh in 1902. Sami took a photograph to send his sister. 'A landmark,' she wrote back. 'Good. But have you found a room?' He put away the phone. He was collecting pictures when he needed an address.",
+          "The first room advertisement said 'near the centre'. The owner explained that this did not mean near Sami's future office. The second room cost more, but the office address was within walking distance. Sami could not judge either place from the rent alone.",
+          "At a small shop, he bought water and asked about the second address. A woman repairing the cover of an old book looked up. 'That's the room above my shop,' she said. 'I'm Noura. You can see it after I finish this page. It belongs to a customer, and I promised it today.'",
+          "Sami waited. Through the open doorway behind her, he saw tables, books and a wall clock. One chair had a handwritten sign: PLEASE LEAVE THIS PLACE FREE. When he asked why, Noura did not answer at once. 'Someone comes here after work,' she said. 'He needs that chair more than you think.'"
+        ],
+        "translation": "وصل سامي إلى محطة قصر الحكم لزيارة غرفة قبل مقابلة عمل. كاد يتجه إلى الخط الخطأ، وساعده مراد على فهم المسار. صار يرى الفرق بين الموقع على الشاشة والمسافة التي سيعيشها يوميًا. قاده البحث عن السكن إلى محل نورة لترميم الكتب، وهناك لفت انتباهه كرسي محفوظ لشخص لم يأتِ بعد.",
+        "words": [
+          [
+            "destination",
+            "وجهة",
+            "Check your destination before you board.",
+            "المكان الذي تتجه إليه الرحلة؛ السياق يحدد الوجهة المقصودة."
+          ],
+          [
+            "platform",
+            "رصيف القطار",
+            "He followed a group towards a platform.",
+            "هنا رصيف انتظار القطار، وليس منصة إلكترونية."
+          ],
+          [
+            "landmark",
+            "مَعلم بارز",
+            "Al Masmak became a landmark on his map.",
+            "مكان معروف يساعد على تمييز المدينة أو الاستدلال على الموقع."
+          ],
+          [
+            "within walking distance",
+            "على مسافة يمكن قطعها مشيًا",
+            "The office was within walking distance.",
+            "التعبير يصف قربًا عمليًا للمشي، ولا يحدد عدد دقائق ثابتًا."
+          ],
+          [
+            "route",
+            "مسار",
+            "Check the route before you leave.",
+            "المسار الذي تتبعه للوصول، وليس الوجهة نفسها."
+          ],
+          [
+            "directions",
+            "اتجاهات",
+            "The streets continued in different directions.",
+            "في النص اتجاهات الحركة؛ وقد تعني إرشادات الطريق في سياق آخر."
+          ],
+          [
+            "get lost",
+            "يضل الطريق",
+            "It is easy to get lost in a new district.",
+            "تعبير يُستخدم كوحدة واحدة عن فقدان الطريق."
+          ],
+          [
+            "advertisement",
+            "إعلان",
+            "The advertisement did not show the full cost.",
+            "ad صيغة مختصرة شائعة للكلمة.",
+            [
+              "advertisements"
+            ]
+          ],
+          [
+            "follow",
+            "يتبع",
+            "Do not follow a crowd without checking the route.",
+            "قد تتبع شخصًا أو مسارًا أو تعليمات."
+          ],
+          [
+            "reach",
+            "يصل إلى",
+            "You can reach the office on foot.",
+            "يأتي بعدها المكان مباشرة: reach the station.",
+            [
+              "reached"
+            ]
+          ]
+        ],
+        "grammar": {
+          "title": "المقارنة في الاختيار",
+          "explain": "نستخدم صفة المقارنة ثم than لمقارنة خيارين. مع صفات قصيرة مثل cheap نستخدم cheaper، ومع كثير من الصفات الأطول نستخدم more. والمقارنة قد تتناول التكلفة أو الوقت أو الملاءمة.",
+          "examples": [
+            [
+              "A second question is cheaper than a second journey.",
+              "السؤال مرة ثانية أقل كلفة من رحلة ثانية."
+            ],
+            [
+              "This route is more convenient than the other one.",
+              "هذا المسار أنسب من الآخر."
+            ]
+          ]
+        },
+        "summary": "Sami learns to check a route instead of following a crowd. His search for a room takes him to Noura’s book-repair shop, where an empty chair raises a question.",
+        "questions": [
+          [
+            "قواعد",
+            "You can ___ the office on foot.",
+            [
+              "reach",
+              "reaches",
+              "to reach",
+              "reaching"
+            ],
+            0,
+            "بعد can يأتي الفعل الأساسي: reach."
+          ],
+          [
+            "قواعد",
+            "This route is ___ than the other one.",
+            [
+              "shortest",
+              "shorter",
+              "short",
+              "more shorter"
+            ],
+            1,
+            "للمقارنة بين مسارين نستخدم shorter than."
+          ],
+          [
+            "قواعد",
+            "The station ___ two main entrances.",
+            [
+              "have",
+              "are",
+              "has",
+              "having"
+            ],
+            2,
+            "The station مفرد، لذلك has عند التعبير عن امتلاك أو وجود شيء فيه."
+          ],
+          [
+            "قواعد",
+            "I am ___ for the correct platform.",
+            [
+              "look",
+              "looks",
+              "looked",
+              "looking"
+            ],
+            3,
+            "am + فعل ينتهي بـ ing: am looking."
+          ],
+          [
+            "مفردات",
+            "Check the train’s ___ before you board.",
+            [
+              "destination",
+              "deposit",
+              "income",
+              "agreement"
+            ],
+            0,
+            "destination هي وجهة الرحلة."
+          ],
+          [
+            "مفردات",
+            "We chose a different ___ to avoid the roadworks.",
+            [
+              "receipt",
+              "route",
+              "fee",
+              "customer"
+            ],
+            1,
+            "route هي الطريق أو المسار المتبع."
+          ],
+          [
+            "مفردات",
+            "If you cannot find the way, you may ___.",
+            [
+              "take turns",
+              "pay in advance",
+              "get lost",
+              "keep a receipt"
+            ],
+            2,
+            "get lost تعني يضل الطريق."
+          ],
+          [
+            "مفردات",
+            "The museum is a well-known ___ in the city.",
+            [
+              "payment",
+              "supplier",
+              "shift",
+              "landmark"
+            ],
+            3,
+            "landmark هو معلم بارز في المكان."
+          ],
+          [
+            "تعبيرات",
+            "Choose the natural phrase: “The hotel is ___.”",
+            [
+              "within walking distance",
+              "inside walking distance",
+              "by walking distance",
+              "with walk distance"
+            ],
+            0,
+            "التعبير المعتاد: within walking distance."
+          ],
+          [
+            "تعبيرات",
+            "Correct the sentence: “We can reaches the station.”",
+            [
+              "We can reaching the station.",
+              "We can reach the station.",
+              "We can to reach the station.",
+              "We can reached the station."
+            ],
+            1,
+            "لا نضيف s أو to إلى الفعل بعد can."
+          ]
+        ]
+      },
+      {
+        "title": "The Cost of a Cheap Room",
+        "ar": "ثمن الغرفة الرخيصة",
+        "text": [
+          "The room above the shop was clean, but one window faced a wall. Sami tested the tap, opened the cupboard and listened to the street. It was not the room from his best dreams. It was a room he could afford while he found his feet.",
+          "Noura placed a sheet of paper on the table. The room had a fixed monthly rent. There was also a deposit, which could be returned after he left if the room was in good condition and the agreed payments were complete. The deposit was money he would need now, even if he could get it back later.",
+          "'Do I have to pay three months in advance?' Sami asked. 'No. One month,' she replied. He remembered the cheaper advertisement. That owner wanted several months at once. The lower monthly price did not help if Sami could not pay the first amount.",
+          "He opened a note on his phone. Under each room, he wrote rent, travel costs, time and the first payment. The cheaper room was far from the interview address. Repeated journeys would cost money, and the long trip could make an early start harder. He wrote TOTAL COST above the two lists.",
+          "'And if the job doesn't work out?' he asked. Noura pointed to the notice period. He had to tell her thirty days before leaving. They read the dates together and wrote down the condition of the room. Sami took a copy of the agreement. He could understand a friendly smile, but he could not keep one as a record.",
+          "Before paying, he asked if he could try the journey to the office. He walked there, found the correct entrance and returned by another street. He did not test every possible delay, but he knew more than he knew from the advertisement. The buildings no longer looked like small squares on his phone.",
+          "That evening, he passed the King Abdulaziz Historical Center in Al Murabba. Between the streets were gardens, cultural buildings and Murabba Palace. The palace once stood outside the old city. Now Riyadh reached far beyond it. He sat for a few minutes. Old rooms and new journeys existed beside each other here. He wondered how many people arrived in the city believing that speed was the same as progress.",
+          "When he returned, the chair behind Noura's shop was no longer empty. Murad was sitting there with a book and a pencil. He looked tired. 'You found your destination,' he said. Noura turned off the noisy machine at her desk. For the first time that day, the room was quiet."
+        ],
+        "translation": "فحص سامي الغرفة وقارن الإيجار والدفعة الأولى والتنقل والوقت. فهم أن الإيجار الأقل قد يخفي تكلفة أكبر، وأن التأمين يختلف عن المصروف النهائي. قرأ شرط الإشعار، واختبر طريق المكتب قبل الاتفاق. مر بمركز الملك عبدالعزيز التاريخي، ثم عاد ليكتشف أن مراد هو صاحب الكرسي المحفوظ.",
+        "words": [
+          [
+            "deposit",
+            "مبلغ تأمين",
+            "The deposit could be returned under the agreement.",
+            "مبلغ يُدفع مقدمًا لضمان الالتزام، وتحدد شروط الاتفاق ما يُعاد منه."
+          ],
+          [
+            "in advance",
+            "مقدمًا",
+            "The owner wanted several months in advance.",
+            "الدفع قبل الفترة التي يقابلها، وليس مجرد الدفع في الموعد."
+          ],
+          [
+            "total cost",
+            "التكلفة الإجمالية",
+            "He compared the total cost, not only the rent.",
+            "في القصة تجمع المقارنة السكن والتنقل، مع الانتباه للوقت والسيولة اللازمة."
+          ],
+          [
+            "notice period",
+            "مدة الإشعار",
+            "He read the notice period before agreeing.",
+            "الفترة المتفق عليها لإبلاغ الطرف الآخر قبل المغادرة؛ الثلاثون يومًا شرط هذه القصة فقط."
+          ],
+          [
+            "monthly rent",
+            "إيجار شهري",
+            "Compare the monthly rent with other costs.",
+            "المبلغ المقابل لشهر، وليس بالضرورة كامل الدفعة الأولى."
+          ],
+          [
+            "agreement",
+            "اتفاق",
+            "Keep a copy of the agreement.",
+            "ما اتفق عليه الطرفان؛ والنسخة المكتوبة تساعد على الرجوع إليه."
+          ],
+          [
+            "afford",
+            "يقدر على تحمل التكلفة",
+            "I can afford this room, but not that one.",
+            "القدرة المالية؛ يشيع استعمال can afford وcannot afford."
+          ],
+          [
+            "condition",
+            "حالة / شرط",
+            "Check the condition of the room.",
+            "في هذا المثال حالة الغرفة؛ وقد تعني شرطًا في اتفاق.",
+            [
+              "conditions"
+            ]
+          ],
+          [
+            "payment",
+            "دفعة / سداد",
+            "The first payment includes more than one item.",
+            "المبلغ أو عملية السداد بحسب السياق.",
+            [
+              "payments"
+            ]
+          ],
+          [
+            "travel costs",
+            "تكاليف التنقل",
+            "Travel costs can change the total cost.",
+            "مصروف الانتقال، وليس سعر السكن نفسه."
+          ]
+        ],
+        "grammar": {
+          "title": "Have to: التزام، وDon’t have to: عدم إلزام",
+          "explain": "have to تعبّر عن التزام. don’t have to تعني أن الفعل ليس ضروريًا، أما must not فتعني المنع. مع he وshe وit نستخدم has to، ويصبح السؤال: Does he have to…?",
+          "examples": [
+            [
+              "Do I have to pay three months in advance?",
+              "هل يلزمني دفع ثلاثة أشهر مقدمًا؟"
+            ],
+            [
+              "You don't have to pay three months.",
+              "لا يلزمك دفع ثلاثة أشهر."
+            ],
+            [
+              "You must not change the agreement without consent.",
+              "يجب ألا تغيّر الاتفاق دون موافقة."
+            ]
+          ]
+        },
+        "summary": "Sami compares the real cost of two rooms, reads the agreement and tests his route. He discovers why Murad needs Noura’s quiet reading room.",
+        "questions": [
+          [
+            "قواعد",
+            "Do I ___ to pay the whole amount today?",
+            [
+              "has",
+              "having",
+              "have",
+              "had"
+            ],
+            2,
+            "السؤال: Do I have to…?"
+          ],
+          [
+            "قواعد",
+            "The tenant ___ to give notice before leaving.",
+            [
+              "have",
+              "having",
+              "are",
+              "has"
+            ],
+            3,
+            "مع المفرد The tenant نستخدم has to."
+          ],
+          [
+            "قواعد",
+            "I cannot ___ this room at that price.",
+            [
+              "afford",
+              "affords",
+              "affording",
+              "to afford"
+            ],
+            0,
+            "بعد cannot يأتي afford دون to."
+          ],
+          [
+            "قواعد",
+            "Choose the correct phrase.",
+            [
+              "a copy from agreement",
+              "a copy of the agreement",
+              "a copy at the agreement",
+              "a copy to agreement"
+            ],
+            1,
+            "نقول a copy of something."
+          ],
+          [
+            "مفردات",
+            "The owner asks for a refundable ___.",
+            [
+              "destination",
+              "route",
+              "deposit",
+              "shift"
+            ],
+            2,
+            "deposit هو مبلغ التأمين وفق الشروط."
+          ],
+          [
+            "مفردات",
+            "Rent plus transport gives a better picture of the ___.",
+            [
+              "contact name",
+              "notice period",
+              "reading group",
+              "total cost"
+            ],
+            3,
+            "total cost تجمع بنود التكلفة المرتبطة بالاختيار."
+          ],
+          [
+            "مفردات",
+            "The ___ tells you how early you must announce that you are leaving.",
+            [
+              "notice period",
+              "ground floor",
+              "delivery slot",
+              "monthly income"
+            ],
+            0,
+            "notice period هي مدة الإشعار."
+          ],
+          [
+            "مفردات",
+            "Check the ___ of the room before accepting it.",
+            [
+              "destination",
+              "condition",
+              "reply",
+              "priority"
+            ],
+            1,
+            "condition هنا حالة الغرفة."
+          ],
+          [
+            "تعبيرات",
+            "“Payment is required in advance” means:",
+            [
+              "Pay only after leaving.",
+              "Payment is optional.",
+              "Pay before the relevant period begins.",
+              "The amount is a refund."
+            ],
+            2,
+            "in advance تفيد التقديم في الوقت."
+          ],
+          [
+            "تعبيرات",
+            "Choose the correct request.",
+            [
+              "Could I has a copy of the agreement?",
+              "Could I having a copy of the agreement?",
+              "Could I had a copy of the agreement?",
+              "Could I have a copy of the agreement?"
+            ],
+            3,
+            "بعد could يأتي have بصيغته الأساسية."
+          ]
+        ]
+      },
+      {
+        "title": "The Chair by the Window",
+        "ar": "الكرسي قرب النافذة",
+        "text": [
+          "Murad was studying a page of English instructions. Some words belonged to his work. Others belonged to the training course he wanted to enter. At home, three people shared his room, and their working hours were different. The chair at Noura's shop gave him one quiet hour before he went back.",
+          "'I can find almost any address in Riyadh,' he told Sami. 'Finding a quiet place is harder.' At the other table, a young woman closed her laptop. Her name was Dima. She was preparing for a job interview. She had good answers on paper, she said, but the questions changed when a real person asked them.",
+          "Noura introduced the room as The Corner. She opened it behind her book-repair shop three evenings a week. Nobody paid to sit there. Some people repaired a book in return. Others helped a new reader. Noura once taught business studies. After leaving the classroom, she missed seeing a difficult idea become clear to someone. The room gave her that feeling again.",
+          "Then Sami noticed a date circled on the wall. In three weeks, Hamad, the owner of the building, would decide what to do with the extra room. Noura paid rent for her shop, but the room behind it had been free for six months. Hamad now needed income from that space. The circled date was their deadline.",
+          "'He wants to turn it into storage,' Dima said. 'It sounds ugly until you remember that he also has bills.' Noura looked away. She thought the room's value was clear to everyone who entered it. Hamad wanted a plan that could pay its costs and continue after one busy evening.",
+          "Sami offered to tell people at his new workplace about The Corner, if he got the job. Noura asked him to bring ten people. He nearly said yes. Then he looked at Murad's tired face. He could invite ten people; he could not promise that ten people would come.",
+          "'I can make the invitation and help on Thursday,' he said. 'That's my commitment. We need another person for the other evenings.' Murad could help after his delivery shift, but not before it. Dima suggested that they take turns. They wrote down names beside days, including the days each person could not help. They wanted a reliable rota, not the longest list.",
+          "Noura read the small list. There were fewer hours than she wanted. But the hours now belonged to real people with real limits. At the door, she stopped Sami. 'Hamad says I rely on kindness instead of a plan,' she said. 'I need you to help me prove him wrong.' Sami was not sure that Hamad was completely wrong."
+        ],
+        "translation": "فهم سامي أن غرفة القراءة تلبي احتياجات حقيقية: مراد يبحث عن الهدوء للتعلّم، وديمة تستعد لمقابلة. لكن مجانية الغرفة المؤقتة قاربت نهايتها، ومالك المبنى يحتاج إلى دخل. رفض سامي أن يعد بحضور لا يملكه، والتزم بمهام محددة. أدرك أيضًا أن نورة تحتاج إلى خطة، لا إلى إثبات أن المالك شخص سيئ.",
+        "words": [
+          [
+            "deadline",
+            "موعد نهائي",
+            "They had a deadline in three weeks.",
+            "آخر موعد لإنجاز أمر أو تقديمه؛ يختلف عن أي موعد عادي."
+          ],
+          [
+            "commitment",
+            "التزام",
+            "Helping on Thursday was a commitment he could keep.",
+            "شيء تتعهد به وتتحمل مسؤولية الوفاء به."
+          ],
+          [
+            "reliable",
+            "يمكن الاعتماد عليه",
+            "A reliable plan needs people who can keep their promises.",
+            "المقصود ثبات الوفاء، وليس مجرد الحماس أو حسن النية."
+          ],
+          [
+            "take turns",
+            "يتناوبون",
+            "They agreed to take turns.",
+            "يتولى كل شخص دوره في وقت متفق عليه."
+          ],
+          [
+            "shift",
+            "وردية / فترة عمل",
+            "My shift ends at seven.",
+            "فترة عمل محددة في جدول الموظف."
+          ],
+          [
+            "prepare",
+            "يستعد / يجهّز",
+            "Prepare your questions before the meeting.",
+            "prepare for تعني يستعد لحدث، وprepare شيئًا تعني يجهزه.",
+            [
+              "preparing"
+            ]
+          ],
+          [
+            "in return",
+            "في المقابل",
+            "They helped repair books in return.",
+            "تربط ما يقدمه شخص بما يحصل عليه مقابله."
+          ],
+          [
+            "income",
+            "دخل",
+            "The room needs a source of income.",
+            "ما يدخل من مال، وليس الربح الصافي بالضرورة."
+          ],
+          [
+            "storage",
+            "تخزين / مساحة تخزين",
+            "The owner needs a room for storage.",
+            "اسم للنشاط أو الاستخدام؛ store قد تكون فعلًا أو متجرًا."
+          ],
+          [
+            "rely on",
+            "يعتمد على",
+            "Do not rely on an unconfirmed message.",
+            "يأتي بعدها الشخص أو الشيء الذي تعتمد عليه."
+          ]
+        ],
+        "grammar": {
+          "title": "Ask / Tell + شخص + To",
+          "explain": "ask + شخص + to + فعل تُستخدم لطلب فعل من شخص. tell تأتي بالطريقة نفسها عند توجيه الشخص إلى فعل شيء. للنفي نضع not قبل to.",
+          "examples": [
+            [
+              "Noura asked Sami to bring ten people.",
+              "طلبت نورة من سامي إحضار عشرة أشخاص."
+            ],
+            [
+              "He told her not to promise a number.",
+              "طلب منها ألا تعد بعدد."
+            ]
+          ]
+        },
+        "summary": "The Corner matters to people with different needs, but it cannot remain free without a workable plan. Sami begins by making a limited, honest commitment.",
+        "questions": [
+          [
+            "قواعد",
+            "They agreed ___ turns.",
+            [
+              "to take",
+              "take",
+              "taking to",
+              "taken"
+            ],
+            0,
+            "agree to + الفعل الأساسي."
+          ],
+          [
+            "قواعد",
+            "She asked me ___ the meeting.",
+            [
+              "prepare for",
+              "to prepare for",
+              "preparing to",
+              "prepared for"
+            ],
+            1,
+            "ask + شخص + to + فعل، وprepare for تعني يستعد لحدث."
+          ],
+          [
+            "قواعد",
+            "Do not rely ___ a promise without a date.",
+            [
+              "at",
+              "to",
+              "on",
+              "by"
+            ],
+            2,
+            "التركيب الصحيح rely on."
+          ],
+          [
+            "قواعد",
+            "He ___ on the evening shift this week.",
+            [
+              "working",
+              "work",
+              "are working",
+              "is working"
+            ],
+            3,
+            "He is working: ترتيب صحيح للمضارع المستمر."
+          ],
+          [
+            "مفردات",
+            "A person who keeps agreed promises is ___.",
+            [
+              "reliable",
+              "refundable",
+              "available in stock",
+              "monthly"
+            ],
+            0,
+            "reliable تعني يمكن الاعتماد عليه."
+          ],
+          [
+            "مفردات",
+            "We must send the application before the ___.",
+            [
+              "platform",
+              "deadline",
+              "deposit",
+              "storage"
+            ],
+            1,
+            "deadline آخر موعد محدد."
+          ],
+          [
+            "مفردات",
+            "Money coming into a business is its ___.",
+            [
+              "expense",
+              "notice",
+              "income",
+              "route"
+            ],
+            2,
+            "income دخل، وexpense مصروف."
+          ],
+          [
+            "مفردات",
+            "The extra room is used for ___.",
+            [
+              "stored",
+              "to store it",
+              "stores of",
+              "storage"
+            ],
+            3,
+            "بعد for هنا نحتاج اسمًا: storage."
+          ],
+          [
+            "تعبيرات",
+            "Choose the natural expression for sharing a duty.",
+            [
+              "We will take turns.",
+              "We will make turns.",
+              "We will do turns.",
+              "We will get turn."
+            ],
+            0,
+            "take turns هو التعبير المستخدم للتناوب."
+          ],
+          [
+            "تعبيرات",
+            "Complete: “I can help on Friday. That is a ___ I can keep.”",
+            [
+              "destination",
+              "commitment",
+              "floor",
+              "receipt"
+            ],
+            1,
+            "make/keep a commitment: تقديم التزام والوفاء به."
+          ]
+        ]
+      },
+      {
+        "title": "Available Is Not a Promise",
+        "ar": "متاح لا تعني وعدًا",
+        "text": [
+          "On Sunday morning, Sami arrived for his interview at Bridge Office Services. The company helped small organisations buy desks, chairs and other equipment. Maha, the team leader, asked how he would answer a customer if he did not know the answer. 'I would find out,' he said. 'And if that takes time?' 'I would tell the customer when I'll reply.'",
+          "Maha offered him a paid trial at work. He would help with customer calls while an experienced colleague checked his orders. For the first few days, Sami listened more than he spoke. People rarely wanted only a price. They wanted a date, a clear answer or someone who remembered the last conversation.",
+          "Imad, who worked at a training centre, called about twelve chairs. A course would start on Tuesday morning. The supplier's list showed the chairs as available. Sami felt pleased that he could answer quickly. 'Yes, we can get them to you before the course,' he said.",
+          "Across the desk, Maha raised her hand. After the call, she pointed to the word available. It meant the chairs were in stock. It did not mean a delivery team had time to carry them to that particular room. Sami had turned one piece of information into a larger promise.",
+          "He called the supplier to confirm a delivery slot. Then he called Imad again. 'I have checked the stock. I am checking delivery now. Can you send the exact address, floor and contact name?' Imad paused. 'I thought everything was confirmed.' Sami felt his face grow hot. 'I answered too quickly,' he said.",
+          "The supplier could deliver on Monday afternoon. Imad sent the address in writing, and Sami read it back to him: building, floor, room and time. On the order he wrote SECOND FLOOR, then asked about the lift. Imad said it was working. Sami sent a written summary and asked him to confirm it.",
+          "At lunch, Dima sent a message. The Corner needed a poster. Sami wanted to finish it quickly, but he still had to follow the office order until delivery was complete. He told her when he could help instead of disappearing. In the evening, she replied with a photograph of the first poster. She had started without waiting for him.",
+          "'You don't have to carry every task yourself,' Maha told him as he left. 'But if a task is yours, somebody must know where it stands.' On the way home, Sami received the driver's name for Monday's delivery. It was Murad. The city had begun to join people together in ways his map could not show."
+        ],
+        "translation": "بدأ سامي فترة تجربة مدفوعة في شركة تجهيز مكاتب. كاد يعد العميل إمدادًا في موعد محدد اعتمادًا على توافر المخزون فقط. صحح كلامه، وتحقق من النقل والعنوان والطابق والمصعد، ثم أكد التفاصيل كتابة. تعلّم أن سرعة الرد لا تكفي، وأن زميله في غرفة القراءة مراد سيكون سائق التوصيل.",
+        "words": [
+          [
+            "available",
+            "متاح",
+            "The chairs were available, but delivery was not yet confirmed.",
+            "متاح في المخزون هنا؛ لا تعني الكلمة وحدها حجز الخدمة أو ضمان الموعد."
+          ],
+          [
+            "supplier",
+            "مورّد",
+            "The supplier confirmed a delivery slot.",
+            "الجهة التي تزود الشركة بالبضاعة أو الخدمة."
+          ],
+          [
+            "confirm",
+            "يؤكد / يتحقق ويثبت",
+            "He called to confirm the delivery time.",
+            "تثبيت المعلومة بعد التحقق، لا مجرد تكرار توقع."
+          ],
+          [
+            "in writing",
+            "كتابةً",
+            "The customer sent the details in writing.",
+            "بصيغة مكتوبة يمكن الرجوع إليها."
+          ],
+          [
+            "in stock",
+            "متوافر في المخزون",
+            "The chairs are in stock.",
+            "تعبير ثابت عن المخزون؛ لا يحسم موعد التوصيل."
+          ],
+          [
+            "delivery slot",
+            "فترة محددة للتوصيل",
+            "Please reserve a delivery slot.",
+            "وقت أو نطاق زمني مخصص للتوصيل."
+          ],
+          [
+            "customer",
+            "عميل",
+            "The customer needs a clear answer.",
+            "الشخص أو الجهة التي تطلب المنتج أو الخدمة."
+          ],
+          [
+            "reply",
+            "يرد / رد",
+            "I will reply before noon.",
+            "reply to a message: يرد على رسالة."
+          ],
+          [
+            "contact",
+            "جهة أو شخص للتواصل",
+            "Who is the contact for this delivery?",
+            "في هذا الاستخدام شخص يمكن الرجوع إليه للتنسيق."
+          ],
+          [
+            "read back",
+            "يعيد قراءة المعلومة للتأكيد",
+            "Please read the address back to me.",
+            "تكرار المعلومة للتأكد من التقاطها بدقة.",
+            [
+              "read it back"
+            ]
+          ]
+        ],
+        "grammar": {
+          "title": "المضارع التام ونتيجته الحالية",
+          "explain": "have/has + التصريف الثالث يربط حدثًا سابقًا بحالته أو أثره الآن. في هذا السياق: I have checked the stock تعني أن التحقق تم ونتيجته متاحة الآن. أما وقت ماضٍ محدد مثل yesterday فيناسبه الماضي البسيط.",
+          "examples": [
+            [
+              "I have checked the stock.",
+              "تحققت من المخزون؛ هذه هي الحالة الآن."
+            ],
+            [
+              "I checked it yesterday.",
+              "تحققت منه أمس."
+            ]
+          ]
+        },
+        "summary": "Sami learns that stock availability and a confirmed delivery are different. He corrects an early promise and records the details before the order moves forward.",
+        "questions": [
+          [
+            "قواعد",
+            "The supplier ___ confirmed the delivery time.",
+            [
+              "have",
+              "is",
+              "has",
+              "does"
+            ],
+            2,
+            "The supplier مفرد، والمضارع التام هنا has confirmed."
+          ],
+          [
+            "قواعد",
+            "Please reply ___ my email before noon.",
+            [
+              "at",
+              "on",
+              "from",
+              "to"
+            ],
+            3,
+            "reply to a message/email."
+          ],
+          [
+            "قواعد",
+            "The items ___ in stock today.",
+            [
+              "are",
+              "is",
+              "has",
+              "be"
+            ],
+            0,
+            "The items جمع، فنستخدم are."
+          ],
+          [
+            "قواعد",
+            "Choose the correct sentence.",
+            [
+              "I have checked the details yesterday.",
+              "I checked the details yesterday.",
+              "I has checked the details yesterday.",
+              "I checking the details yesterday."
+            ],
+            1,
+            "مع وقت ماضٍ محدد مثل yesterday نستخدم الماضي البسيط."
+          ],
+          [
+            "مفردات",
+            "The company that provides the chairs is the ___.",
+            [
+              "tenant",
+              "passenger",
+              "supplier",
+              "landmark"
+            ],
+            2,
+            "supplier هو المورّد."
+          ],
+          [
+            "مفردات",
+            "We need a delivery ___ on Monday afternoon.",
+            [
+              "deposit",
+              "income",
+              "condition",
+              "slot"
+            ],
+            3,
+            "delivery slot فترة محددة للتوصيل."
+          ],
+          [
+            "مفردات",
+            "Please ___ the date after checking it.",
+            [
+              "confirm",
+              "cancel out",
+              "store into",
+              "afford to"
+            ],
+            0,
+            "confirm تثبيت المعلومة بعد التحقق."
+          ],
+          [
+            "مفردات",
+            "Who is the main ___ for this order?",
+            [
+              "expense",
+              "contact",
+              "route",
+              "receipt"
+            ],
+            1,
+            "contact هنا شخص أو جهة للتنسيق."
+          ],
+          [
+            "تعبيرات",
+            "Complete: “Please send the details ___.”",
+            [
+              "on writing",
+              "by write",
+              "in writing",
+              "with written"
+            ],
+            2,
+            "التعبير الصحيح in writing."
+          ],
+          [
+            "تعبيرات",
+            "A customer asks, “Is delivery confirmed?” You have checked only stock. Choose the accurate reply.",
+            [
+              "Everything is confirmed because we have stock.",
+              "Available always means delivered.",
+              "Stock and delivery dates are the same.",
+              "The items are in stock. I will check the delivery slot."
+            ],
+            3,
+            "الرد يميز بين المخزون والموعد الذي لم يتحقق منه بعد."
+          ]
+        ]
+      },
+      {
+        "title": "The Missing Delivery",
+        "ar": "التوصيل المفقود",
+        "text": [
+          "At twenty past two on Monday, Imad called. 'Your chairs haven't arrived,' he said. 'The room is empty.' Sami opened the order. The supplier's message showed the word ARRIVED beside Murad's name. For a moment, two people seemed to be describing different cities.",
+          "Sami almost told Imad that the driver was already there. Instead, he asked where Imad was waiting. 'At reception, by the main door.' Sami checked the delivery notes. They directed the vehicle to the loading entrance at the back of the building. An address could be correct and still leave two people far apart.",
+          "Murad did not answer the first call. Sami looked at the time and imagined the van turning into another street. He remembered how easily he followed the wrong group at the station. He had a picture in his head, but a picture was not evidence.",
+          "Then Murad sent a photograph. He was at the loading entrance. A sign on the lift said it was out of order. It had stopped working that morning. He could not safely carry twelve chairs upstairs alone. He had called the contact number twice while Imad was in a meeting. He added a message: 'Sorry about the delay.'",
+          "Sami put the facts in order: the delivery address was right, the lift information was now wrong, and the two people had not spoken. He called Imad. 'The driver is at the back entrance. The lift is not working. Do you have a room on the ground floor that can hold the course?'",
+          "There was a long pause. Imad checked with a colleague. A smaller room was free, and the twelve chairs would fit. He met Murad at the loading entrance and showed him the way. The course could start the next morning without moving the chairs upstairs. Sami asked both men to confirm that the delivery was complete.",
+          "After work, Sami found Murad at The Corner. 'I knew you,' Sami said, 'but I didn't know what happened. I had to check.' Murad closed his book. 'That's fair. Being your friend doesn't mean you have to believe every message I send. I was worried that my name would be enough to blame me.'",
+          "Later, Maha read Sami's notes. 'You took responsibility for finding a solution,' she said. 'You didn't take responsibility for facts you couldn't know.' Before leaving, Sami set a reminder to follow up with Imad after the course began. An order marked complete was not yet a customer he understood."
+        ],
+        "translation": "بدت رسالتا العميل والمورّد متناقضتين: العميل لم يرَ الكراسي، والسائق مسجل على أنه وصل. تحقق سامي بدل إصدار حكم. كان مراد عند مدخل التحميل، وتعطل المصعد بعد تأكيد الطلب، ولم تصل مكالماته إلى العميل. ساعد سامي في نقل الدورة إلى قاعة أرضية مناسبة، وأكد اكتمال التوصيل مع الطرفين، ثم حدد متابعة لنتيجة الاستخدام.",
+        "words": [
+          [
+            "evidence",
+            "دليل يمكن الاستناد إليه",
+            "A picture in his head was not evidence.",
+            "يفرق السياق بين التخمين وبين معلومة أو صورة أو سجل يمكن فحصه."
+          ],
+          [
+            "delay",
+            "تأخر / تأخير",
+            "A delivery delay does not explain its cause.",
+            "التأخر نتيجة ظاهرة؛ معرفة سببه تحتاج تحققًا."
+          ],
+          [
+            "responsibility",
+            "مسؤولية",
+            "He took responsibility for finding a solution.",
+            "هنا مسؤولية معالجة الموقف، ولا تعني الاعتراف بأنه تسبب في كل أجزائه."
+          ],
+          [
+            "follow up",
+            "يتابع بعد إجراء سابق",
+            "He planned to follow up after the course began.",
+            "العودة للتحقق من النتيجة، لا مجرد تكرار الاتصال دون غرض."
+          ],
+          [
+            "out of order",
+            "متعطل",
+            "The lift is out of order.",
+            "تعبير عن جهاز أو مرفق لا يعمل، لا عن طلب شراء."
+          ],
+          [
+            "loading entrance",
+            "مدخل التحميل",
+            "The van is at the loading entrance.",
+            "المدخل المخصص لتحميل البضائع أو تنزيلها."
+          ],
+          [
+            "ground floor",
+            "الطابق الأرضي",
+            "The meeting is on the ground floor.",
+            "الطابق عند مستوى الأرض في الاستعمال البريطاني هنا."
+          ],
+          [
+            "solution",
+            "حل",
+            "We need a practical solution.",
+            "ما يعالج المشكلة، وليس وصف المشكلة فقط."
+          ],
+          [
+            "check with",
+            "يتحقق بالسؤال لدى",
+            "I will check with my colleague.",
+            "الرجوع إلى شخص للتحقق من معلومة.",
+            [
+              "checked with"
+            ]
+          ],
+          [
+            "blame",
+            "يلوم / يحمل المسؤولية",
+            "Check the facts before you blame someone.",
+            "تحديد من تسبب في الخطأ؛ يختلف عن تولّي مهمة إصلاحه."
+          ]
+        ],
+        "grammar": {
+          "title": "الماضي المستمر: ما كان جاريًا وقت الحدث",
+          "explain": "was/were + فعل ينتهي بـ ing تصف نشاطًا كان جاريًا في وقت ماضٍ. يأتي معها الماضي البسيط للحدث الذي وقع خلاله. نستخدم was مع I/he/she/it وwere مع you/we/they.",
+          "examples": [
+            [
+              "He called while Imad was speaking to a colleague.",
+              "اتصل بينما كان عماد يتحدث مع زميل."
+            ],
+            [
+              "They were waiting when the message arrived.",
+              "كانوا ينتظرون عندما وصلت الرسالة."
+            ]
+          ]
+        },
+        "summary": "The delivery problem comes from different entrances, a newly broken lift and missed calls. Sami checks the evidence, helps find another room and follows the result through.",
+        "questions": [
+          [
+            "قواعد",
+            "While the driver ___, the customer called.",
+            [
+              "was waiting",
+              "were waiting",
+              "is waited",
+              "has waiting"
+            ],
+            0,
+            "The driver مفرد: was waiting."
+          ],
+          [
+            "قواعد",
+            "They ___ waiting when the message arrived.",
+            [
+              "was",
+              "were",
+              "have",
+              "is"
+            ],
+            1,
+            "مع They في الماضي المستمر نستخدم were."
+          ],
+          [
+            "قواعد",
+            "I will check ___ my colleague.",
+            [
+              "on to",
+              "at to",
+              "with",
+              "by of"
+            ],
+            2,
+            "check with someone: يتحقق بالسؤال لدى شخص."
+          ],
+          [
+            "قواعد",
+            "The course is ___ the ground floor.",
+            [
+              "in",
+              "at to",
+              "by of",
+              "on"
+            ],
+            3,
+            "مع الطابق نستخدم on the ground floor."
+          ],
+          [
+            "مفردات",
+            "A lift that is not working is ___.",
+            [
+              "out of order",
+              "in stock",
+              "in return",
+              "in advance"
+            ],
+            0,
+            "out of order تعني متعطل."
+          ],
+          [
+            "مفردات",
+            "Before reaching a conclusion, check the ___.",
+            [
+              "invitation font",
+              "evidence",
+              "monthly weather",
+              "floor colour"
+            ],
+            1,
+            "evidence هي المعلومات أو الأدلة التي يستند إليها الحكم."
+          ],
+          [
+            "مفردات",
+            "We need a practical ___ to the problem.",
+            [
+              "solved",
+              "solving to",
+              "solution",
+              "solve of"
+            ],
+            2,
+            "solution to a problem: حل لمشكلة."
+          ],
+          [
+            "مفردات",
+            "The goods arrive through the ___.",
+            [
+              "notice period",
+              "total income",
+              "trial period",
+              "loading entrance"
+            ],
+            3,
+            "loading entrance مدخل التحميل أو تنزيل البضائع."
+          ],
+          [
+            "تعبيرات",
+            "Choose the natural expression.",
+            [
+              "I will follow up tomorrow.",
+              "I will follow to tomorrow.",
+              "I will up follow tomorrow.",
+              "I will following up tomorrow."
+            ],
+            0,
+            "follow up فعل مركب للمتابعة بعد إجراء سابق."
+          ],
+          [
+            "تعبيرات",
+            "Correct: “She took responsible for the task.”",
+            [
+              "She took responsibility of to the task.",
+              "She took responsibility for the task.",
+              "She took responsibles for the task.",
+              "She took responsibility at to the task."
+            ],
+            1,
+            "take responsibility for: يتولى مسؤولية شيء."
+          ]
+        ]
+      },
+      {
+        "title": "People Behind the Numbers",
+        "ar": "الأشخاص خلف الأرقام",
+        "text": [
+          "The next Thursday, Dima placed a sheet of paper on Noura's table. Thirty people liked the poster online. Only six said they would come at a particular time. Noura looked disappointed. 'Thirty people care,' she said. 'Perhaps,' Dima replied. 'But caring and coming are different things.'",
+          "Sami thought of the chairs. Available had not meant booked. Now a number under a photograph did not mean someone would use a room. He asked what they actually knew. They had six replies, some questions and several friendly comments. They did not yet have evidence of regular demand.",
+          "They spoke to people who used the shop, and to people who walked past it. A student needed a quiet desk after seven. A mother wanted a short reading session before taking her child home. A retired man wanted help reading instructions on his new phone. Some people did not need The Corner at all.",
+          "Noura wanted to offer every activity. Dima asked her to choose a priority. The room had a few tables and the team had limited hours. They could not run a children's story, a quiet study session and a conversation group in the same small space at the same time.",
+          "On Friday, Sami and Dima walked near the King Abdulaziz Historical Center. He was beginning to recognise Al Murabba without checking every turn. They sat outside after their walk. Dima described an interview she failed the year before. She knew the company, but never asked what the job needed. 'I answered a question they weren't asking,' she said.",
+          "Back at the shop, they drew a weekly plan. Quiet study came on two evenings, with a separate short session for children. Noura could also teach a paid workshop on repairing books. The workshop and the shop's repair work could help pay for the free study space. The two purposes did not have to compete for the same hour.",
+          "They made an estimate for a month: six hundred riyals from workshops, four hundred from extra repairs and two hundred from Noura's shop. These were amounts left after materials and other direct costs. Twelve hundred riyals could support the room, if enough people actually booked. Sami circled the word IF.",
+          "Before printing the plan, they asked for feedback. Murad noticed that one study evening began before he finished work. Dima found another clash. They changed a time and removed one activity. The plan became smaller. Noura was quiet for a while, then drew a line through the old poster. She was finally planning for the people in front of her."
+        ],
+        "translation": "ميّز الفريق بين الإعجاب بصورة والحضور الفعلي، ثم سأل مستخدمي المكان وغير مستخدميه عن حاجاتهم. اختاروا أنشطة قليلة لا تتعارض، ووضعوا تقديرًا لدخل يمكن أن يدعم مساحة مجانية. لم يعاملوا التقدير كأنه دخل مضمون، وعدلوا أوقاتهم بعد ملاحظات مراد وديمة. صار التخطيط مبنيًا على أشخاص وقيود محددة.",
+        "words": [
+          [
+            "demand",
+            "طلب / حاجة فعلية",
+            "They needed evidence of regular demand.",
+            "هنا رغبة فعلية في استخدام الخدمة في وقت محدد، وليس إعجابًا عامًا بالفكرة."
+          ],
+          [
+            "priority",
+            "أولوية",
+            "They had to choose a priority.",
+            "ما يُقدّم عند محدودية الوقت أو المكان أو المال."
+          ],
+          [
+            "estimate",
+            "تقدير تقريبي",
+            "Their estimate depended on real bookings.",
+            "حساب مبني على افتراضات؛ لا يصبح نتيجة مؤكدة لمجرد كتابته."
+          ],
+          [
+            "feedback",
+            "ملاحظات تساعد على التحسين",
+            "They changed the plan after feedback.",
+            "قد تتضمن اعتراضًا أو احتياجًا عمليًا، وليست مدحًا فقط."
+          ],
+          [
+            "regular",
+            "منتظم / متكرر",
+            "We need regular use of the room.",
+            "يشير هنا إلى الاستمرار، لا إلى يوم واحد مزدحم."
+          ],
+          [
+            "limited",
+            "محدود",
+            "Our opening hours are limited.",
+            "له حدود في العدد أو الوقت أو الموارد."
+          ],
+          [
+            "book",
+            "يحجز",
+            "Please book your place in advance.",
+            "هنا فعل يحجز؛ وليس اسم كتاب.",
+            [
+              "booked",
+              "bookings"
+            ]
+          ],
+          [
+            "direct costs",
+            "تكاليف مباشرة",
+            "Subtract direct costs before estimating the contribution.",
+            "تكاليف ترتبط بالنشاط نفسه، كمواد الورشة."
+          ],
+          [
+            "support",
+            "يدعم / يغطي",
+            "The workshop can support the study space.",
+            "هنا المساعدة في استمرار المكان وتغطية احتياجاته."
+          ],
+          [
+            "clash",
+            "يتعارض",
+            "These two sessions clash.",
+            "يُستخدم لتعارض المواعيد أو الأنشطة."
+          ]
+        ],
+        "grammar": {
+          "title": "If: احتمال ونتيجة مستقبلية",
+          "explain": "في هذا النمط نستخدم If + المضارع البسيط، ثم will + الفعل الأساسي. صياغة الشرط لا تثبت أن النتيجة ستتحقق؛ إنها تربطها بتحقق الشرط.",
+          "examples": [
+            [
+              "If enough people book, the workshop will help pay the rent.",
+              "إذا حجز عدد كافٍ، ستساعد الورشة في دفع الإيجار."
+            ],
+            [
+              "If the times clash, we won't offer both activities.",
+              "إذا تعارضت الأوقات، فلن نقدم النشاطين معًا."
+            ]
+          ]
+        },
+        "summary": "The team replaces likes and guesses with conversations, limited priorities and a cost-based estimate. Feedback changes the plan before they present it to Hamad.",
+        "questions": [
+          [
+            "قواعد",
+            "If enough people book, the workshop ___ ahead.",
+            [
+              "went",
+              "going",
+              "will go",
+              "has go"
+            ],
+            2,
+            "If + مضارع، ثم will + الفعل الأساسي في النتيجة المستقبلية."
+          ],
+          [
+            "قواعد",
+            "If the times clash, we ___ change the schedule.",
+            [
+              "are",
+              "were to be",
+              "has",
+              "will"
+            ],
+            3,
+            "نتيجة مستقبلية: will change."
+          ],
+          [
+            "قواعد",
+            "We have ___ hours this week.",
+            [
+              "limited",
+              "limitly",
+              "limiting to",
+              "a limit of to"
+            ],
+            0,
+            "limited صفة تصف hours."
+          ],
+          [
+            "قواعد",
+            "Choose the correct sentence.",
+            [
+              "These two sessions clashes.",
+              "These two sessions clash.",
+              "These two sessions is clash.",
+              "These two sessions has clash."
+            ],
+            1,
+            "مع الجمع These sessions نستخدم clash دون s."
+          ],
+          [
+            "مفردات",
+            "Our first ___ is to keep the room quiet.",
+            [
+              "platform",
+              "receipt",
+              "priority",
+              "refund"
+            ],
+            2,
+            "priority ما نعطيه الأولوية."
+          ],
+          [
+            "مفردات",
+            "The calculation is an ___, not a guaranteed result.",
+            [
+              "estimatedly",
+              "estimating to",
+              "estimates of",
+              "estimate"
+            ],
+            3,
+            "estimate اسم مفرد يأتي بعد an."
+          ],
+          [
+            "مفردات",
+            "Please ___ a place before arriving.",
+            [
+              "book",
+              "booking",
+              "books",
+              "booked"
+            ],
+            0,
+            "Please + الفعل الأساسي، وbook هنا يحجز."
+          ],
+          [
+            "مفردات",
+            "We need feedback from ___ users.",
+            [
+              "regularly",
+              "regular",
+              "regulationly",
+              "regularity"
+            ],
+            1,
+            "regular صفة تصف users."
+          ],
+          [
+            "تعبيرات",
+            "Choose the natural expression.",
+            [
+              "There is demand at evening sessions.",
+              "There is demand to of evening sessions.",
+              "There is demand for evening sessions.",
+              "There is demand with to evening sessions."
+            ],
+            2,
+            "demand for something: طلب على شيء."
+          ],
+          [
+            "تعبيرات",
+            "Complete: “We calculated the amount left after ___.”",
+            [
+              "directly costed",
+              "direct costly",
+              "directs costing",
+              "direct costs"
+            ],
+            3,
+            "direct costs تركيب اسمي: تكاليف مباشرة."
+          ]
+        ]
+      },
+      {
+        "title": "The Terms of a Chance",
+        "ar": "شروط الفرصة",
+        "text": [
+          "Hamad arrived at the shop carrying a folder of building expenses. Sami expected a man who disliked books. Instead, Hamad stopped beside a repaired school atlas. 'My son had one like that,' he said. Then he sat down, opened his folder and asked about the plan.",
+          "Noura began with the people who needed The Corner. Hamad listened. Then he showed her the cost of recent building repairs. 'I believe the room matters,' he said. 'I also have to pay these bills. Storage brings money without asking anyone to organise an evening.'",
+          "Sami gave him their proposal. It separated confirmed bookings from their estimate. It also showed who would open the room, who would close it and how they would record use. Hamad read the first page twice. Then he asked, 'What happens if the workshop income is lower than you expect?'",
+          "Nobody answered immediately. Noura wanted to say that it would not happen. Dima asked Sami for a pen. They wrote a second plan with fewer workshop bookings. The expected money fell below the room's monthly fee. Sami felt the same cold in his hands as when Imad questioned his delivery promise.",
+          "Hamad offered a trial period of eight weeks. The fee for the room would be twelve hundred riyals per month. If the team also cleaned the shared entrance each week, he could reduce the fee by two hundred. He already paid for that work. They could negotiate the tasks, but could not leave them undefined.",
+          "Noura wanted to accept at once. Sami asked for time to check the work with the others. Murad could not clean on delivery mornings, and Dima could not promise every week. They agreed to take turns, with a second person named if someone was away. It was another cost, even though it did not leave their pockets as money.",
+          "They put the terms in writing: dates, payments, cleaning tasks and a review at the end of eight weeks. Everyone could read the same page. Before signing, Noura asked one more question. 'If the trial succeeds, can we discuss a longer agreement?' Hamad said yes, but made no promise about the result.",
+          "After he left, Noura said, 'I thought you would help me persuade him that I was right.' Sami closed the folder. 'I wanted the room to stay open. Those aren't exactly the same thing.' She looked towards Murad's chair, then back at the agreement. For once, she did not argue."
+        ],
+        "translation": "ظهر أن حمد يقدّر الكتب لكنه يحتاج إلى تغطية نفقات حقيقية. قدم الفريق مقترحًا يميز الحجوزات المؤكدة من التقديرات، واختبروا ما يحدث إذا انخفض الدخل. تفاوضوا على تجربة ثمانية أسابيع، ورسوم محددة يمكن تقليلها مقابل عمل تنظيف محدد. لم يقبلوا التزامات المتطوعين قبل سؤالهم، ووثقوا الشروط وإمكانية مناقشة استمرار لاحق دون ضمانه.",
+        "words": [
+          [
+            "proposal",
+            "مقترح قابل للمناقشة",
+            "Their proposal separated facts from estimates.",
+            "عرض منظم لما يُراد فعله، وكيف، وبأي مسؤوليات وموارد."
+          ],
+          [
+            "trial period",
+            "فترة تجربة",
+            "The trial period was eight weeks.",
+            "مدة محددة لاختبار الترتيب قبل تقرير الاستمرار."
+          ],
+          [
+            "negotiate",
+            "يتفاوض",
+            "They could negotiate the tasks.",
+            "مناقشة الشروط للوصول إلى اتفاق؛ لا تعني حصول طرف على كل ما يريده."
+          ],
+          [
+            "terms",
+            "شروط الاتفاق",
+            "They put the terms in writing.",
+            "هنا أحكام الاتفاق وتفاصيله، وليس المصطلحات اللغوية أو الفصول الدراسية."
+          ],
+          [
+            "expense",
+            "مصروف / نفقة",
+            "Keep a record of every expense.",
+            "ما يُدفع؛ لا تخلط بينه وبين income.",
+            [
+              "expenses"
+            ]
+          ],
+          [
+            "reduce",
+            "يقلل / يخفض",
+            "Can we reduce the monthly fee?",
+            "reduce by 200: يخفض بمقدار 200؛ reduce to 200: يخفض إلى 200."
+          ],
+          [
+            "fee",
+            "رسم / مقابل خدمة",
+            "The monthly fee is stated in the agreement.",
+            "مقابل خدمة أو استخدام؛ يحدده الاتفاق في القصة."
+          ],
+          [
+            "persuade",
+            "يقنع",
+            "Clear figures may persuade the owner.",
+            "persuade someone to do something: يقنع شخصًا بفعل شيء."
+          ],
+          [
+            "review",
+            "يراجع / مراجعة",
+            "We will review the agreement after the trial.",
+            "هنا إعادة تقييم الاتفاق، لا مراجعة كتاب أدبية."
+          ],
+          [
+            "accept",
+            "يقبل",
+            "Do not accept a task you cannot complete.",
+            "قبول عرض أو مهمة أو شرط."
+          ]
+        ],
+        "grammar": {
+          "title": "Could: اقتراح أو إمكانية",
+          "explain": "could تُستخدم هنا لطرح إمكانية أو اقتراح بلغة مرنة. بعدها يأتي الفعل الأساسي. لا تعني أن الطرف الآخر وافق، ولذلك يحتاج المقترح إلى رد واضح.",
+          "examples": [
+            [
+              "We could share the cleaning tasks.",
+              "يمكننا اقتسام مهام التنظيف."
+            ],
+            [
+              "Could we review the agreement after eight weeks?",
+              "هل يمكننا مراجعة الاتفاق بعد ثمانية أسابيع؟"
+            ]
+          ]
+        },
+        "summary": "The team negotiates an eight-week trial with clear costs and shared tasks. Noura learns that keeping the room open matters more than proving she was right.",
+        "questions": [
+          [
+            "قواعد",
+            "We could ___ the opening hours.",
+            [
+              "review",
+              "to review",
+              "reviews",
+              "reviewing"
+            ],
+            0,
+            "بعد could يأتي الفعل الأساسي."
+          ],
+          [
+            "قواعد",
+            "She persuaded him ___ the proposal.",
+            [
+              "read",
+              "to read",
+              "reading to",
+              "reads"
+            ],
+            1,
+            "persuade + شخص + to + فعل."
+          ],
+          [
+            "قواعد",
+            "They offered ___ reduce the fee.",
+            [
+              "for",
+              "at",
+              "to",
+              "by of"
+            ],
+            2,
+            "offer to do something."
+          ],
+          [
+            "قواعد",
+            "The fee fell from 1,200 to 1,000. It fell ___ 200.",
+            [
+              "to",
+              "on",
+              "with",
+              "by"
+            ],
+            3,
+            "reduce/fall by يحدد مقدار الانخفاض، لا الرقم النهائي."
+          ],
+          [
+            "مفردات",
+            "The written plan for discussion is a ___.",
+            [
+              "proposal",
+              "proposedly",
+              "proposing to",
+              "proposals of"
+            ],
+            0,
+            "proposal مقترح قابل للنقاش."
+          ],
+          [
+            "مفردات",
+            "We will test the arrangement during the ___.",
+            [
+              "notice address",
+              "trial period",
+              "platform route",
+              "delivery colour"
+            ],
+            1,
+            "trial period فترة تجربة محددة."
+          ],
+          [
+            "مفردات",
+            "We need to ___ the payment terms.",
+            [
+              "negotiation",
+              "negotiated",
+              "negotiate",
+              "negotiating"
+            ],
+            2,
+            "need to + الفعل الأساسي؛ negotiate يتفاوض."
+          ],
+          [
+            "مفردات",
+            "Repair bills are building ___.",
+            [
+              "income",
+              "refunds to visitors",
+              "destinations",
+              "expenses"
+            ],
+            3,
+            "expense مصروف؛ لا تخلطه بالدخل income."
+          ],
+          [
+            "تعبيرات",
+            "Choose the correct phrase.",
+            [
+              "accept the terms",
+              "accept to the terms",
+              "accept at the terms",
+              "accepting for the terms"
+            ],
+            0,
+            "accept فعل متعدٍّ: accept the terms."
+          ],
+          [
+            "تعبيرات",
+            "Complete: “Can we ___ the monthly fee?”",
+            [
+              "reduced",
+              "reduce",
+              "reduces",
+              "reduction"
+            ],
+            1,
+            "Can we + الفعل الأساسي reduce."
+          ]
+        ]
+      },
+      {
+        "title": "Before You Say Yes",
+        "ar": "قبل أن تقول نعم",
+        "text": [
+          "On the evening of the first workshop, Noura kept checking the door. Twelve places had been booked. Four people cancelled before the cancellation deadline in their booking terms, so they were entitled to a refund. The team sent the refunds without asking those people to explain their lives.",
+          "The workshop still went ahead with eight learners. Noura showed them how to repair a loose book cover. For the first few minutes, she spoke too quickly. Then a man held up a page the wrong way and laughed at himself. Other people asked questions. The room became less impressive to photograph and much easier to learn in.",
+          "After the workshop, Sami checked the money available for the first month. The completed repair work left four hundred riyals after its direct costs. Noura's shop added two hundred. After cancellations, the workshop contribution was four hundred instead of the six hundred in their first estimate. Together, that was one thousand, not twelve hundred.",
+          "It matched the reduced room fee only because they had agreed to clean the shared entrance. Noura paid it and saved the receipt. Dima checked the rota. Murad was down for a morning when his delivery shift now started earlier. His name looked reassuring on the page, but the time was no longer possible. He told the group before it became a missed promise.",
+          "Sami offered an alternative: he could take that week's task, and Murad could take his later slot. They changed the rota together. It was a way to keep a promise when working hours changed. A name written beside a task was useful only if the person could actually do it. Noura added a short check before each new week. The plan had begun to move with their lives.",
+          "Imad attended the workshop with his daughter. Afterwards, he spoke to Sami beside the shop door. 'You called after our course began,' he said. 'Most people only called before we paid.' The course went well, and the ground-floor room suited the group. Sami's follow-up had turned a delivery problem into a conversation about what the centre needed next.",
+          "The next day, Maha asked Sami to join a meeting. Imad's organisation was opening three more training rooms. It wanted a proposal with prices, responsibilities and delivery dates. It was an opportunity, not an order. Sami opened his notebook and wrote three questions before writing a single promise. Maha pulled up a chair beside him.",
+          "That Friday, he travelled through Qasr Al Hokm again. This time he checked his destination before walking towards the platform. The city was still too large to understand in one month. But now some of its doors had names behind them. At The Corner, Murad saved him a chair. Sami sat down, opened his notebook and turned to a clean page."
+        ],
+        "translation": "أُعيدت مبالغ الحجوزات الملغاة بحسب شروطها، وأقيمت الورشة بثمانية مشاركين. انخفض الدخل المتوقع، فظهر أثر خيار الرسوم الأقل ومسؤولية التنظيف التي تقابله. تغير جدول مراد فعدل الفريق التناوب بدل تجاهل المشكلة. أثمرت متابعة سامي مع العميل فرصة لتقديم مقترح لثلاث قاعات جديدة، لا طلبًا مضمونًا. تنتهي القصة بانتقاله من الخوف من السؤال إلى الاستعداد بأسئلة قبل إطلاق الوعود، تمهيدًا للكتاب التالي في بيئة الأعمال.",
+        "words": [
+          [
+            "refund",
+            "إعادة مبلغ مدفوع",
+            "They received a refund under the booking terms.",
+            "إرجاع مبلغ وفق الشروط المطبقة؛ يختلف عن التخفيض الذي يسبق الدفع."
+          ],
+          [
+            "alternative",
+            "بديل",
+            "Sami offered an alternative time.",
+            "خيار آخر لمعالجة حاجة أو عائق محدد."
+          ],
+          [
+            "opportunity",
+            "فرصة",
+            "It was an opportunity, not an order.",
+            "إمكانية تستحق العمل عليها، لكنها ليست نتيجة أو موافقة مضمونة."
+          ],
+          [
+            "keep a promise",
+            "يفي بوعد",
+            "He checked the time so he could keep a promise.",
+            "الوفاء بما التزم به الشخص؛ عند تغير الظروف يحتاج إلى تواصل واتفاق جديد."
+          ],
+          [
+            "cancel",
+            "يلغي",
+            "Please cancel the booking before the deadline.",
+            "إلغاء حجز أو ترتيب؛ يختلف عن مجرد تأخيره.",
+            [
+              "cancelled",
+              "cancellations"
+            ]
+          ],
+          [
+            "entitled to",
+            "له حق في",
+            "They are entitled to a refund under the terms.",
+            "تعبّر عن استحقاق يستند هنا إلى شروط الحجز."
+          ],
+          [
+            "contribution",
+            "مساهمة",
+            "The workshop made a contribution to the room costs.",
+            "في القصة المبلغ المتبقي من النشاط للمساعدة في تكاليف المكان."
+          ],
+          [
+            "receipt",
+            "إيصال",
+            "Keep the receipt after payment.",
+            "مستند يثبت الدفع؛ يختلف عن طلب الدفع."
+          ],
+          [
+            "rota",
+            "جدول مناوبات",
+            "Please check the cleaning rota.",
+            "قائمة تبين من يؤدي المهمة ومتى."
+          ],
+          [
+            "go ahead",
+            "يمضي / يُقام",
+            "The workshop can go ahead.",
+            "يستمر التنفيذ أو يقام النشاط رغم عائق.",
+            [
+              "went ahead"
+            ]
+          ]
+        ],
+        "grammar": {
+          "title": "Will: وعد أو قرار يحتاج إلى حدود واضحة",
+          "explain": "will + الفعل الأساسي تستخدم للمستقبل وللوعد أو القرار في السياق. نستخدمها مع جميع الضمائر دون إضافة s. won’t هي صيغة النفي المختصرة لـ will not.",
+          "examples": [
+            [
+              "I will take this week’s task.",
+              "سأتولى مهمة هذا الأسبوع."
+            ],
+            [
+              "We will send a proposal, not a confirmed delivery promise.",
+              "سنرسل مقترحًا، وليس وعد توصيل مؤكدًا."
+            ],
+            [
+              "She won't confirm the date before checking.",
+              "لن تؤكد الموعد قبل التحقق."
+            ]
+          ]
+        },
+        "summary": "The team honours refunds and adjusts its plan to real income and real working hours. Sami’s careful follow-up leads to a larger business opportunity, which begins with questions rather than promises.",
+        "questions": [
+          [
+            "قواعد",
+            "She will ___ the receipt.",
+            [
+              "keeps",
+              "to keep",
+              "keep",
+              "keeping"
+            ],
+            2,
+            "بعد will يأتي keep بصيغته الأساسية."
+          ],
+          [
+            "قواعد",
+            "They are entitled ___ a refund under these terms.",
+            [
+              "on",
+              "at",
+              "by",
+              "to"
+            ],
+            3,
+            "entitled to + اسم: له حق في شيء."
+          ],
+          [
+            "قواعد",
+            "The workshop ___ ahead yesterday.",
+            [
+              "went",
+              "go",
+              "has go",
+              "going"
+            ],
+            0,
+            "yesterday وقت ماضٍ محدد، وماضي go هو went."
+          ],
+          [
+            "قواعد",
+            "We have ___ the booking.",
+            [
+              "cancel",
+              "cancelled",
+              "cancelling",
+              "cancels"
+            ],
+            1,
+            "المضارع التام: have + التصريف الثالث."
+          ],
+          [
+            "مفردات",
+            "The company returned the payment as a ___.",
+            [
+              "receipt",
+              "deposit request",
+              "refund",
+              "delivery slot"
+            ],
+            2,
+            "refund هو المبلغ المعاد، أما receipt فهو إيصال."
+          ],
+          [
+            "مفردات",
+            "Please keep the ___ as proof of payment.",
+            [
+              "estimate",
+              "deadline",
+              "route",
+              "receipt"
+            ],
+            3,
+            "receipt مستند يثبت السداد."
+          ],
+          [
+            "مفردات",
+            "The weekly ___ shows who cleans and when.",
+            [
+              "rota",
+              "income",
+              "landmark",
+              "refund"
+            ],
+            0,
+            "rota جدول توزيع المهام أو المناوبات."
+          ],
+          [
+            "مفردات",
+            "A possible new client is an ___.",
+            [
+              "order already completed",
+              "opportunity",
+              "expense already paid",
+              "agreement already signed"
+            ],
+            1,
+            "opportunity فرصة للعمل عليها؛ لا تعني صفقة منجزة."
+          ],
+          [
+            "تعبيرات",
+            "Choose the natural phrase.",
+            [
+              "do a promise",
+              "take a promise",
+              "keep a promise",
+              "get a promise done to"
+            ],
+            2,
+            "keep a promise: يفي بوعد."
+          ],
+          [
+            "تعبيرات",
+            "Complete: “That time is impossible. Could you suggest an ___?”",
+            [
+              "alternatively",
+              "alternates of",
+              "alternatingly",
+              "alternative"
+            ],
+            3,
+            "alternative هنا اسم يعني بديلًا."
+          ]
+        ]
+      }
+    ]
+  },
+  "finalQuestions": [
+    [
+      "قواعد",
+      "The office ___ a quiet meeting room.",
+      [
+        "has",
+        "have",
+        "are",
+        "having"
+      ],
+      0,
+      "The office مفرد، لذلك has."
+    ],
+    [
+      "قواعد",
+      "We could ___ the meeting until Thursday.",
+      [
+        "moves",
+        "move",
+        "moving",
+        "to move"
+      ],
+      1,
+      "بعد could يأتي الفعل الأساسي."
+    ],
+    [
+      "مفردات",
+      "The goods are available ___ stock.",
+      [
+        "on",
+        "at",
+        "in",
+        "by"
+      ],
+      2,
+      "in stock هو التعبير الثابت."
+    ],
+    [
+      "تعبيرات",
+      "Choose the correct request.",
+      [
+        "Could you confirms the time in writing?",
+        "Could you confirming the time on writing?",
+        "Could you confirmed the time at writing?",
+        "Could you confirm the time in writing?"
+      ],
+      3,
+      "could + الفعل الأساسي، وin writing تعني كتابةً."
+    ],
+    [
+      "قواعد",
+      "I will reply ___ your request today.",
+      [
+        "to",
+        "at",
+        "on",
+        "by"
+      ],
+      0,
+      "reply to a request."
+    ],
+    [
+      "مفردات",
+      "Please check the contract ___ before accepting.",
+      [
+        "platforms",
+        "terms",
+        "destinations",
+        "landmarks"
+      ],
+      1,
+      "terms شروط الاتفاق."
+    ],
+    [
+      "قواعد",
+      "If the supplier confirms, we ___ book the delivery.",
+      [
+        "were",
+        "has",
+        "will",
+        "being"
+      ],
+      2,
+      "نتيجة مستقبلية بعد شرط: will book."
+    ],
+    [
+      "تعبيرات",
+      "Correct: “The manager asked me prepare the proposal.”",
+      [
+        "The manager asked me preparing to the proposal.",
+        "The manager asked me prepared the proposal.",
+        "The manager asked me prepares the proposal.",
+        "The manager asked me to prepare the proposal."
+      ],
+      3,
+      "ask + شخص + to + فعل."
+    ],
+    [
+      "مفردات",
+      "We must finish before the ___.",
+      [
+        "deadline",
+        "receipt",
+        "platform",
+        "storage"
+      ],
+      0,
+      "deadline آخر موعد لإنجاز المطلوب."
+    ],
+    [
+      "قواعد",
+      "They ___ discussing the terms when I arrived.",
+      [
+        "was",
+        "were",
+        "has",
+        "is"
+      ],
+      1,
+      "They were discussing صيغة الماضي المستمر."
+    ],
+    [
+      "تعبيرات",
+      "Complete: “We should not ___ unconfirmed figures.”",
+      [
+        "rely at",
+        "rely to",
+        "rely on",
+        "rely by"
+      ],
+      2,
+      "rely on هو التركيب الصحيح."
+    ],
+    [
+      "مفردات",
+      "A sum paid before the rental period is paid ___.",
+      [
+        "out of order",
+        "on the ground floor",
+        "in return for later",
+        "in advance"
+      ],
+      3,
+      "in advance تعني مقدمًا."
+    ],
+    [
+      "قواعد",
+      "She ___ the supplier yesterday.",
+      [
+        "contacted",
+        "has contacted",
+        "contacting",
+        "contacts to"
+      ],
+      0,
+      "مع yesterday نستخدم الماضي البسيط contacted."
+    ],
+    [
+      "مفردات",
+      "The lift is broken. It is ___.",
+      [
+        "in stock",
+        "out of order",
+        "within walking distance",
+        "in writing"
+      ],
+      1,
+      "out of order تعني لا يعمل."
+    ],
+    [
+      "تعبيرات",
+      "Choose the natural sentence.",
+      [
+        "I will follow to after the delivery.",
+        "I will following up after the delivery.",
+        "I will follow up after the delivery.",
+        "I will up following after the delivery."
+      ],
+      2,
+      "follow up فعل مركب للمتابعة."
+    ],
+    [
+      "قواعد",
+      "We do not have ___ accept the first offer.",
+      [
+        "for",
+        "on",
+        "by",
+        "to"
+      ],
+      3,
+      "have to؛ ونفي الإلزام do not have to."
+    ],
+    [
+      "مفردات",
+      "The first figure is only an ___.",
+      [
+        "estimate",
+        "estimated",
+        "estimating",
+        "estimates"
+      ],
+      0,
+      "estimate اسم، والتقدير لا يساوي نتيجة مؤكدة."
+    ],
+    [
+      "تعبيرات",
+      "Complete: “Please send ___ of payment.”",
+      [
+        "an expense",
+        "a receipt",
+        "a destination",
+        "a delivery slot"
+      ],
+      1,
+      "receipt إيصال يثبت السداد."
+    ],
+    [
+      "قواعد",
+      "This option is ___ expensive than the other one.",
+      [
+        "least",
+        "little of",
+        "less",
+        "few"
+      ],
+      2,
+      "less expensive than: أقل تكلفة من الآخر."
+    ],
+    [
+      "تعبيرات",
+      "Choose the correct sentence.",
+      [
+        "The workshop can goes ahead.",
+        "The workshop can going ahead.",
+        "The workshop can to go ahead.",
+        "The workshop can go ahead."
+      ],
+      3,
+      "بعد can يأتي go؛ وgo ahead تعني يمضي التنفيذ."
+    ]
+  ]
+}

@@ -1,59 +1,57 @@
 # ELHAMI English — الرياض
 
-Personal, static English learning library by Khalid AlMater.
+Personal static English reader by Khalid AlMater. No account, subscription, tracker or remote data collection. The existing header logo is unchanged. Published at https://elhame25.github.io/-elhame25.github.io/elhami-english/ .
 
-## Current edition — 2026-12-28
+## Foundation edition — 2026-12-28
 
-The current book is titled Riyadh / الرياض. The ELHAMI logo remains in the site header and is not repeated in the book cover. The original story is set in Riyadh and links navigation, housing, community needs and workplace communication. There are eight chapters, 32 short reading pages and approximately 3,423 story words.
+Riyadh is an original eight-chapter story. The text has 6,227 words using the reproducible Unicode word-token count in `foundation_edition.py`, including repeated words. Eleven paragraphs per chapter are presented two per page, giving 48 short reading pages. Word totals exclude chapter titles, glossary, grammar and exercises.
 
-The language syllabus now selects 80 distinct words and expressions (10 per chapter), all present in the relevant chapter, including common inflections. Each has an Arabic meaning, an example and a contextual usage note. Optional lookup is available through highlighted words; no fixed translation is placed below the reading text.
+The reader connects finding a room and navigating Riyadh with practical commitments, customer requirements, delivery problems, budgeting and negotiating a trial for a reading space. Noura and her colleagues have competing needs and limits. New scenes develop those conflicts, including the cost of her own time and savings; customers and the building owner have their own reasons. The conclusion opens a later business-English book without treating a potential client as an already confirmed sale.
 
-## Language practice
+## Learning sequence
 
-There are 100 original four-option exercises: 10 per chapter plus a 20-item comprehensive practice session. Exercises cover gap filling, sentence correction, prepositions, collocations, meaning in context and an appropriate reply in a practical situation. Story-recall and character-inference quizzes were removed at the owner's request. The user's illustrative car sentence was not copied.
+`منهجي` presents all eight chapters with their actual outcomes, grammar and completion counts. The chapter sequence is reading, vocabulary, grammar, practice, recap and review. Detailed support lives in the relevant tabs rather than the library cover.
 
-First and latest responses remain distinct. Wrong answers enter review immediately; correct answers become due again after three days. This is a fixed review rule, not a claim to implement Duolingo's adaptive model. Scores describe practice in the selected content, not certified general English proficiency. Chapter word totals describe coverage, not independently proven mastery.
+- **96 distinct focal words/expressions**, 12 per chapter. Each occurs in its introducing chapter and has a contextual Arabic meaning, new usage example, reusable collocation/pattern and an optional word-family/contrast note. All 96 have linked assessed items. Earlier focal expressions remain clickable when they recur in later chapters. Lookup is optional; no translation appears automatically under the prose.
+- **25 grammar/usage blocks**. Each has a form, meaning, bilingual examples and a common error with correction. All 25 have linked practice. They cover have/has, can, comparison, obligation versus prohibition, ask/tell + to, ongoing actions, word forms, present perfect versus past simple, prepositions, past continuous, conditionals, noun phrases, financial meanings, could, infinitives, reduction by/to, confirmation tags, will, entitlement and payment documents.
+- **192 exercises**: 20 per chapter and 32 comprehensive transfer items. Of these, 20 are sentence-construction tasks with movable word choices, rather than four-option recognition. Other exercises cover meaning in context, gap filling, error correction, collocations and accurate practical replies. There are no character/plot-recall questions. Eleven later-chapter items deliberately retrieve earlier vocabulary in new situations.
+- **Feedback and recap** show the correct construction and the relevant rule, then retain errors for review. Each chapter recap shows vocabulary patterns, structures, tested words and pending/wrong answers. Results distinguish first from latest answers, show sentence construction separately, and report assessed vocabulary independently of completed-chapter coverage. These are content-specific practice results, not an independently demonstrated proficiency certificate.
 
-## Study lessons
+## Timing and progress
 
-The owner can start a 30-, 40- or 45-minute lesson, or choose an integer duration from 5 to 180 minutes. A lesson starts only on pressing its start button. It opens the saved reading position and shows a countdown, pause/resume and end controls across site sections.
+Lessons can be 30, 40 or 45 minutes, or a custom integer from 5 to 180. Start is explicit. Pause/resume/end controls and timestamp-based countdown persist across reload. A running timer includes elapsed wall time while the browser is closed unless paused. Expiry records a summary without submitting an exercise or blocking the reader. Up to 30 lesson summaries are kept locally.
 
-The countdown uses timestamps to avoid interval drift and restores after a page reload. It continues with elapsed wall time while the browser is closed unless paused. Expiry records a lesson summary and leaves reading/answering available; it does not auto-submit answers or force a page change. Manual ending also records a summary. Summaries show elapsed lesson time, responses made, newly completed chapters and net extra saved words. Up to 30 lesson summaries are stored locally.
+The existing `elhami.reader.riyadh.language.v3` state key is retained. The original first ten item IDs and correct answers per chapter, and the original first 20 final items, are preserved. Answers, saved words, reading position, drafts and earlier final reports remain available. A previous 20-item final report is displayed with its original coverage. Additional items remain pending; completion is not assumed from the earlier shorter assessment. Older `elhami.reader.riyadh.v2` progress can still be copied without modifying the old key. `elhami.reader.v1` is untouched. Timers use `elhami.lesson.v1`.
 
-No alarms, music, external notifications, accounts, trackers or API keys are used.
+All progress belongs to the browser and can be lost if its storage is cleared. The shared URL is publicly reachable; noindex is not authentication.
 
-## Storage and migration
+## Reference and scope
 
-The current reading/language state uses elhami.reader.riyadh.language.v3. On first opening, the preceding Riyadh edition's reading position, visited chapters, completed chapters and still-relevant saved words are copied from elhami.reader.riyadh.v2. The old key is not modified. Replacement language exercises have separate answer records, so old plot-quiz answers are not treated as answers to new language exercises.
+This is an independently written reader targeting the second-stage progression, not an Oxford edition or a verified match to Oxford's complete 700-headword inventory. The publisher's public descriptions, level information and official sample inform the structural comparison; no full protected book text or copied Oxford exercises are included. London and Love Story have **not** been added.
 
-The first edition's elhami.reader.v1 is also left untouched. Lesson state/history uses elhami.lesson.v1. All progress belongs to the current browser and can be lost if browser data is cleared. Anyone with the published URL can open the book. The noindex directive is a search-engine request, not access control.
+- [Oxford Bookworms level guidance](https://www.oup.es/oxfordbookwormslibrary/): Stage 1 has 400 headwords; Stage 2 has 700. A level's headword inventory differs from the running word count or the number of new words learned from one book.
+- [Oxford Bookworms overview](https://www.oupjapan.co.jp/en/gradedreaders/bookworms.shtml?language=en): Stage 2 average running word count is about 6,500.
+- [Official Stage 2 sample](https://online.oupe.es/ELT/documents/Shakespearecompetition/bookworms-2-much-ado-about-nothing-sample-act.pdf): introduction, character/place support, glossary, activity sequence and stages/syntax guidance. No source prose or exercises were copied.
+- [A Little Princess](https://www.oup.es/es/a-little-princess/): Stage 1, 5,840 running words.
+- [Oxford catalogue](https://online.oupe.es/ELT/Flip-Books/ELT-catalogue-secondary-readers/files/assets/common/downloads/publication.pdf): The Year of Sharing, 6,390 running words.
+- [Duolingo review principles](https://blog.duolingo.com/spaced-repetition-for-learning/): practice and retrieval; the local three-day review interval is a simple fixed rule, not a Duolingo adaptive model.
 
-## Oxford references reviewed
+## Setting and figures
 
-The comparison uses publisher descriptions, public level guidance and an official sample; it does not claim a page-by-page review of complete London or Love Story editions. No protected book text or copied exercises were added.
+People, employers, rents, deposits, notices, booking rules and agreements are fictional. Basic city setting was checked against the [Saudi Press Agency](https://www.spa.gov.sa/w2269749), [Saudipedia historical-centre article](https://saudipedia.com/en/king-abdulaziz-historical-center) and [Al-Masmak entry](https://saudipedia.com/en/what-is-the-reason-for-naming-al-masmak-palace).
 
-- [London — Oxford University Press](https://www.oup.es/london/): official listing identifies Stage 1, 4,800 words and an introduction to places and activities in the city.
-- [Love Story — Oxford University Press](https://www.oupjapan.co.jp/en/products/detail/20061?language=en): official listing identifies Stage 3, 1,000 headwords and an 80-page edition.
-- [Oxford Bookworms](https://www.oup.com.au/elt/oxford-bookworms): language control, graded levels, glossary and activities.
-- [Dominoes](https://www.oup.es/dominoes/): integrated language/grammar activity alongside reading.
-- [Official Stage 2 sample and level overview](https://online.oupe.es/ELT/documents/Shakespearecompetition/bookworms-2-much-ado-about-nothing-sample-act.pdf).
-- [Duolingo lesson structure](https://blog.duolingo.com/duolingo-101-how-to-learn-a-language-on-duolingo/).
-- [Duolingo review principles](https://blog.duolingo.com/spaced-repetition-for-learning/).
+The example full workshop has 900 income minus 300 material costs = 600 contribution. Eight participants after cancellations give 600 income minus 200 material costs = 400 contribution. Month-one contributions are 400 from workshop + 400 repairs + 200 shop = 1,000, matching the fee 1,200 minus the 200 reduction for shared cleaning. Contribution after direct costs is distinguished from profit after all applicable costs. Invoice, receipt and outstanding balance are separate concepts.
 
-The original Riyadh reader targets approximately A2–B1 language with selected practical vocabulary. It is not an Oxford title, an endorsed imitation or a validated match to Oxford's complete proprietary word inventory.
+## Source and checks
 
-## Setting and fiction
+The root `index.html` is the built self-contained app. Maintainable files are in `source/`. Rebuild from a source checkout with:
 
-Basic setting facts were checked against these sources:
+```sh
+python foundation_edition.py
+python build.py
+node verify.cjs
+```
 
-- [Saudi Press Agency: Qasr Al Hokm Blue/Orange interchange](https://www.spa.gov.sa/w2269749).
-- [Saudipedia: King Abdulaziz Historical Center and Al Murabba](https://saudipedia.com/en/king-abdulaziz-historical-center).
-- [Saudipedia: Al-Masmak](https://saudipedia.com/en/what-is-the-reason-for-naming-al-masmak-palace).
+`base-language.json` is the previous language edition used by the deterministic content generator. `shell.html`, `lesson.js` and `app.js` are the current UI sources. The old one-time patch scripts are not part of this build.
 
-People, employers, dialogue, rents, deposits, notice periods, booking rules and agreements are fictional. They do not state real business policies, a general legal rule or market prices. The story's month-one net contributions total 400 + 200 + 400 = 1,000 SAR, matching a 1,200 - 200 = 1,000 SAR fee after the agreed cleaning work.
-
-## Verification
-
-Verified all 80 focal terms in their chapters, unique four-choice options, absence of character-recall prompts, scoring and retry isolation, completed final reports, all application sections, 32-page navigation, fourth-page restoration, one highlight per expression per page, inflection aliases and legacy progress preservation.
-
-Timer checks cover 30/40/45/custom durations, timestamp countdown, pause, resume, reload, natural expiry, early ending, summary deltas and duplicate-expiry protection. Browser checks cover start, countdown, pause/reload/resume, a gap-fill exercise and its feedback, ending a lesson, its summary, and a 390px mobile layout. Physical-device testing remains unverified.
+`verify.cjs` exercises every learning view, complete assessment sessions and retries, answer preservation, all focal expressions and grammar links, all word-tile inventories, valid/invalid constructions, incomplete/duplicate submission protection, draft restore, older reports and reading progress, plus timer start/pause/resume/reload/expiry/end behavior. `learning-audit.json` records reproducible coverage and story encounters. Browser interaction also checked the pathway, grammar tab, optional highlights, saved earlier progress, correct and incorrect word-tile sequences, reload restoration and results.

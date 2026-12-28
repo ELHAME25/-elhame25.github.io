@@ -1,0 +1,1404 @@
+{
+  "edition": "foundation-2026-12-28",
+  "storyWords": 6227,
+  "countMethod": "Unicode word tokens including repeats; excludes titles and teaching material",
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "The Wrong Platform",
+      "storyWords": 757,
+      "pages": 6,
+      "outcomes": [
+        "تطلب اتجاهًا وتحدد وجهة ومسارًا.",
+        "تستخدم have وhas وcan، وتقارن خيارين."
+      ],
+      "terms": [
+        {
+          "term": "destination",
+          "pattern": "reach a destination",
+          "storyChapters": [
+            1,
+            2,
+            8
+          ],
+          "assessedBy": [
+            "c0q4"
+          ]
+        },
+        {
+          "term": "platform",
+          "pattern": "on the platform",
+          "storyChapters": [
+            1,
+            8
+          ],
+          "assessedBy": [
+            "c0q10"
+          ]
+        },
+        {
+          "term": "landmark",
+          "pattern": "a landmark in the city",
+          "storyChapters": [
+            1
+          ],
+          "assessedBy": [
+            "c0q7"
+          ]
+        },
+        {
+          "term": "within walking distance",
+          "pattern": "within walking distance of",
+          "storyChapters": [
+            1
+          ],
+          "assessedBy": [
+            "c0q8",
+            "c2q17"
+          ]
+        },
+        {
+          "term": "route",
+          "pattern": "follow a route",
+          "storyChapters": [
+            1
+          ],
+          "assessedBy": [
+            "c0q5"
+          ]
+        },
+        {
+          "term": "directions",
+          "pattern": "ask for directions",
+          "storyChapters": [
+            1
+          ],
+          "assessedBy": [
+            "c0q11",
+            "c1q17"
+          ]
+        },
+        {
+          "term": "get lost",
+          "pattern": "get lost in a city",
+          "storyChapters": [
+            1
+          ],
+          "assessedBy": [
+            "c0q6"
+          ]
+        },
+        {
+          "term": "advertisement",
+          "pattern": "an advertisement for a room",
+          "storyChapters": [
+            1,
+            2
+          ],
+          "assessedBy": [
+            "c0q12"
+          ]
+        },
+        {
+          "term": "follow",
+          "pattern": "follow someone / follow instructions",
+          "storyChapters": [
+            1,
+            4,
+            5,
+            8
+          ],
+          "assessedBy": [
+            "c0q13"
+          ]
+        },
+        {
+          "term": "reach",
+          "pattern": "reach a place (without to)",
+          "storyChapters": [
+            1,
+            2,
+            4
+          ],
+          "assessedBy": [
+            "c0q0",
+            "c0q14"
+          ]
+        },
+        {
+          "term": "district",
+          "pattern": "in a district",
+          "storyChapters": [
+            1
+          ],
+          "assessedBy": [
+            "c0q15"
+          ]
+        },
+        {
+          "term": "connection",
+          "pattern": "a connection between A and B",
+          "storyChapters": [
+            1
+          ],
+          "assessedBy": [
+            "c0q16"
+          ]
+        }
+      ],
+      "structures": [
+        {
+          "id": "have",
+          "title": "Have / Has: لديه",
+          "assessedBy": [
+            "c0q2",
+            "c0q17",
+            "c0q18"
+          ]
+        },
+        {
+          "id": "can",
+          "title": "Can: القدرة والإمكان",
+          "assessedBy": [
+            "c0q0",
+            "c0q19"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "المقارنة بين خيارين",
+          "assessedBy": [
+            "c0q1"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "The Cost of a Cheap Room",
+      "storyWords": 779,
+      "pages": 6,
+      "outcomes": [
+        "تقارن التكلفة الكلية والدفعة الأولى.",
+        "تميّز بين الالتزام وعدم الضرورة والمنع."
+      ],
+      "terms": [
+        {
+          "term": "deposit",
+          "pattern": "pay / return a deposit",
+          "storyChapters": [
+            2
+          ],
+          "assessedBy": [
+            "c1q4",
+            "c2q16"
+          ]
+        },
+        {
+          "term": "in advance",
+          "pattern": "pay in advance",
+          "storyChapters": [
+            2
+          ],
+          "assessedBy": [
+            "c1q8"
+          ]
+        },
+        {
+          "term": "total cost",
+          "pattern": "the total cost of something",
+          "storyChapters": [
+            2
+          ],
+          "assessedBy": [
+            "c1q5"
+          ]
+        },
+        {
+          "term": "notice period",
+          "pattern": "give notice / a notice period",
+          "storyChapters": [
+            2
+          ],
+          "assessedBy": [
+            "c1q6"
+          ]
+        },
+        {
+          "term": "monthly rent",
+          "pattern": "pay monthly rent",
+          "storyChapters": [
+            2
+          ],
+          "assessedBy": [
+            "c1q10"
+          ]
+        },
+        {
+          "term": "agreement",
+          "pattern": "a copy of the agreement",
+          "storyChapters": [
+            2,
+            7
+          ],
+          "assessedBy": [
+            "c1q3",
+            "c1q9"
+          ]
+        },
+        {
+          "term": "afford",
+          "pattern": "can afford something / to do something",
+          "storyChapters": [
+            2
+          ],
+          "assessedBy": [
+            "c1q2"
+          ]
+        },
+        {
+          "term": "condition",
+          "pattern": "in good condition",
+          "storyChapters": [
+            2
+          ],
+          "assessedBy": [
+            "c1q7",
+            "f29"
+          ]
+        },
+        {
+          "term": "payment",
+          "pattern": "make a payment",
+          "storyChapters": [
+            2,
+            7,
+            8
+          ],
+          "assessedBy": [
+            "c1q12"
+          ]
+        },
+        {
+          "term": "travel costs",
+          "pattern": "compare travel costs",
+          "storyChapters": [
+            2
+          ],
+          "assessedBy": [
+            "c1q13"
+          ]
+        },
+        {
+          "term": "refundable",
+          "pattern": "a refundable deposit",
+          "storyChapters": [
+            2
+          ],
+          "assessedBy": [
+            "c1q14"
+          ]
+        },
+        {
+          "term": "balance",
+          "pattern": "a bank balance / an outstanding balance",
+          "storyChapters": [
+            2,
+            8
+          ],
+          "assessedBy": [
+            "c1q15"
+          ]
+        }
+      ],
+      "structures": [
+        {
+          "id": "obligation",
+          "title": "Have to / Has to: يلزمه",
+          "assessedBy": [
+            "c1q0",
+            "c1q1",
+            "c1q18",
+            "f28"
+          ]
+        },
+        {
+          "id": "permission",
+          "title": "عدم الإلزام والمنع",
+          "assessedBy": [
+            "c1q16",
+            "c1q19"
+          ]
+        },
+        {
+          "id": "afford",
+          "title": "تحمّل التكلفة",
+          "assessedBy": [
+            "c1q2",
+            "c1q11"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "The Chair by the Window",
+      "storyWords": 797,
+      "pages": 6,
+      "outcomes": [
+        "تحدد أوقات توافرك وتطلب مهمة من شخص.",
+        "تحوّل available إلى availability داخل جملة صحيحة."
+      ],
+      "terms": [
+        {
+          "term": "deadline",
+          "pattern": "meet / miss a deadline",
+          "storyChapters": [
+            3,
+            8
+          ],
+          "assessedBy": [
+            "c2q5",
+            "c3q17"
+          ]
+        },
+        {
+          "term": "commitment",
+          "pattern": "make / keep a commitment",
+          "storyChapters": [
+            3
+          ],
+          "assessedBy": [
+            "c2q9",
+            "c3q16"
+          ]
+        },
+        {
+          "term": "reliable",
+          "pattern": "a reliable person / reliable information",
+          "storyChapters": [
+            3,
+            4
+          ],
+          "assessedBy": [
+            "c2q4"
+          ]
+        },
+        {
+          "term": "take turns",
+          "pattern": "take turns doing something",
+          "storyChapters": [
+            3,
+            7
+          ],
+          "assessedBy": [
+            "c2q0",
+            "c2q8"
+          ]
+        },
+        {
+          "term": "shift",
+          "pattern": "work a shift",
+          "storyChapters": [
+            3,
+            7,
+            8
+          ],
+          "assessedBy": [
+            "c2q3",
+            "c2q10"
+          ]
+        },
+        {
+          "term": "prepare",
+          "pattern": "prepare for a meeting / prepare a document",
+          "storyChapters": [
+            3
+          ],
+          "assessedBy": [
+            "c2q1",
+            "c2q11"
+          ]
+        },
+        {
+          "term": "in return",
+          "pattern": "in return for something",
+          "storyChapters": [
+            3
+          ],
+          "assessedBy": [
+            "c2q12"
+          ]
+        },
+        {
+          "term": "income",
+          "pattern": "income from something",
+          "storyChapters": [
+            3,
+            7
+          ],
+          "assessedBy": [
+            "c2q6"
+          ]
+        },
+        {
+          "term": "storage",
+          "pattern": "use a room for storage",
+          "storyChapters": [
+            3,
+            7
+          ],
+          "assessedBy": [
+            "c2q7"
+          ]
+        },
+        {
+          "term": "rely on",
+          "pattern": "rely on someone or something",
+          "storyChapters": [
+            3
+          ],
+          "assessedBy": [
+            "c2q2",
+            "c2q13"
+          ]
+        },
+        {
+          "term": "arrangement",
+          "pattern": "make an arrangement",
+          "storyChapters": [
+            2,
+            3,
+            5
+          ],
+          "assessedBy": [
+            "c2q14"
+          ]
+        },
+        {
+          "term": "availability",
+          "pattern": "confirm your availability",
+          "storyChapters": [
+            3
+          ],
+          "assessedBy": [
+            "c2q15",
+            "f26"
+          ]
+        }
+      ],
+      "structures": [
+        {
+          "id": "requests",
+          "title": "Ask / Tell + شخص + To",
+          "assessedBy": [
+            "c2q1",
+            "c2q18"
+          ]
+        },
+        {
+          "id": "continuous",
+          "title": "المضارع المستمر",
+          "assessedBy": [
+            "c0q3",
+            "c2q3",
+            "c2q19"
+          ]
+        },
+        {
+          "id": "wordform",
+          "title": "الصفة والاسم",
+          "assessedBy": [
+            "c2q15"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "Available Is Not a Promise",
+      "storyWords": 773,
+      "pages": 6,
+      "outcomes": [
+        "تصف حالة طلب وتطلب تأكيدًا مكتوبًا.",
+        "تميّز have/has المساعدة من معنى الامتلاك."
+      ],
+      "terms": [
+        {
+          "term": "available",
+          "pattern": "available for use / available at a time",
+          "storyChapters": [
+            3,
+            4,
+            6,
+            8
+          ],
+          "assessedBy": [
+            "c3q9",
+            "c3q10"
+          ]
+        },
+        {
+          "term": "supplier",
+          "pattern": "a supplier of equipment",
+          "storyChapters": [
+            4,
+            5,
+            8
+          ],
+          "assessedBy": [
+            "c3q4",
+            "c4q16"
+          ]
+        },
+        {
+          "term": "confirm",
+          "pattern": "confirm a date / confirm that…",
+          "storyChapters": [
+            4,
+            5
+          ],
+          "assessedBy": [
+            "c3q0",
+            "c3q6"
+          ]
+        },
+        {
+          "term": "in writing",
+          "pattern": "put something in writing",
+          "storyChapters": [
+            4,
+            7
+          ],
+          "assessedBy": [
+            "c3q8",
+            "c4q17"
+          ]
+        },
+        {
+          "term": "in stock",
+          "pattern": "be in stock",
+          "storyChapters": [
+            4
+          ],
+          "assessedBy": [
+            "c3q2",
+            "c3q9"
+          ]
+        },
+        {
+          "term": "delivery slot",
+          "pattern": "reserve a delivery slot",
+          "storyChapters": [
+            4
+          ],
+          "assessedBy": [
+            "c3q5"
+          ]
+        },
+        {
+          "term": "customer",
+          "pattern": "a customer needs something",
+          "storyChapters": [
+            1,
+            4,
+            5
+          ],
+          "assessedBy": [
+            "c3q11"
+          ]
+        },
+        {
+          "term": "reply",
+          "pattern": "reply to a message",
+          "storyChapters": [
+            3,
+            4,
+            8
+          ],
+          "assessedBy": [
+            "c3q1"
+          ]
+        },
+        {
+          "term": "contact",
+          "pattern": "a contact for an order",
+          "storyChapters": [
+            4,
+            5
+          ],
+          "assessedBy": [
+            "c3q7"
+          ]
+        },
+        {
+          "term": "read back",
+          "pattern": "read the details back to someone",
+          "storyChapters": [
+            4,
+            5
+          ],
+          "assessedBy": [
+            "c3q13"
+          ]
+        },
+        {
+          "term": "requirement",
+          "pattern": "meet a requirement",
+          "storyChapters": [
+            4
+          ],
+          "assessedBy": [
+            "c3q14",
+            "f27"
+          ]
+        },
+        {
+          "term": "appointment",
+          "pattern": "make an appointment with someone",
+          "storyChapters": [
+            3,
+            4
+          ],
+          "assessedBy": [
+            "c3q15"
+          ]
+        }
+      ],
+      "structures": [
+        {
+          "id": "perfect",
+          "title": "المضارع التام",
+          "assessedBy": [
+            "c3q0",
+            "c3q18",
+            "c7q3",
+            "f31"
+          ]
+        },
+        {
+          "id": "past",
+          "title": "الماضي البسيط مع وقت منتهٍ",
+          "assessedBy": [
+            "c3q3",
+            "c7q2"
+          ]
+        },
+        {
+          "id": "reply",
+          "title": "الفعل وحرف الجر",
+          "assessedBy": [
+            "c3q1",
+            "c3q12",
+            "c3q19"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "The Missing Delivery",
+      "storyWords": 765,
+      "pages": 6,
+      "outcomes": [
+        "تصوغ تحديثًا وتطلب تغيير موعد.",
+        "تصف ما كان جاريًا حين وقع حدث آخر."
+      ],
+      "terms": [
+        {
+          "term": "evidence",
+          "pattern": "evidence of something",
+          "storyChapters": [
+            5,
+            6
+          ],
+          "assessedBy": [
+            "c4q5",
+            "c5q17"
+          ]
+        },
+        {
+          "term": "delay",
+          "pattern": "a delay in delivery",
+          "storyChapters": [
+            2,
+            5
+          ],
+          "assessedBy": [
+            "c4q10"
+          ]
+        },
+        {
+          "term": "responsibility",
+          "pattern": "take responsibility for something",
+          "storyChapters": [
+            5
+          ],
+          "assessedBy": [
+            "c4q9"
+          ]
+        },
+        {
+          "term": "follow up",
+          "pattern": "follow up with someone",
+          "storyChapters": [
+            5
+          ],
+          "assessedBy": [
+            "c4q8"
+          ]
+        },
+        {
+          "term": "out of order",
+          "pattern": "be out of order",
+          "storyChapters": [
+            5
+          ],
+          "assessedBy": [
+            "c4q4"
+          ]
+        },
+        {
+          "term": "loading entrance",
+          "pattern": "at the loading entrance",
+          "storyChapters": [
+            5
+          ],
+          "assessedBy": [
+            "c4q7"
+          ]
+        },
+        {
+          "term": "ground floor",
+          "pattern": "on the ground floor",
+          "storyChapters": [
+            5
+          ],
+          "assessedBy": [
+            "c4q3",
+            "c4q11"
+          ]
+        },
+        {
+          "term": "solution",
+          "pattern": "a solution to a problem",
+          "storyChapters": [
+            5
+          ],
+          "assessedBy": [
+            "c4q6"
+          ]
+        },
+        {
+          "term": "check with",
+          "pattern": "check with a colleague",
+          "storyChapters": [
+            5
+          ],
+          "assessedBy": [
+            "c4q2",
+            "c4q12"
+          ]
+        },
+        {
+          "term": "blame",
+          "pattern": "blame someone for something",
+          "storyChapters": [
+            5
+          ],
+          "assessedBy": [
+            "c4q13"
+          ]
+        },
+        {
+          "term": "reschedule",
+          "pattern": "reschedule something for a new time",
+          "storyChapters": [
+            5
+          ],
+          "assessedBy": [
+            "c5q16",
+            "f20"
+          ]
+        },
+        {
+          "term": "update",
+          "pattern": "give someone an update on something",
+          "storyChapters": [
+            4,
+            5
+          ],
+          "assessedBy": [
+            "c4q15"
+          ]
+        }
+      ],
+      "structures": [
+        {
+          "id": "pastcontinuous",
+          "title": "الماضي المستمر",
+          "assessedBy": [
+            "c4q0",
+            "c4q1",
+            "c4q18",
+            "f30"
+          ]
+        },
+        {
+          "id": "prepositions",
+          "title": "تراكيب المتابعة والمكان",
+          "assessedBy": [
+            "c1q3",
+            "c2q2",
+            "c4q2",
+            "c4q3"
+          ]
+        },
+        {
+          "id": "reschedule",
+          "title": "تغيير الموعد",
+          "assessedBy": [
+            "c4q14",
+            "c4q19"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "People Behind the Numbers",
+      "storyWords": 793,
+      "pages": 6,
+      "outcomes": [
+        "تطلب ملاحظات وتقرأ ميزانية مبسّطة.",
+        "تربط شرطًا بنتيجة، وتميّز المساهمة من الربح."
+      ],
+      "terms": [
+        {
+          "term": "demand",
+          "pattern": "demand for a service",
+          "storyChapters": [
+            6
+          ],
+          "assessedBy": [
+            "c5q8"
+          ]
+        },
+        {
+          "term": "priority",
+          "pattern": "give priority to something",
+          "storyChapters": [
+            6
+          ],
+          "assessedBy": [
+            "c5q4"
+          ]
+        },
+        {
+          "term": "estimate",
+          "pattern": "an estimate of costs",
+          "storyChapters": [
+            6,
+            7,
+            8
+          ],
+          "assessedBy": [
+            "c5q5"
+          ]
+        },
+        {
+          "term": "feedback",
+          "pattern": "feedback on a plan",
+          "storyChapters": [
+            6
+          ],
+          "assessedBy": [
+            "c5q10"
+          ]
+        },
+        {
+          "term": "regular",
+          "pattern": "regular use / a regular user",
+          "storyChapters": [
+            6
+          ],
+          "assessedBy": [
+            "c5q7"
+          ]
+        },
+        {
+          "term": "limited",
+          "pattern": "limited time / limited resources",
+          "storyChapters": [
+            6
+          ],
+          "assessedBy": [
+            "c5q2",
+            "c5q11"
+          ]
+        },
+        {
+          "term": "book",
+          "pattern": "book a place",
+          "storyChapters": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8
+          ],
+          "assessedBy": [
+            "c5q6"
+          ]
+        },
+        {
+          "term": "direct costs",
+          "pattern": "subtract direct costs",
+          "storyChapters": [
+            6,
+            8
+          ],
+          "assessedBy": [
+            "c5q9"
+          ]
+        },
+        {
+          "term": "support",
+          "pattern": "support a project",
+          "storyChapters": [
+            6
+          ],
+          "assessedBy": [
+            "c5q12"
+          ]
+        },
+        {
+          "term": "clash",
+          "pattern": "clash with another appointment",
+          "storyChapters": [
+            6
+          ],
+          "assessedBy": [
+            "c5q1",
+            "c5q3",
+            "c5q13"
+          ]
+        },
+        {
+          "term": "budget",
+          "pattern": "stay within a budget",
+          "storyChapters": [
+            4,
+            6
+          ],
+          "assessedBy": [
+            "c5q14",
+            "c6q16"
+          ]
+        },
+        {
+          "term": "break even",
+          "pattern": "break even / reach break-even",
+          "storyChapters": [
+            6
+          ],
+          "assessedBy": [
+            "c5q15",
+            "f23"
+          ]
+        }
+      ],
+      "structures": [
+        {
+          "id": "condition",
+          "title": "الشرط والنتيجة",
+          "assessedBy": [
+            "c5q0",
+            "c5q1",
+            "c5q18"
+          ]
+        },
+        {
+          "id": "nounadjective",
+          "title": "الصفة قبل الاسم",
+          "assessedBy": [
+            "c5q2",
+            "c5q19"
+          ]
+        },
+        {
+          "id": "finance",
+          "title": "تركيب المقارنة المالية",
+          "assessedBy": [
+            "c5q15"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "The Terms of a Chance",
+      "storyWords": 753,
+      "pages": 6,
+      "outcomes": [
+        "تقترح وتتفاوض وتطلب موافقة.",
+        "تفرق بين مقدار التخفيض والقيمة النهائية."
+      ],
+      "terms": [
+        {
+          "term": "proposal",
+          "pattern": "send a proposal",
+          "storyChapters": [
+            7,
+            8
+          ],
+          "assessedBy": [
+            "c6q4",
+            "c7q17"
+          ]
+        },
+        {
+          "term": "trial period",
+          "pattern": "during a trial period",
+          "storyChapters": [
+            7
+          ],
+          "assessedBy": [
+            "c6q5"
+          ]
+        },
+        {
+          "term": "negotiate",
+          "pattern": "negotiate terms with someone",
+          "storyChapters": [
+            7
+          ],
+          "assessedBy": [
+            "c6q6"
+          ]
+        },
+        {
+          "term": "terms",
+          "pattern": "agree to the terms",
+          "storyChapters": [
+            7,
+            8
+          ],
+          "assessedBy": [
+            "c6q8"
+          ]
+        },
+        {
+          "term": "expense",
+          "pattern": "an expense / operating expenses",
+          "storyChapters": [
+            7
+          ],
+          "assessedBy": [
+            "c6q7"
+          ]
+        },
+        {
+          "term": "reduce",
+          "pattern": "reduce by an amount / reduce to a total",
+          "storyChapters": [
+            7
+          ],
+          "assessedBy": [
+            "c6q2",
+            "c6q3",
+            "c6q9",
+            "f25"
+          ]
+        },
+        {
+          "term": "fee",
+          "pattern": "pay a fee",
+          "storyChapters": [
+            6,
+            7,
+            8
+          ],
+          "assessedBy": [
+            "c6q9",
+            "c6q10"
+          ]
+        },
+        {
+          "term": "persuade",
+          "pattern": "persuade someone to do something",
+          "storyChapters": [
+            7
+          ],
+          "assessedBy": [
+            "c6q1",
+            "c6q11"
+          ]
+        },
+        {
+          "term": "review",
+          "pattern": "review an agreement",
+          "storyChapters": [
+            7
+          ],
+          "assessedBy": [
+            "c6q0",
+            "c6q12"
+          ]
+        },
+        {
+          "term": "accept",
+          "pattern": "accept an offer",
+          "storyChapters": [
+            7
+          ],
+          "assessedBy": [
+            "c6q8",
+            "c6q13"
+          ]
+        },
+        {
+          "term": "approval",
+          "pattern": "get approval for something",
+          "storyChapters": [
+            7
+          ],
+          "assessedBy": [
+            "c6q14",
+            "c7q16",
+            "f24"
+          ]
+        },
+        {
+          "term": "risk",
+          "pattern": "a risk to something",
+          "storyChapters": [
+            7
+          ],
+          "assessedBy": [
+            "c6q15"
+          ]
+        }
+      ],
+      "structures": [
+        {
+          "id": "could",
+          "title": "الاقتراح والطلب بـ Could",
+          "assessedBy": [
+            "c6q0",
+            "c6q18"
+          ]
+        },
+        {
+          "id": "infinitive",
+          "title": "Persuade / Offer",
+          "assessedBy": [
+            "c6q1",
+            "c6q2"
+          ]
+        },
+        {
+          "id": "byto",
+          "title": "By / To في الأرقام",
+          "assessedBy": [
+            "c6q3",
+            "c6q19"
+          ]
+        },
+        {
+          "id": "tags",
+          "title": "سؤال التأكيد",
+          "assessedBy": [
+            "c6q17"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "Before You Say Yes",
+      "storyWords": 810,
+      "pages": 6,
+      "outcomes": [
+        "تحدد التزامًا وموعدًا واستحقاقًا.",
+        "تفرق بين الفاتورة والإيصال والمبلغ غير المسدد."
+      ],
+      "terms": [
+        {
+          "term": "refund",
+          "pattern": "get / issue a refund",
+          "storyChapters": [
+            8
+          ],
+          "assessedBy": [
+            "c7q4"
+          ]
+        },
+        {
+          "term": "alternative",
+          "pattern": "an alternative to something",
+          "storyChapters": [
+            8
+          ],
+          "assessedBy": [
+            "c7q9"
+          ]
+        },
+        {
+          "term": "opportunity",
+          "pattern": "an opportunity to do something",
+          "storyChapters": [
+            8
+          ],
+          "assessedBy": [
+            "c7q7"
+          ]
+        },
+        {
+          "term": "keep a promise",
+          "pattern": "keep a promise to someone",
+          "storyChapters": [
+            8
+          ],
+          "assessedBy": [
+            "c7q8"
+          ]
+        },
+        {
+          "term": "cancel",
+          "pattern": "cancel a booking",
+          "storyChapters": [
+            8
+          ],
+          "assessedBy": [
+            "c7q3",
+            "c7q10"
+          ]
+        },
+        {
+          "term": "entitled to",
+          "pattern": "be entitled to something",
+          "storyChapters": [
+            8
+          ],
+          "assessedBy": [
+            "c7q1",
+            "c7q11"
+          ]
+        },
+        {
+          "term": "contribution",
+          "pattern": "make a contribution to something",
+          "storyChapters": [
+            6,
+            8
+          ],
+          "assessedBy": [
+            "c7q12"
+          ]
+        },
+        {
+          "term": "receipt",
+          "pattern": "keep a receipt",
+          "storyChapters": [
+            8
+          ],
+          "assessedBy": [
+            "c7q0",
+            "c7q5"
+          ]
+        },
+        {
+          "term": "rota",
+          "pattern": "check the rota",
+          "storyChapters": [
+            3,
+            7,
+            8
+          ],
+          "assessedBy": [
+            "c7q6"
+          ]
+        },
+        {
+          "term": "go ahead",
+          "pattern": "go ahead with a plan",
+          "storyChapters": [
+            8
+          ],
+          "assessedBy": [
+            "c5q0",
+            "c7q2",
+            "c7q13"
+          ]
+        },
+        {
+          "term": "invoice",
+          "pattern": "issue an invoice / pay an invoice",
+          "storyChapters": [
+            8
+          ],
+          "assessedBy": [
+            "c7q14",
+            "f21"
+          ]
+        },
+        {
+          "term": "outstanding",
+          "pattern": "an outstanding balance",
+          "storyChapters": [
+            8
+          ],
+          "assessedBy": [
+            "c7q15",
+            "f22"
+          ]
+        }
+      ],
+      "structures": [
+        {
+          "id": "will",
+          "title": "Will / Won’t",
+          "assessedBy": [
+            "c7q0",
+            "c7q18"
+          ]
+        },
+        {
+          "id": "entitlement",
+          "title": "Be entitled to",
+          "assessedBy": [
+            "c7q1",
+            "c7q19"
+          ]
+        },
+        {
+          "id": "documents",
+          "title": "Invoice / Receipt / Outstanding",
+          "assessedBy": [
+            "c7q14"
+          ]
+        }
+      ]
+    }
+  ],
+  "exerciseCount": 192,
+  "sentenceBuilders": 20,
+  "laterRetrievalItems": [
+    "c1q17",
+    "c2q16",
+    "c2q17",
+    "c3q16",
+    "c3q17",
+    "c4q16",
+    "c5q16",
+    "c5q17",
+    "c6q16",
+    "c7q16",
+    "c7q17"
+  ],
+  "lexicalInventoryValidation": "Not validated against the complete Oxford 700-headword inventory",
+  "sourceBooksAdded": []
+}
