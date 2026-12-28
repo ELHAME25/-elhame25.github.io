@@ -10,7 +10,13 @@ for entry in catalog:
     item=json.loads((p/'books'/entry['file']).read_text())
     assert item['id']==entry['id'],'Book identity mismatch'
     assert item['book']['chapters'] and item['finalQuestions'],'Empty book'
-    item.update(storageKey=entry['storageKey'],lessonKey=entry['lessonKey'])
+    item.update(storageKey=entry['storageKey'],lessonKey=entry['lessonKey'],cover=entry.get('cover',item.get('cover')))
+    if item.get('cover'):
+        asset=p/item['cover']
+        assert asset.is_file(),'Missing book cover'
+        destination=p/'dist'/item['cover']
+        destination.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copyfile(asset,destination)
     library.append(item)
 assert len({x['id'] for x in library})==len(library),'Duplicate book id'
 assert len({x['storageKey'] for x in library})==len(library),'Shared progress key'

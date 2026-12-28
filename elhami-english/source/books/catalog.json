@@ -3,6 +3,7 @@
     {
       "id": "a-place-to-begin",
       "file": "a-place-to-begin/book.json",
+      "cover": "books/a-place-to-begin/cover.webp",
       "storageKey": "elhami.reader.riyadh.language.v3",
       "lessonKey": "elhami.lesson.v1"
     }
