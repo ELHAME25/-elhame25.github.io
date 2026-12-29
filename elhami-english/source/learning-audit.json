@@ -1,0 +1,2023 @@
+{
+  "books": [
+    {
+      "id": "a-place-to-begin",
+      "title": "A Place to Begin",
+      "storyWords": 7304,
+      "chapters": [
+        {
+          "chapter": 1,
+          "title": "The City Beyond the Window",
+          "storyWords": 916,
+          "pages": 6,
+          "terms": [
+            {
+              "term": "destination",
+              "pattern": "reach a destination",
+              "storyChapters": [
+                1
+              ],
+              "assessedBy": [
+                "c0q2",
+                "c0q4",
+                "c0q9",
+                "c0q20",
+                "c0q36"
+              ]
+            },
+            {
+              "term": "platform",
+              "pattern": "on the platform",
+              "storyChapters": [
+                1,
+                8
+              ],
+              "assessedBy": [
+                "c0q10",
+                "c0q21",
+                "c0q37"
+              ]
+            },
+            {
+              "term": "landmark",
+              "pattern": "a landmark in the city",
+              "storyChapters": [
+                1
+              ],
+              "assessedBy": [
+                "c0q7",
+                "c0q22",
+                "c0q38"
+              ]
+            },
+            {
+              "term": "within walking distance",
+              "pattern": "within walking distance of",
+              "storyChapters": [
+                1
+              ],
+              "assessedBy": [
+                "c0q8",
+                "c0q17",
+                "c0q23",
+                "c0q39",
+                "c2q17"
+              ]
+            },
+            {
+              "term": "route",
+              "pattern": "follow a route",
+              "storyChapters": [
+                1,
+                5,
+                6
+              ],
+              "assessedBy": [
+                "c0q3",
+                "c0q5",
+                "c0q24",
+                "c0q40"
+              ]
+            },
+            {
+              "term": "directions",
+              "pattern": "ask for directions",
+              "storyChapters": [
+                1
+              ],
+              "assessedBy": [
+                "c0q11",
+                "c0q25",
+                "c0q41",
+                "c1q17"
+              ]
+            },
+            {
+              "term": "get lost",
+              "pattern": "get lost in a city",
+              "storyChapters": [
+                1
+              ],
+              "assessedBy": [
+                "c0q6",
+                "c0q26",
+                "c0q42"
+              ]
+            },
+            {
+              "term": "advertisement",
+              "pattern": "an advertisement for a room",
+              "storyChapters": [
+                1
+              ],
+              "assessedBy": [
+                "c0q12",
+                "c0q27",
+                "c0q43"
+              ]
+            },
+            {
+              "term": "follow",
+              "pattern": "follow someone / follow instructions",
+              "storyChapters": [
+                1,
+                4,
+                5
+              ],
+              "assessedBy": [
+                "c0q13",
+                "c0q28",
+                "c0q44",
+                "c0q52"
+              ]
+            },
+            {
+              "term": "reach",
+              "pattern": "reach a place (without to)",
+              "storyChapters": [
+                1,
+                2
+              ],
+              "assessedBy": [
+                "c0q14",
+                "c0q29",
+                "c0q45"
+              ]
+            },
+            {
+              "term": "district",
+              "pattern": "in a district",
+              "storyChapters": [
+                1,
+                2,
+                4
+              ],
+              "assessedBy": [
+                "c0q15",
+                "c0q30",
+                "c0q46"
+              ]
+            },
+            {
+              "term": "connection",
+              "pattern": "a connection between A and B",
+              "storyChapters": [
+                1
+              ],
+              "assessedBy": [
+                "c0q16",
+                "c0q31",
+                "c0q47",
+                "c0q53"
+              ]
+            },
+            {
+              "term": "business administration",
+              "pattern": "study business administration",
+              "storyChapters": [
+                1,
+                4,
+                8
+              ],
+              "assessedBy": [
+                "c0q32",
+                "c0q48"
+              ]
+            },
+            {
+              "term": "qualification",
+              "pattern": "a qualification in something",
+              "storyChapters": [
+                1,
+                8
+              ],
+              "assessedBy": [
+                "c0q33",
+                "c0q49"
+              ]
+            },
+            {
+              "term": "graduate",
+              "pattern": "a recent graduate",
+              "storyChapters": [
+                1
+              ],
+              "assessedBy": [
+                "c0q34",
+                "c0q50"
+              ]
+            },
+            {
+              "term": "relocate",
+              "pattern": "relocate to a city",
+              "storyChapters": [
+                1
+              ],
+              "assessedBy": [
+                "c0q35",
+                "c0q51"
+              ]
+            }
+          ],
+          "structures": [
+            {
+              "id": "have",
+              "title": "Have and Has",
+              "fromStory": {
+                "quote": "The city has more than one centre.",
+                "translation": "للمدينة أكثر من مركز.",
+                "paragraph": 8,
+                "page": 4
+              },
+              "assessedBy": [
+                "c0q0",
+                "c0q1",
+                "c0q18",
+                "c0q19",
+                "c0q36",
+                "c0q37",
+                "c0q38",
+                "c0q39",
+                "c0q40",
+                "c0q41",
+                "c0q42",
+                "c0q43",
+                "c0q44",
+                "c0q45",
+                "c0q46",
+                "c0q47",
+                "c0q48",
+                "c0q49",
+                "c0q50",
+                "c0q51",
+                "f0"
+              ]
+            }
+          ]
+        },
+        {
+          "chapter": 2,
+          "title": "A Key and a Small Balance",
+          "storyWords": 892,
+          "pages": 6,
+          "terms": [
+            {
+              "term": "deposit",
+              "pattern": "pay / return a deposit",
+              "storyChapters": [
+                2
+              ],
+              "assessedBy": [
+                "c1q4",
+                "c1q20",
+                "c1q36",
+                "c2q16"
+              ]
+            },
+            {
+              "term": "in advance",
+              "pattern": "pay in advance",
+              "storyChapters": [
+                2,
+                6
+              ],
+              "assessedBy": [
+                "c1q8",
+                "c1q21",
+                "c1q37"
+              ]
+            },
+            {
+              "term": "total cost",
+              "pattern": "the total cost of something",
+              "storyChapters": [
+                2,
+                7
+              ],
+              "assessedBy": [
+                "c1q3",
+                "c1q5",
+                "c1q22",
+                "c1q38"
+              ]
+            },
+            {
+              "term": "notice period",
+              "pattern": "give notice / a notice period",
+              "storyChapters": [
+                2
+              ],
+              "assessedBy": [
+                "c1q6",
+                "c1q23",
+                "c1q39"
+              ]
+            },
+            {
+              "term": "monthly rent",
+              "pattern": "pay monthly rent",
+              "storyChapters": [
+                2
+              ],
+              "assessedBy": [
+                "c1q10",
+                "c1q24",
+                "c1q40"
+              ]
+            },
+            {
+              "term": "agreement",
+              "pattern": "a copy of the agreement",
+              "storyChapters": [
+                1,
+                2,
+                7
+              ],
+              "assessedBy": [
+                "c1q9",
+                "c1q25",
+                "c1q41"
+              ]
+            },
+            {
+              "term": "afford",
+              "pattern": "can afford something / to do something",
+              "storyChapters": [
+                1,
+                2,
+                6
+              ],
+              "assessedBy": [
+                "c1q11",
+                "c1q26",
+                "c1q42"
+              ]
+            },
+            {
+              "term": "condition",
+              "pattern": "in good condition",
+              "storyChapters": [
+                2,
+                8
+              ],
+              "assessedBy": [
+                "c1q7",
+                "c1q27",
+                "c1q43",
+                "c1q52"
+              ]
+            },
+            {
+              "term": "payment",
+              "pattern": "make a payment",
+              "storyChapters": [
+                2,
+                8
+              ],
+              "assessedBy": [
+                "c1q2",
+                "c1q12",
+                "c1q28",
+                "c1q44"
+              ]
+            },
+            {
+              "term": "travel costs",
+              "pattern": "compare travel costs",
+              "storyChapters": [
+                2
+              ],
+              "assessedBy": [
+                "c1q13",
+                "c1q29",
+                "c1q45"
+              ]
+            },
+            {
+              "term": "refundable",
+              "pattern": "a refundable deposit",
+              "storyChapters": [
+                2
+              ],
+              "assessedBy": [
+                "c1q14",
+                "c1q16",
+                "c1q30",
+                "c1q46"
+              ]
+            },
+            {
+              "term": "balance",
+              "pattern": "a bank balance / an outstanding balance",
+              "storyChapters": [
+                2
+              ],
+              "assessedBy": [
+                "c1q15",
+                "c1q31",
+                "c1q47"
+              ]
+            },
+            {
+              "term": "accommodation",
+              "pattern": "find accommodation",
+              "storyChapters": [
+                2
+              ],
+              "assessedBy": [
+                "c1q32",
+                "c1q48"
+              ]
+            },
+            {
+              "term": "commute",
+              "pattern": "a daily commute / commute to work",
+              "storyChapters": [
+                2
+              ],
+              "assessedBy": [
+                "c1q33",
+                "c1q49"
+              ]
+            },
+            {
+              "term": "independence",
+              "pattern": "financial independence",
+              "storyChapters": [
+                2
+              ],
+              "assessedBy": [
+                "c1q34",
+                "c1q50"
+              ]
+            },
+            {
+              "term": "manage",
+              "pattern": "manage something / manage to do something",
+              "storyChapters": [
+                2,
+                4
+              ],
+              "assessedBy": [
+                "c1q35",
+                "c1q51",
+                "c1q53"
+              ]
+            }
+          ],
+          "structures": [
+            {
+              "id": "obligation",
+              "title": "Have to: What Is Required",
+              "fromStory": {
+                "quote": "Do I have to pay three months in advance?",
+                "translation": "هل يلزمني دفع ثلاثة أشهر مقدمًا؟",
+                "paragraph": 0,
+                "page": 0
+              },
+              "assessedBy": [
+                "c1q0",
+                "c1q1",
+                "c1q18",
+                "c1q19",
+                "c1q36",
+                "c1q37",
+                "c1q38",
+                "c1q39",
+                "c1q40",
+                "c1q41",
+                "c1q42",
+                "c1q43",
+                "c1q44",
+                "c1q45",
+                "c1q46",
+                "c1q47",
+                "c1q48",
+                "c1q49",
+                "c1q50",
+                "c1q51",
+                "c6q45",
+                "c6q46",
+                "c6q51",
+                "c7q39",
+                "c7q40",
+                "c7q47",
+                "c7q51",
+                "f1",
+                "f28"
+              ]
+            }
+          ]
+        },
+        {
+          "chapter": 3,
+          "title": "The Walls That Stayed",
+          "storyWords": 906,
+          "pages": 6,
+          "terms": [
+            {
+              "term": "deadline",
+              "pattern": "meet / miss a deadline",
+              "storyChapters": [
+                3
+              ],
+              "assessedBy": [
+                "c2q5",
+                "c2q20",
+                "c2q36",
+                "c3q17"
+              ]
+            },
+            {
+              "term": "commitment",
+              "pattern": "make / keep a commitment",
+              "storyChapters": [
+                3
+              ],
+              "assessedBy": [
+                "c2q2",
+                "c2q9",
+                "c2q21",
+                "c2q37",
+                "c3q16"
+              ]
+            },
+            {
+              "term": "reliable",
+              "pattern": "a reliable person / reliable information",
+              "storyChapters": [
+                3
+              ],
+              "assessedBy": [
+                "c2q4",
+                "c2q22",
+                "c2q38"
+              ]
+            },
+            {
+              "term": "take turns",
+              "pattern": "take turns doing something",
+              "storyChapters": [
+                3
+              ],
+              "assessedBy": [
+                "c2q8",
+                "c2q23",
+                "c2q39"
+              ]
+            },
+            {
+              "term": "shift",
+              "pattern": "work a shift",
+              "storyChapters": [
+                3
+              ],
+              "assessedBy": [
+                "c2q10",
+                "c2q24",
+                "c2q40",
+                "c2q53"
+              ]
+            },
+            {
+              "term": "prepare",
+              "pattern": "prepare for a meeting / prepare a document",
+              "storyChapters": [
+                1,
+                3,
+                6,
+                7
+              ],
+              "assessedBy": [
+                "c2q11",
+                "c2q25",
+                "c2q41"
+              ]
+            },
+            {
+              "term": "in return",
+              "pattern": "in return for something",
+              "storyChapters": [
+                3
+              ],
+              "assessedBy": [
+                "c2q12",
+                "c2q26",
+                "c2q42"
+              ]
+            },
+            {
+              "term": "income",
+              "pattern": "income from something",
+              "storyChapters": [
+                3,
+                6
+              ],
+              "assessedBy": [
+                "c2q6",
+                "c2q27",
+                "c2q43"
+              ]
+            },
+            {
+              "term": "storage",
+              "pattern": "use a room for storage",
+              "storyChapters": [
+                3,
+                5
+              ],
+              "assessedBy": [
+                "c2q7",
+                "c2q28",
+                "c2q44"
+              ]
+            },
+            {
+              "term": "rely on",
+              "pattern": "rely on someone or something",
+              "storyChapters": [
+                3
+              ],
+              "assessedBy": [
+                "c2q13",
+                "c2q29",
+                "c2q45"
+              ]
+            },
+            {
+              "term": "arrangement",
+              "pattern": "make an arrangement",
+              "storyChapters": [
+                3,
+                5,
+                6,
+                7
+              ],
+              "assessedBy": [
+                "c2q14",
+                "c2q30",
+                "c2q46"
+              ]
+            },
+            {
+              "term": "availability",
+              "pattern": "confirm your availability",
+              "storyChapters": [
+                3
+              ],
+              "assessedBy": [
+                "c2q3",
+                "c2q15",
+                "c2q31",
+                "c2q47",
+                "f26"
+              ]
+            },
+            {
+              "term": "heritage",
+              "pattern": "cultural heritage",
+              "storyChapters": [
+                3
+              ],
+              "assessedBy": [
+                "c2q32",
+                "c2q48"
+              ]
+            },
+            {
+              "term": "restore",
+              "pattern": "restore a building / restore confidence",
+              "storyChapters": [
+                3
+              ],
+              "assessedBy": [
+                "c2q33",
+                "c2q49",
+                "c2q52"
+              ]
+            },
+            {
+              "term": "volunteer",
+              "pattern": "work as a volunteer / volunteer to help",
+              "storyChapters": [
+                3
+              ],
+              "assessedBy": [
+                "c2q34",
+                "c2q50"
+              ]
+            },
+            {
+              "term": "transferable skills",
+              "pattern": "develop transferable skills",
+              "storyChapters": [
+                3
+              ],
+              "assessedBy": [
+                "c2q35",
+                "c2q51"
+              ]
+            }
+          ],
+          "structures": [
+            {
+              "id": "requests",
+              "title": "Ask Someone to Do Something",
+              "fromStory": {
+                "quote": "Noura asked him to prepare a simple plan.",
+                "translation": "طلبت منه نورة إعداد خطة بسيطة.",
+                "paragraph": 4,
+                "page": 2
+              },
+              "assessedBy": [
+                "c2q0",
+                "c2q1",
+                "c2q18",
+                "c2q19",
+                "c2q36",
+                "c2q37",
+                "c2q38",
+                "c2q39",
+                "c2q40",
+                "c2q41",
+                "c2q42",
+                "c2q43",
+                "c2q44",
+                "c2q45",
+                "c2q46",
+                "c2q47",
+                "c2q48",
+                "c2q49",
+                "c2q50",
+                "c2q51",
+                "c6q44",
+                "c6q49",
+                "c7q37",
+                "c7q44",
+                "f4",
+                "f7"
+              ]
+            }
+          ]
+        },
+        {
+          "chapter": 4,
+          "title": "An Answer in Writing",
+          "storyWords": 883,
+          "pages": 6,
+          "terms": [
+            {
+              "term": "available",
+              "pattern": "available for use / available at a time",
+              "storyChapters": [
+                3,
+                4,
+                5,
+                8
+              ],
+              "assessedBy": [
+                "c3q9",
+                "c3q10",
+                "c3q20",
+                "c3q36"
+              ]
+            },
+            {
+              "term": "supplier",
+              "pattern": "a supplier of equipment",
+              "storyChapters": [
+                4
+              ],
+              "assessedBy": [
+                "c3q4",
+                "c3q21",
+                "c3q37",
+                "c4q16"
+              ]
+            },
+            {
+              "term": "confirm",
+              "pattern": "confirm a date / confirm that…",
+              "storyChapters": [
+                4
+              ],
+              "assessedBy": [
+                "c3q3",
+                "c3q6",
+                "c3q22",
+                "c3q38"
+              ]
+            },
+            {
+              "term": "in writing",
+              "pattern": "put something in writing",
+              "storyChapters": [
+                4,
+                5,
+                8
+              ],
+              "assessedBy": [
+                "c3q8",
+                "c3q23",
+                "c3q39",
+                "c4q17",
+                "f3"
+              ]
+            },
+            {
+              "term": "in stock",
+              "pattern": "be in stock",
+              "storyChapters": [
+                4
+              ],
+              "assessedBy": [
+                "c3q9",
+                "c3q24",
+                "c3q40"
+              ]
+            },
+            {
+              "term": "delivery slot",
+              "pattern": "reserve a delivery slot",
+              "storyChapters": [
+                4
+              ],
+              "assessedBy": [
+                "c3q2",
+                "c3q5",
+                "c3q25",
+                "c3q41"
+              ]
+            },
+            {
+              "term": "customer",
+              "pattern": "a customer needs something",
+              "storyChapters": [
+                4,
+                5,
+                7,
+                8
+              ],
+              "assessedBy": [
+                "c3q11",
+                "c3q26",
+                "c3q42"
+              ]
+            },
+            {
+              "term": "reply",
+              "pattern": "reply to a message",
+              "storyChapters": [
+                4,
+                7
+              ],
+              "assessedBy": [
+                "c3q12",
+                "c3q27",
+                "c3q43"
+              ]
+            },
+            {
+              "term": "contact",
+              "pattern": "a contact for an order",
+              "storyChapters": [
+                4
+              ],
+              "assessedBy": [
+                "c3q7",
+                "c3q28",
+                "c3q44",
+                "c3q53"
+              ]
+            },
+            {
+              "term": "read back",
+              "pattern": "read the details back to someone",
+              "storyChapters": [
+                4
+              ],
+              "assessedBy": [
+                "c3q13",
+                "c3q29",
+                "c3q45"
+              ]
+            },
+            {
+              "term": "requirement",
+              "pattern": "meet a requirement",
+              "storyChapters": [
+                3,
+                4
+              ],
+              "assessedBy": [
+                "c3q14",
+                "c3q30",
+                "c3q46",
+                "f27"
+              ]
+            },
+            {
+              "term": "appointment",
+              "pattern": "make an appointment with someone",
+              "storyChapters": [
+                3,
+                4,
+                7
+              ],
+              "assessedBy": [
+                "c3q15",
+                "c3q31",
+                "c3q47"
+              ]
+            },
+            {
+              "term": "application",
+              "pattern": "submit a job application",
+              "storyChapters": [
+                1,
+                2,
+                3,
+                4,
+                7
+              ],
+              "assessedBy": [
+                "c3q32",
+                "c3q48",
+                "c3q52"
+              ]
+            },
+            {
+              "term": "CV",
+              "pattern": "update / send a CV",
+              "storyChapters": [
+                4,
+                5
+              ],
+              "assessedBy": [
+                "c3q33",
+                "c3q49"
+              ]
+            },
+            {
+              "term": "vacancy",
+              "pattern": "apply for a vacancy",
+              "storyChapters": [
+                4,
+                7
+              ],
+              "assessedBy": [
+                "c3q34",
+                "c3q50"
+              ]
+            },
+            {
+              "term": "interview",
+              "pattern": "attend / prepare for an interview",
+              "storyChapters": [
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "assessedBy": [
+                "c3q35",
+                "c3q51"
+              ]
+            }
+          ],
+          "structures": [
+            {
+              "id": "perfect",
+              "title": "Have Checked: Done and Relevant Now",
+              "fromStory": {
+                "quote": "I have checked the stock.",
+                "translation": "تحققت من المخزون.",
+                "paragraph": 3,
+                "page": 1
+              },
+              "assessedBy": [
+                "c3q0",
+                "c3q1",
+                "c3q18",
+                "c3q19",
+                "c3q36",
+                "c3q37",
+                "c3q38",
+                "c3q39",
+                "c3q40",
+                "c3q41",
+                "c3q42",
+                "c3q43",
+                "c3q44",
+                "c3q45",
+                "c3q46",
+                "c3q47",
+                "c3q48",
+                "c3q49",
+                "c3q50",
+                "c3q51",
+                "c6q37",
+                "c6q39",
+                "c6q48",
+                "c7q42",
+                "c7q43",
+                "c7q46",
+                "c7q48",
+                "c7q49",
+                "c7q50",
+                "f6",
+                "f31"
+              ]
+            }
+          ]
+        },
+        {
+          "chapter": 5,
+          "title": "Ten Minutes to Find a Way",
+          "storyWords": 903,
+          "pages": 6,
+          "terms": [
+            {
+              "term": "evidence",
+              "pattern": "evidence of something",
+              "storyChapters": [
+                5,
+                6
+              ],
+              "assessedBy": [
+                "c4q5",
+                "c4q20",
+                "c4q36",
+                "c5q17"
+              ]
+            },
+            {
+              "term": "delay",
+              "pattern": "a delay in delivery",
+              "storyChapters": [
+                5
+              ],
+              "assessedBy": [
+                "c4q10",
+                "c4q21",
+                "c4q37"
+              ]
+            },
+            {
+              "term": "responsibility",
+              "pattern": "take responsibility for something",
+              "storyChapters": [
+                5
+              ],
+              "assessedBy": [
+                "c4q9",
+                "c4q22",
+                "c4q38"
+              ]
+            },
+            {
+              "term": "follow up",
+              "pattern": "follow up with someone",
+              "storyChapters": [
+                5
+              ],
+              "assessedBy": [
+                "c4q8",
+                "c4q23",
+                "c4q39"
+              ]
+            },
+            {
+              "term": "out of order",
+              "pattern": "be out of order",
+              "storyChapters": [
+                5
+              ],
+              "assessedBy": [
+                "c4q2",
+                "c4q4",
+                "c4q24",
+                "c4q40"
+              ]
+            },
+            {
+              "term": "loading entrance",
+              "pattern": "at the loading entrance",
+              "storyChapters": [
+                5
+              ],
+              "assessedBy": [
+                "c4q3",
+                "c4q7",
+                "c4q25",
+                "c4q41"
+              ]
+            },
+            {
+              "term": "ground floor",
+              "pattern": "on the ground floor",
+              "storyChapters": [
+                5
+              ],
+              "assessedBy": [
+                "c4q11",
+                "c4q26",
+                "c4q42"
+              ]
+            },
+            {
+              "term": "solution",
+              "pattern": "a solution to a problem",
+              "storyChapters": [
+                5
+              ],
+              "assessedBy": [
+                "c4q6",
+                "c4q27",
+                "c4q43"
+              ]
+            },
+            {
+              "term": "check with",
+              "pattern": "check with a colleague",
+              "storyChapters": [
+                4,
+                5,
+                8
+              ],
+              "assessedBy": [
+                "c4q12",
+                "c4q28",
+                "c4q44"
+              ]
+            },
+            {
+              "term": "blame",
+              "pattern": "blame someone for something",
+              "storyChapters": [
+                5
+              ],
+              "assessedBy": [
+                "c4q13",
+                "c4q29",
+                "c4q45"
+              ]
+            },
+            {
+              "term": "reschedule",
+              "pattern": "reschedule something for a new time",
+              "storyChapters": [
+                5
+              ],
+              "assessedBy": [
+                "c4q14",
+                "c4q30",
+                "c4q46",
+                "c5q16",
+                "f20"
+              ]
+            },
+            {
+              "term": "update",
+              "pattern": "give someone an update on something",
+              "storyChapters": [
+                4,
+                5,
+                7
+              ],
+              "assessedBy": [
+                "c4q15",
+                "c4q31",
+                "c4q47",
+                "c4q52"
+              ]
+            },
+            {
+              "term": "colleague",
+              "pattern": "a colleague at work",
+              "storyChapters": [
+                5,
+                8
+              ],
+              "assessedBy": [
+                "c4q32",
+                "c4q48"
+              ]
+            },
+            {
+              "term": "procedure",
+              "pattern": "follow a procedure",
+              "storyChapters": [
+                5,
+                8
+              ],
+              "assessedBy": [
+                "c4q33",
+                "c4q49"
+              ]
+            },
+            {
+              "term": "resolve",
+              "pattern": "resolve a problem / resolve a complaint",
+              "storyChapters": [
+                5
+              ],
+              "assessedBy": [
+                "c4q34",
+                "c4q50",
+                "c4q53"
+              ]
+            },
+            {
+              "term": "teamwork",
+              "pattern": "effective teamwork",
+              "storyChapters": [
+                5
+              ],
+              "assessedBy": [
+                "c4q35",
+                "c4q51"
+              ]
+            }
+          ],
+          "structures": [
+            {
+              "id": "pastcontinuous",
+              "title": "Was and Were + ing",
+              "fromStory": {
+                "quote": "Imad called again while Sami was trying Murad's number.",
+                "translation": "اتصل عماد مرة أخرى بينما كان سامي يحاول الاتصال برقم مراد.",
+                "paragraph": 1,
+                "page": 0
+              },
+              "assessedBy": [
+                "c4q0",
+                "c4q1",
+                "c4q18",
+                "c4q19",
+                "c4q36",
+                "c4q37",
+                "c4q38",
+                "c4q39",
+                "c4q41",
+                "c4q42",
+                "c4q43",
+                "c4q44",
+                "c4q45",
+                "c4q46",
+                "c4q47",
+                "c4q48",
+                "c4q49",
+                "c4q50",
+                "c4q51",
+                "f9",
+                "f30"
+              ]
+            }
+          ]
+        },
+        {
+          "chapter": 6,
+          "title": "Behind the Bright Lights",
+          "storyWords": 891,
+          "pages": 6,
+          "terms": [
+            {
+              "term": "demand",
+              "pattern": "demand for a service",
+              "storyChapters": [
+                6,
+                7
+              ],
+              "assessedBy": [
+                "c5q2",
+                "c5q8",
+                "c5q20",
+                "c5q36"
+              ]
+            },
+            {
+              "term": "priority",
+              "pattern": "give priority to something",
+              "storyChapters": [
+                6
+              ],
+              "assessedBy": [
+                "c5q4",
+                "c5q21",
+                "c5q37"
+              ]
+            },
+            {
+              "term": "estimate",
+              "pattern": "an estimate of costs",
+              "storyChapters": [
+                6,
+                7
+              ],
+              "assessedBy": [
+                "c5q5",
+                "c5q22",
+                "c5q38"
+              ]
+            },
+            {
+              "term": "feedback",
+              "pattern": "feedback on a plan",
+              "storyChapters": [
+                6,
+                7
+              ],
+              "assessedBy": [
+                "c5q10",
+                "c5q23",
+                "c5q39"
+              ]
+            },
+            {
+              "term": "regular",
+              "pattern": "regular use / a regular user",
+              "storyChapters": [
+                6,
+                7
+              ],
+              "assessedBy": [
+                "c5q7",
+                "c5q24",
+                "c5q40"
+              ]
+            },
+            {
+              "term": "limited",
+              "pattern": "limited time / limited resources",
+              "storyChapters": [
+                6
+              ],
+              "assessedBy": [
+                "c5q11",
+                "c5q25",
+                "c5q41"
+              ]
+            },
+            {
+              "term": "book",
+              "pattern": "book a place",
+              "storyChapters": [
+                1,
+                3,
+                6,
+                7,
+                8
+              ],
+              "assessedBy": [
+                "c5q6",
+                "c5q26",
+                "c5q42",
+                "c5q52"
+              ]
+            },
+            {
+              "term": "direct costs",
+              "pattern": "subtract direct costs",
+              "storyChapters": [
+                6
+              ],
+              "assessedBy": [
+                "c5q3",
+                "c5q9",
+                "c5q27",
+                "c5q43"
+              ]
+            },
+            {
+              "term": "support",
+              "pattern": "support a project",
+              "storyChapters": [
+                2,
+                6,
+                7
+              ],
+              "assessedBy": [
+                "c5q12",
+                "c5q28",
+                "c5q44"
+              ]
+            },
+            {
+              "term": "clash",
+              "pattern": "clash with another appointment",
+              "storyChapters": [
+                6
+              ],
+              "assessedBy": [
+                "c5q13",
+                "c5q29",
+                "c5q45"
+              ]
+            },
+            {
+              "term": "budget",
+              "pattern": "stay within a budget",
+              "storyChapters": [
+                1,
+                2,
+                6
+              ],
+              "assessedBy": [
+                "c5q14",
+                "c5q30",
+                "c5q46",
+                "c6q16"
+              ]
+            },
+            {
+              "term": "break even",
+              "pattern": "break even / reach break-even",
+              "storyChapters": [
+                6
+              ],
+              "assessedBy": [
+                "c5q15",
+                "c5q31",
+                "c5q47",
+                "f23"
+              ]
+            },
+            {
+              "term": "experience",
+              "pattern": "experience in something / an experience",
+              "storyChapters": [
+                1,
+                6,
+                7
+              ],
+              "assessedBy": [
+                "c5q32",
+                "c5q48",
+                "c5q53"
+              ]
+            },
+            {
+              "term": "confidence",
+              "pattern": "build confidence",
+              "storyChapters": [
+                6
+              ],
+              "assessedBy": [
+                "c5q33",
+                "c5q49"
+              ]
+            },
+            {
+              "term": "achievement",
+              "pattern": "a personal achievement",
+              "storyChapters": [
+                4,
+                6
+              ],
+              "assessedBy": [
+                "c5q34",
+                "c5q50"
+              ]
+            },
+            {
+              "term": "explain",
+              "pattern": "explain something to someone",
+              "storyChapters": [
+                1,
+                5,
+                6
+              ],
+              "assessedBy": [
+                "c5q35",
+                "c5q51"
+              ]
+            }
+          ],
+          "structures": [
+            {
+              "id": "could",
+              "title": "Could + Verb: A Possible Option",
+              "fromStory": {
+                "quote": "We could offer a shorter session.",
+                "translation": "يمكننا تقديم جلسة أقصر.",
+                "paragraph": 4,
+                "page": 2
+              },
+              "assessedBy": [
+                "c5q0",
+                "c5q1",
+                "c5q18",
+                "c5q19",
+                "c5q36",
+                "c5q37",
+                "c5q38",
+                "c5q39",
+                "c5q40",
+                "c5q41",
+                "c5q42",
+                "c5q43",
+                "c5q44",
+                "c5q45",
+                "c5q46",
+                "c5q47",
+                "c5q48",
+                "c5q49",
+                "c5q50",
+                "c5q51",
+                "c6q36",
+                "c6q38",
+                "c6q41",
+                "c6q43",
+                "c6q47",
+                "c6q50",
+                "c7q38",
+                "c7q45",
+                "f12",
+                "f29"
+              ]
+            }
+          ]
+        },
+        {
+          "chapter": 7,
+          "title": "The Question He Could Not Answer",
+          "storyWords": 939,
+          "pages": 6,
+          "terms": [
+            {
+              "term": "proposal",
+              "pattern": "send a proposal",
+              "storyChapters": [
+                7
+              ],
+              "assessedBy": [
+                "c6q3",
+                "c6q4",
+                "c6q20",
+                "c6q36",
+                "c7q17"
+              ]
+            },
+            {
+              "term": "trial period",
+              "pattern": "during a trial period",
+              "storyChapters": [
+                7
+              ],
+              "assessedBy": [
+                "c6q5",
+                "c6q21",
+                "c6q37"
+              ]
+            },
+            {
+              "term": "negotiate",
+              "pattern": "negotiate terms with someone",
+              "storyChapters": [
+                7,
+                8
+              ],
+              "assessedBy": [
+                "c6q6",
+                "c6q22",
+                "c6q38"
+              ]
+            },
+            {
+              "term": "terms",
+              "pattern": "agree to the terms",
+              "storyChapters": [
+                7,
+                8
+              ],
+              "assessedBy": [
+                "c6q8",
+                "c6q23",
+                "c6q39",
+                "c6q53"
+              ]
+            },
+            {
+              "term": "expense",
+              "pattern": "an expense / operating expenses",
+              "storyChapters": [
+                7
+              ],
+              "assessedBy": [
+                "c6q7",
+                "c6q24",
+                "c6q40"
+              ]
+            },
+            {
+              "term": "reduce",
+              "pattern": "reduce by an amount / reduce to a total",
+              "storyChapters": [
+                7
+              ],
+              "assessedBy": [
+                "c6q9",
+                "c6q25",
+                "c6q41",
+                "f25"
+              ]
+            },
+            {
+              "term": "fee",
+              "pattern": "pay a fee",
+              "storyChapters": [
+                7
+              ],
+              "assessedBy": [
+                "c6q9",
+                "c6q10",
+                "c6q26",
+                "c6q42"
+              ]
+            },
+            {
+              "term": "persuade",
+              "pattern": "persuade someone to do something",
+              "storyChapters": [
+                7
+              ],
+              "assessedBy": [
+                "c6q11",
+                "c6q27",
+                "c6q43"
+              ]
+            },
+            {
+              "term": "review",
+              "pattern": "review an agreement",
+              "storyChapters": [
+                7
+              ],
+              "assessedBy": [
+                "c6q12",
+                "c6q28",
+                "c6q44",
+                "c6q52"
+              ]
+            },
+            {
+              "term": "accept",
+              "pattern": "accept an offer",
+              "storyChapters": [
+                6,
+                7
+              ],
+              "assessedBy": [
+                "c6q8",
+                "c6q13",
+                "c6q29",
+                "c6q45"
+              ]
+            },
+            {
+              "term": "approval",
+              "pattern": "get approval for something",
+              "storyChapters": [
+                7
+              ],
+              "assessedBy": [
+                "c6q2",
+                "c6q14",
+                "c6q30",
+                "c6q46",
+                "c7q16",
+                "f24"
+              ]
+            },
+            {
+              "term": "risk",
+              "pattern": "a risk to something",
+              "storyChapters": [
+                7
+              ],
+              "assessedBy": [
+                "c6q15",
+                "c6q17",
+                "c6q31",
+                "c6q47"
+              ]
+            },
+            {
+              "term": "rejection",
+              "pattern": "receive a rejection",
+              "storyChapters": [
+                7
+              ],
+              "assessedBy": [
+                "c6q32",
+                "c6q48"
+              ]
+            },
+            {
+              "term": "strengths",
+              "pattern": "identify your strengths",
+              "storyChapters": [
+                5,
+                7
+              ],
+              "assessedBy": [
+                "c6q33",
+                "c6q49"
+              ]
+            },
+            {
+              "term": "improvement",
+              "pattern": "an improvement in something",
+              "storyChapters": [
+                5,
+                7
+              ],
+              "assessedBy": [
+                "c6q34",
+                "c6q50"
+              ]
+            },
+            {
+              "term": "suitable",
+              "pattern": "suitable for someone / something",
+              "storyChapters": [
+                4,
+                7
+              ],
+              "assessedBy": [
+                "c6q35",
+                "c6q51"
+              ]
+            }
+          ],
+          "structures": [
+            {
+              "id": "byto",
+              "title": "Reduced By or Reduced To?",
+              "fromStory": {
+                "quote": "The room fee was reduced by two hundred, to one thousand.",
+                "translation": "خُفض مقابل الغرفة بمقدار مئتين، ليصبح ألفًا.",
+                "paragraph": 7,
+                "page": 3
+              },
+              "assessedBy": [
+                "c6q0",
+                "c6q1",
+                "c6q18",
+                "c6q19",
+                "c6q40",
+                "c6q42",
+                "f15"
+              ]
+            }
+          ]
+        },
+        {
+          "chapter": 8,
+          "title": "A Different Kind of Beginning",
+          "storyWords": 974,
+          "pages": 6,
+          "terms": [
+            {
+              "term": "refund",
+              "pattern": "get / issue a refund",
+              "storyChapters": [
+                8
+              ],
+              "assessedBy": [
+                "c7q4",
+                "c7q20",
+                "c7q36"
+              ]
+            },
+            {
+              "term": "alternative",
+              "pattern": "an alternative to something",
+              "storyChapters": [
+                8
+              ],
+              "assessedBy": [
+                "c7q9",
+                "c7q21",
+                "c7q37"
+              ]
+            },
+            {
+              "term": "opportunity",
+              "pattern": "an opportunity to do something",
+              "storyChapters": [
+                8
+              ],
+              "assessedBy": [
+                "c7q7",
+                "c7q22",
+                "c7q38"
+              ]
+            },
+            {
+              "term": "keep a promise",
+              "pattern": "keep a promise to someone",
+              "storyChapters": [
+                8
+              ],
+              "assessedBy": [
+                "c7q8",
+                "c7q23",
+                "c7q39"
+              ]
+            },
+            {
+              "term": "cancel",
+              "pattern": "cancel a booking",
+              "storyChapters": [
+                8
+              ],
+              "assessedBy": [
+                "c7q10",
+                "c7q24",
+                "c7q40"
+              ]
+            },
+            {
+              "term": "entitled to",
+              "pattern": "be entitled to something",
+              "storyChapters": [
+                8
+              ],
+              "assessedBy": [
+                "c7q11",
+                "c7q25",
+                "c7q41"
+              ]
+            },
+            {
+              "term": "contribution",
+              "pattern": "make a contribution to something",
+              "storyChapters": [
+                8
+              ],
+              "assessedBy": [
+                "c7q12",
+                "c7q26",
+                "c7q42"
+              ]
+            },
+            {
+              "term": "receipt",
+              "pattern": "keep a receipt",
+              "storyChapters": [
+                2,
+                8
+              ],
+              "assessedBy": [
+                "c7q2",
+                "c7q5",
+                "c7q27",
+                "c7q43"
+              ]
+            },
+            {
+              "term": "rota",
+              "pattern": "check the rota",
+              "storyChapters": [
+                8
+              ],
+              "assessedBy": [
+                "c7q6",
+                "c7q28",
+                "c7q44"
+              ]
+            },
+            {
+              "term": "go ahead",
+              "pattern": "go ahead with a plan",
+              "storyChapters": [
+                8
+              ],
+              "assessedBy": [
+                "c7q13",
+                "c7q29",
+                "c7q45",
+                "f19"
+              ]
+            },
+            {
+              "term": "invoice",
+              "pattern": "issue an invoice / pay an invoice",
+              "storyChapters": [
+                8
+              ],
+              "assessedBy": [
+                "c7q14",
+                "c7q30",
+                "c7q46",
+                "f21"
+              ]
+            },
+            {
+              "term": "outstanding",
+              "pattern": "an outstanding balance",
+              "storyChapters": [
+                8
+              ],
+              "assessedBy": [
+                "c7q3",
+                "c7q15",
+                "c7q31",
+                "c7q47",
+                "c7q52",
+                "f22"
+              ]
+            },
+            {
+              "term": "job offer",
+              "pattern": "receive / accept a job offer",
+              "storyChapters": [
+                8
+              ],
+              "assessedBy": [
+                "c7q32",
+                "c7q48"
+              ]
+            },
+            {
+              "term": "induction",
+              "pattern": "an induction programme",
+              "storyChapters": [
+                8
+              ],
+              "assessedBy": [
+                "c7q33",
+                "c7q49"
+              ]
+            },
+            {
+              "term": "branch",
+              "pattern": "a bank branch",
+              "storyChapters": [
+                7,
+                8
+              ],
+              "assessedBy": [
+                "c7q34",
+                "c7q50",
+                "c7q53"
+              ]
+            },
+            {
+              "term": "confidentiality",
+              "pattern": "maintain confidentiality",
+              "storyChapters": [
+                8
+              ],
+              "assessedBy": [
+                "c7q35",
+                "c7q51"
+              ]
+            }
+          ],
+          "structures": [
+            {
+              "id": "entitlement",
+              "title": "Be Entitled to: Have a Right",
+              "fromStory": {
+                "quote": "They are entitled to a refund.",
+                "translation": "لهم حق في استرداد المبلغ.",
+                "paragraph": 4,
+                "page": 2
+              },
+              "assessedBy": [
+                "c7q0",
+                "c7q1",
+                "c7q18",
+                "c7q19",
+                "c7q36",
+                "c7q41",
+                "f18"
+              ]
+            }
+          ]
+        }
+      ],
+      "exerciseCount": 464,
+      "sentenceBuilders": 148,
+      "laterRetrievalItems": [
+        "c1q17",
+        "c2q16",
+        "c2q17",
+        "c3q16",
+        "c3q17",
+        "c4q16",
+        "c5q16",
+        "c5q17",
+        "c6q16",
+        "c7q16",
+        "c7q17"
+      ],
+      "lexicalInventoryValidation": "Not validated against the complete Oxford 700-headword inventory",
+      "sourceBooksAdded": []
+    }
+  ]
+}
